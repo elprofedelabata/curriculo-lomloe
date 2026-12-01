@@ -1,0 +1,813 @@
+{
+  "$schema": "../../../../schemas/materia.schema.json",
+  "schemaVersion": "0.8.0",
+  "id": "es-cm.bachillerato.investigacion-y-desarrollo-cientifico",
+  "territorio": "es-cm",
+  "etapa": "bachillerato",
+  "materia": {
+    "codigo": "IDC",
+    "nombre": {
+      "es": "Investigación y Desarrollo Científico"
+    },
+    "cursos": [
+      {
+        "curso": 2,
+        "caracter": "optativa"
+      }
+    ]
+  },
+  "vigencia": {
+    "entradaEnVigor": "2022-07-15",
+    "aplicableDesdeCurso": "2023/2024",
+    "hasta": null,
+    "estado": "vigente"
+  },
+  "fuentes": [
+    {
+      "id": "es-cm-bachillerato-decreto-83-2022",
+      "tipo": "decreto",
+      "titulo": "Decreto 83/2022, de 12 de julio, por el que se establece la ordenación y el currículo de Bachillerato en la comunidad autónoma de Castilla-La Mancha.",
+      "publicacion": "Diario Oficial de Castilla-La Mancha",
+      "numero": "134",
+      "fechaPublicacion": "2022-07-14",
+      "cve": "2022/6706",
+      "urlOficial": "https://docm.jccm.es/docm/eli/es-cm/d/2022/07/12/83/dof/spa/pdf",
+      "urlVerificacion": "https://docm.jccm.es/docm/eli/es-cm/d/2022/07/12/83/dof/spa/pdf",
+      "paginasMateria": {
+        "desde": 216,
+        "hasta": 220
+      },
+      "anexo": "II"
+    },
+    {
+      "id": "es-cm-bachillerato-decreto-19-2024",
+      "tipo": "decreto",
+      "titulo": "Decreto 19/2024, de 9 de abril, por el que se modifica el Decreto 83/2022, de 12 de julio, por el que se establece la ordenación y el currículo de Bachillerato en la comunidad autónoma de Castilla-La Mancha.",
+      "publicacion": "Diario Oficial de Castilla-La Mancha",
+      "numero": "74",
+      "fechaPublicacion": "2024-04-16",
+      "cve": "2024/2817",
+      "urlOficial": "https://docm.jccm.es/docm/eli/es-cm/d/2024/04/09/19/dof/spa/pdf",
+      "urlVerificacion": "https://docm.jccm.es/docm/eli/es-cm/d/2024/04/09/19/dof/spa/pdf",
+      "paginasMateria": {
+        "desde": 11,
+        "hasta": 15
+      },
+      "anexo": "IV"
+    }
+  ],
+  "introduccion": {
+    "es": [
+      "En la sociedad actual multitud de aspectos están relacionados con la actividad científica, tanto en campos sanitarios como tecnológicos o divulgativos. Poseer una formación científica sólida permite a cada individuo defender una opinión fundamentada ante numerosas realidades y acontecimientos, tanto cotidianos como inusuales, que pueden resultar controvertidos. Esta materia ofrece al alumnado una formación básica en las cuatro disciplinas científicas fundamentales. Además, el enfoque interdisciplinar característico de la enseñanza STEM confiere a su currículo un carácter unificador, que evidencia que las diferentes ciencias no son más que una especialización dentro del conjunto global y coherente que es el conocimiento científico. De hecho, en el desarrollo de la investigación como actividad laboral, los científicos y científicas relacionan conocimientos, destrezas y actitudes de todas las disciplinas, para enriquecer sus estudios y contribuir, de forma más eficiente, al progreso de la sociedad.",
+      "La materia de Investigación y Desarrollo Científico de la etapa educativa de Bachillerato pretende, entre otras finalidades, desarrollar en el alumnado el pensamiento científico, para formar ciudadanos que sean capaces de comprender, explicar y razonar por qué sin ciencia no hay futuro. Para ello, se parte de las competencias específicas, que tienen como finalidad entender, explicar y movilizar conocimientos, destrezas y actitudes para abordar, no solo actividades y situaciones relacionadas con la repercusión de la ciencia en la actualidad, sino también los múltiples procedimientos de la actividad científica. Junto a esto, es imprescindible garantizar la existencia de un trato igualitario entre las personas intervinientes en la ciencia, además de preservar el carácter consistente y global del conjunto de las disciplinas científicas. A esta materia podrán acceder diferentes perfiles de estudiantes, con distintas formaciones previas en ciencias, por lo que la adquisición de sus aprendizajes esenciales se construirá a partir del conocimiento de las ciencias básicas que todo alumno y alumna ha adquirido durante la Educación Secundaria Obligatoria; desde este punto de partida, se irá profundizando en la materia para contribuir a alcanzar las competencias y los objetivos propios del Bachillerato.",
+      "Los criterios de evaluación, que se formulan en relación directa con las competencias específicas han de entenderse como una herramienta de diagnóstico y mejora, en relación con el nivel de desempeño que se espera de la adquisición de aquellas. Con este objetivo, se desarrollarán distintas actividades o situaciones propias de la materia, mediante la movilización de ciertos conocimientos, destrezas y actitudes, previamente adquiridos, que darán respuesta a las necesidades de una sociedad que demanda espíritu crítico y conocimiento científico.",
+      "La adquisición de competencias específicas se apoya en el aprendizaje de los saberes básicos de la materia, estructurados en seis bloques, que incluyen los conocimientos, destrezas y actitudes imprescindibles.",
+      "En el primer bloque de saberes «Procedimientos de trabajo en el laboratorio», se tratan los aspectos básicos de la actividad científica general, como el uso de las metodologías científicas para el estudio de fenómenos naturales, la experimentación (incluyendo los instrumentos necesarios y sus normas de uso) la utilización adecuada del lenguaje científico y de las herramientas matemáticas pertinentes, entre otros. Se trata de un bloque introductorio que, lejos de pretender ser tratado de manera teórica, busca desarrollar destrezas prácticas, útiles para el resto de los bloques.",
+      "En el segundo bloque «Aplicaciones de la ciencia en la conservación del medio ambiente», se hace una aproximación al estudio del medioambiente, encaminado a la concienciación del alumnado sobre la necesidad de adoptar un modelo de desarrollo sostenible y a la promoción de la salud. En el tercer y cuarto bloque «Avances en biomedicina» y «La revolución genética», se abordan aspectos relacionados con la biotecnología y sus implicaciones en la investigación médica, además de técnicas de ingeniería genética y su repercusión en la sociedad.",
+      "En los dos últimos bloques «Investigación, Desarrollo e Innovación (I+D+i)» y «Proyecto e investigación», se busca que el alumno o la alumna implemente todo lo aprendido anteriormente, mediante el desarrollo de proyectos de investigación, que incentiven su autonomía y capacidad de innovación.",
+      "En definitiva, el currículo de Investigación y Desarrollo Científico pretende concienciar sobre la importancia de las ciencias, crear vocaciones y formadores científicos que tengan un criterio propio y fundamentado para la difusión de ideas, por encima de afirmaciones pseudocientíficas y engañosas, además de proporcionar al alumnado que desee explorar otros campos profesionales, no vinculados directamente con las ciencias, conocimientos y aprendizajes propios de estas, que le permitan abordar, desde un enfoque riguroso y certero, su labor profesional. Junto a esto, las herramientas que proporciona este currículo invitan al desarrollo de proyectos y a la cooperación interdisciplinar, propios de la investigación científica, lo que confiere al aprendizaje un carácter holístico e integrador, que enriquece su significatividad y prepara al alumnado para afrontar el futuro."
+    ]
+  },
+  "competenciasEspecificas": [
+    {
+      "id": "ce-1",
+      "codigoOficial": "1",
+      "enunciado": {
+        "es": "Aplicar, con corrección y rigurosidad, las metodologías propias de la ciencia, así como sus procedimientos, materiales e instrumentos, desarrollando las destrezas que le otorguen la necesaria capacidad de iniciativa y colaboración, para responder a cuestiones sobre fenómenos naturales."
+      },
+      "descripcion": {
+        "es": [
+          "Para conseguir una alfabetización científica básica, cada alumno o alumna debe comprender el modus operandi de toda la comunidad científica en lo referente al estudio de los fenómenos naturales y las herramientas disponibles para ello. Las metodologías científicas son procedimientos fundamentales de trabajo en la ciencia. El alumnado debe desarrollar las destrezas que le permitan observar, emitir hipótesis y experimentar sobre fenómenos fisicoquímicos y naturales, así como poner en común con el resto de la comunidad investigadora los resultados que obtenga, siendo consciente de que las respuestas a procesos, físicos, químicos y biológicos son complejas y necesitan modelos contrastados, que estén en constante revisión y validación.",
+          "Asimismo, aunque el alumnado no optase en el futuro por dedicarse a la ciencia como actividad profesional, el desarrollo de esta competencia le otorga algunas destrezas propias del pensamiento científico que puede aplicar en su vida cotidiana, como, por ejemplo, en la interpretación de situaciones o actuando de forma respetuosa con el mundo natural que le rodea. De esta forma, se contribuirá a la formación de personas comprometidas con la mejora de su entorno y de la sociedad."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL3",
+        "STEM1",
+        "STEM2",
+        "STEM3",
+        "CD1",
+        "CD3",
+        "CPSAA4",
+        "CE1"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+        "paginas": [
+          217
+        ]
+      }
+    },
+    {
+      "id": "ce-2",
+      "codigoOficial": "2",
+      "enunciado": {
+        "es": "Localizar y utilizar fuentes fiables, identificando, seleccionando y organizando información, evaluándola críticamente y contrastando su veracidad, para resolver preguntas planteadas de forma autónoma y crear contenidos de carácter científico."
+      },
+      "descripcion": {
+        "es": [
+          "El desarrollo de la competencia científica tiene como finalidad esencial comprender los procesos del entorno e interpretarlos a la luz de los principios, leyes y teorías científicas fundamentales. Contribuye, además, al desarrollo del pensamiento científico, lo cual es clave para la creación de nuevos conocimientos.",
+          "De acuerdo con los principios del aprendizaje STEM, que pretende abordar, con un enfoque integrador, el estudio de las ciencias, el alumnado que cursa esta materia aprende a relacionar distintos conceptos y a desarrollar los conocimientos, destrezas y actitudes necesarios para una alfabetización científica general."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL2",
+        "CCL3",
+        "CP2",
+        "STEM4",
+        "CD1",
+        "CD2",
+        "CPSAA4",
+        "CC3"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+        "paginas": [
+          217
+        ]
+      }
+    },
+    {
+      "id": "ce-3",
+      "codigoOficial": "3",
+      "enunciado": {
+        "es": "Diseñar, planear y desarrollar proyectos de investigación, siguiendo los pasos de las diversas metodologías científicas, teniendo en cuenta los recursos realmente disponibles y buscando obtener otros, mediante distintas vías de colaboración, para indagar en aspectos relacionados con las ciencias."
+      },
+      "descripcion": {
+        "es": [
+          "El conocimiento científico se construye a partir de evidencias obtenidas de la observación objetiva y de la experimentación; su finalidad es explicar el funcionamiento del mundo que nos rodea, además de aportar soluciones a problemas de nuestro tiempo. Los métodos científicos se basan en la formulación de preguntas sobre el entorno natural o social, el diseño y ejecución adecuados de estrategias para poder responderlas, la interpretación y análisis de los resultados, la obtención de conclusiones y la comunicación. Con frecuencia, la ejecución de estas acciones descritas requiriere de la colaboración entre organizaciones e individuos.",
+          "Por tanto, plantear situaciones en las que el alumnado tenga la oportunidad de aplicar los pasos de los diferentes métodos utilizados en la ciencia contribuye a desarrollar en él la curiosidad, el sentido crítico, el espíritu emprendedor y las destrezas para el trabajo colaborativo. Todo ello permite distinguir una impresión u opinión de una evidencia, facilita la capacidad para analizar, con mente abierta y perspicaz, diferentes informaciones, además de permitir la correcta gestión de la incertidumbre, dándole, además, una respuesta adecuada.",
+          "En definitiva, estas destrezas, no solo son esenciales para el desarrollo de una carrera científica, sino también para mejorar la resiliencia necesaria para afrontar diferentes retos y formar ciudadanos plenamente integrados profesional, personal y socialmente."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL5",
+        "STEM1",
+        "STEM2",
+        "STEM3",
+        "CD1",
+        "CD2",
+        "CPSAA3.2",
+        "CE3"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+        "paginas": [
+          217,
+          218
+        ]
+      }
+    },
+    {
+      "id": "ce-4",
+      "codigoOficial": "4",
+      "enunciado": {
+        "es": "Plantear y resolver problemas, localizando y empleando las estrategias adecuadas, analizando críticamente las soluciones y reformulando el procedimiento, si fuera necesario, para conseguir explicar fenómenos relacionados con las ciencias."
+      },
+      "descripcion": {
+        "es": [
+          "El razonamiento es una herramienta esencial en la investigación científica, ya que es imprescindible en el planteamiento de distintas hipótesis o en el desarrollo de nuevas estrategias, que permitan seguir avanzando para alcanzar los objetivos propuestos. Además, en ciertas disciplinas científicas, no es posible obtener evidencias directas de los procesos u objetos de estudio, por lo que se requiere utilizar el razonamiento lógico-matemático, que permite conectar los resultados con la realidad que reflejan. Del mismo modo, es común encontrar escenarios de la vida cotidiana que requieren el uso de la lógica y el razonamiento.",
+          "La inclusión de esta competencia específica en el currículo de Investigación y Desarrollo Científico pretende que el alumnado comprenda cómo el uso de distintas herramientas y estrategias, siempre y cuando sean fiables y estén contrastadas, nos puede llevar a la obtención de idéntico resultado. Asimismo, se busca la consideración del error, no solo como una herramienta que nos permite descartar determinadas líneas de trabajo, sino también como un método de aprendizaje que mejora la autocrítica, la resiliencia y la colaboración entre iguales.",
+          "Cabe también destacar que la resolución de problemas es un proceso complejo, donde se movilizan, no solo las destrezas para el razonamiento, sino también los conocimientos sobre la materia, junto con las actitudes necesarias para afrontar los retos de forma positiva. Por ello, es imprescindible que el alumnado desarrolle esta competencia específica, pues le permitirá madurar intelectualmente y mejorar su resiliencia, para abordar con éxito los múltiples y complejos retos a los que tendrá que enfrentarse a lo largo de su vida personal, social y profesional."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL2",
+        "CP1",
+        "STEM1",
+        "STEM2",
+        "CD1",
+        "CD5",
+        "CPSAA1.1",
+        "CPSAA5"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+        "paginas": [
+          218
+        ]
+      }
+    },
+    {
+      "id": "ce-5",
+      "codigoOficial": "5",
+      "enunciado": {
+        "es": "Analizar críticamente determinadas acciones relacionadas con la sostenibilidad, la salud y los avances biomédicos, así como los impactos que generan sobre el medio ambiente y la disponibilidad de recursos, para promover y adoptar comportamientos compatibles con el desarrollo sostenible y los hábitos saludables."
+      },
+      "descripcion": {
+        "es": [
+          "El desarrollo científico y tecnológico contribuye positivamente al progreso de nuestra sociedad. Sin embargo, el avance de la ciencia y la tecnología dependen de la colaboración individual y colectiva. Por ello, el fin de esta competencia específica es formar una ciudadanía con un acervo científico rico, con vocación científica y con conciencia ecológica, como vía para la mejora de la salud y la calidad de vida.",
+          "A través de esta competencia específica, el alumnado adquiere conciencia sobre la relevancia de la ciencia en la sociedad actual, reconoce su carácter interdisciplinar, evidenciado por la clara interdependencia entre las diferentes disciplinas de conocimiento que enriquecen toda actividad científica y manifestado en el desarrollo holístico de la investigación y del trabajo en ciencia."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL3",
+        "STEM2",
+        "STEM5",
+        "CD4",
+        "CPSAA2",
+        "CC3",
+        "CC4",
+        "CE1"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+        "paginas": [
+          218
+        ]
+      }
+    }
+  ],
+  "desarrollos": [
+    {
+      "curso": 2,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-2-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Plantear y responder cuestiones sobre procesos observados en el entorno, siguiendo las pautas de las metodologías científicas."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              218
+            ]
+          }
+        },
+        {
+          "id": "cri-2-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Contrastar hipótesis, realizando experimentos que respeten las normas de seguridad correspondientes, en laboratorios o entornos virtuales."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              218
+            ]
+          }
+        },
+        {
+          "id": "cri-2-1-3",
+          "codigoOficial": "1.3",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Comunicar los resultados de un experimento o trabajo científico, utilizando los recursos adecuados y respetando los principios éticos básicos."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              218
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Seleccionar, organizar y analizar críticamente la información, citando las fuentes consultadas de forma correcta."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              218
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-2",
+          "codigoOficial": "2.2",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Contrastar y justificar la veracidad de una información, utilizando fuentes fiables, aportando datos y adoptando una actitud crítica y escéptica hacia informaciones sin una base científica como pseudociencias, teorías conspiratorias, creencias infundadas o bulos, entre otras."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              219
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Plantear y resolver preguntas, realizar predicciones y formular hipótesis científicas que puedan ser respondidas o contrastadas, utilizando procedimientos propios de la ciencia."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              219
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-2",
+          "codigoOficial": "3.2",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Diseñar la experimentación, la toma de datos y el análisis de fenómenos científicos, seleccionando los instrumentos necesarios que den respuesta objetiva a preguntas concretas e hipótesis planteadas."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              219
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-3",
+          "codigoOficial": "3.3",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Realizar experimentos y tomar datos cuantitativos y cualitativos sobre fenómenos científicos, seleccionando y utilizando los instrumentos, herramientas o técnicas adecuadas, con corrección y precisión."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              219
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-4",
+          "codigoOficial": "3.4",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Interpretar y analizar los resultados obtenidos en un proyecto de investigación, mediante las herramientas matemáticas y tecnológicas pertinentes y necesarias, elaborando conclusiones razonadas y fundamentadas o certificando la imposibilidad de hacerlo."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              219
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-5",
+          "codigoOficial": "3.5",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Establecer colaboraciones dentro y fuera del centro educativo, en las distintas fases de desarrollo de un proyecto científico, para trabajar con mayor eficiencia, utilizando las herramientas tecnológicas adecuadas, valorando la importancia de colaborar en una investigación, respetando la diversidad y favoreciendo la inclusión."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              219
+            ]
+          }
+        },
+        {
+          "id": "cri-2-4-1",
+          "codigoOficial": "4.1",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Explicar fenómenos relacionados con las ciencias, a través del planteamiento y resolución de problemas, seleccionando y utilizando tanto las estrategias como los recursos adecuados."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              219
+            ]
+          }
+        },
+        {
+          "id": "cri-2-4-2",
+          "codigoOficial": "4.2",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Analizar críticamente la solución de problemas relacionados con las ciencias, reformulando los procedimientos utilizados y las conclusiones obtenidas, cuando dicha solución se demuestre no viable o ante la aportación nuevos datos que lo requirieran."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              219
+            ]
+          }
+        },
+        {
+          "id": "cri-2-5-1",
+          "codigoOficial": "5.1",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Argumentar sobre la importancia de adoptar hábitos saludables y un modelo de desarrollo sostenible, basándose tanto en los principios de las ciencias de la salud, como en la gestión de los recursos de la biosfera y sus posibles usos."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              219
+            ]
+          }
+        },
+        {
+          "id": "cri-2-5-2",
+          "codigoOficial": "5.2",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Relacionar el impacto de la explotación de determinados recursos con el deterioro medioambiental, argumentando sobre la importancia y necesidad de desarrollar un consumo y aprovechamiento responsables."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              219
+            ]
+          }
+        },
+        {
+          "id": "cri-2-5-3",
+          "codigoOficial": "5.3",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Reconocer la relevancia de la ciencia en el progreso de la sociedad, valorando la innovación en el campo de la biotecnología y genética."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              219
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "es": "Procedimientos de trabajo en el laboratorio"
+          },
+          "saberes": [
+            {
+              "id": "IDC.2.A.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Metodología de trabajo. El método científico y su aplicación en actividades laborales."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  219
+                ]
+              }
+            },
+            {
+              "id": "IDC.2.A.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Laboratorio: organización, materiales y normas de seguridad."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  219
+                ]
+              }
+            },
+            {
+              "id": "IDC.2.A.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Recursos digitales para el trabajo experimental del laboratorio."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  219
+                ]
+              }
+            },
+            {
+              "id": "IDC.2.A.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Técnicas básicas en el laboratorio: mezclas y disoluciones, separación y purificación de sustancias, identificación de biomoléculas en alimentos y técnicas de desinfección, entre otros."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  219
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "es": "Aplicaciones de la ciencia en la conservación del medio ambiente"
+          },
+          "saberes": [
+            {
+              "id": "IDC.2.B.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Contaminación: concepto y tipología (contaminación atmosférica, del suelo, del agua, nuclear, entre otras)"
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  219
+                ]
+              }
+            },
+            {
+              "id": "IDC.2.B.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Tratamiento de residuos. Experiencias actuales sobre química ambiental."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  219
+                ]
+              }
+            },
+            {
+              "id": "IDC.2.B.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Desarrollo sostenible."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  219
+                ]
+              }
+            },
+            {
+              "id": "IDC.2.B.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Nuevos materiales: sustitución de los materiales plásticos por otros más sostenibles y biodegradables, como la nanocelulosa, y el grafeno, entre otros. La nanotecnología."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  219
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "C",
+          "nombre": {
+            "es": "Avances en biomedicina"
+          },
+          "saberes": [
+            {
+              "id": "IDC.2.C.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Evolución histórica del concepto de enfermedad y de sus métodos de diagnóstico y tratamiento."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  220
+                ]
+              }
+            },
+            {
+              "id": "IDC.2.C.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Medicina frente a pseudociencia y paraciencia."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  220
+                ]
+              }
+            },
+            {
+              "id": "IDC.2.C.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Trasplantes. Técnicas y aplicaciones."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  220
+                ]
+              }
+            },
+            {
+              "id": "IDC.2.C.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Células madre. Tipos, obtención y aplicaciones."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  220
+                ]
+              }
+            },
+            {
+              "id": "IDC.2.C.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Reproducción asistida y la selección embrionaria. Técnicas y aplicaciones."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  220
+                ]
+              }
+            },
+            {
+              "id": "IDC.2.C.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Investigación médica y farmacéutica. Los fármacos y su uso responsable."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  220
+                ]
+              }
+            },
+            {
+              "id": "IDC.2.C.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Sistema sanitario y su uso responsable."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  220
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "D",
+          "nombre": {
+            "es": "La revolución genética"
+          },
+          "saberes": [
+            {
+              "id": "IDC.2.D.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Hitos en la evolución de la investigación genética."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  220
+                ]
+              }
+            },
+            {
+              "id": "IDC.2.D.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Estructura, localización y codificación de la información genética."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  220
+                ]
+              }
+            },
+            {
+              "id": "IDC.2.D.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Proyectos actuales relacionados con el conocimiento del genoma humano."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  220
+                ]
+              }
+            },
+            {
+              "id": "IDC.2.D.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Ingeniería genética y sus aplicaciones: obtención de fármacos, transgénicos y terapias génicas, entre otras."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  220
+                ]
+              }
+            },
+            {
+              "id": "IDC.2.D.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Repercusiones sociales de la investigación, los conocimientos y las técnicas de la genética, como el uso de los transgénicos y la clonación, entre otros."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  220
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "E",
+          "nombre": {
+            "es": "Investigación, Desarrollo e Innovación (I+D+i)"
+          },
+          "saberes": [
+            {
+              "id": "IDC.2.E.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Concepto de I+D+i. Importancia para la sociedad."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  220
+                ]
+              }
+            },
+            {
+              "id": "IDC.2.E.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Innovación. Recursos digitales en la investigación científica."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  220
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "F",
+          "nombre": {
+            "es": "Proyecto e investigación"
+          },
+          "saberes": [
+            {
+              "id": "IDC.2.F.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Planificación, realización y presentación de un proyecto de investigación."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  220
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "estado": "revisado",
+    "fuenteComprobada": true,
+    "fechaUltimaRevision": "2026-12-01",
+    "metodo": "Extracción de texto y coordenadas del PDF y contraste independiente con Poppler.",
+    "notas": [
+      "La abreviatura de materia y los identificadores individuales de saberes son internos. Se conservan las letras de bloque de la fuente.",
+      "Los descriptores se vinculan a la competencia específica. El anexo publica los criterios y saberes por separado.",
+      "Los cursos y el carácter de oferta se contrastan con el articulado y el horario del anexo IV."
+    ]
+  }
+}

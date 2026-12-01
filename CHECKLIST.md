@@ -13,7 +13,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 
 ## Progreso global
 
-- **Currículos terminados en total:** 650.
+- **Currículos terminados en total:** 700.
 - **Referencias documentadas de Andalucía, Aragón, Asturias e Illes Balears:** 401 (398 currículos con desarrollo cerrado y 3 optativas de desarrollo abierto)
 - **Currículos terminados en esas cuatro comunidades:** 398 de 398
 - **Currículos pendientes entre los inventariados en esas cuatro comunidades:** 0
@@ -24,7 +24,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 - **Illes Balears:** 93 de 93
 - **Canarias:** 109 de 109 JSON revisados de las cinco etapas, incluidas las dos concreciones complementarias del silbo gomero
 - **Cantabria:** 102 de 102 JSON revisados de las cinco etapas, con 109 decisiones confirmadas y dos fichas de Diversificación por remisión.
-- **Castilla-La Mancha:** tres áreas de Infantil, siete de Primaria y 31 currículos de ESO revisados, con 32 decisiones confirmadas. Las fuentes de las cinco etapas están archivadas.
+- **Castilla-La Mancha:** tres áreas de Infantil, siete de Primaria, 31 currículos de ESO y 50 de Bachillerato revisados, con 48 decisiones confirmadas. Las fuentes de las cinco etapas están archivadas.
 
 ## Andalucía
 
@@ -1000,7 +1000,7 @@ Dos JSON revisados y doce decisiones confirmadas. Ciencias Aplicadas conserva do
 
 ## Castilla-La Mancha
 
-Las cinco etapas tienen sus fuentes de partida recopiladas. La [guía normativa](sources/es-cm/normativa/README.md) localiza los anexos y las modificaciones. El [inventario](sources/es-cm/inventario.json) identifica las áreas de Infantil y Primaria, los currículos de ESO y los dos ámbitos comunes de Grado Básico.
+Las cinco etapas tienen sus fuentes de partida recopiladas. La [guía normativa](sources/es-cm/normativa/README.md) localiza los anexos y las modificaciones. El [inventario](sources/es-cm/inventario.json) identifica las áreas de Infantil y Primaria, los currículos de ESO y Bachillerato y los dos ámbitos comunes de Grado Básico.
 
 ### Infantil — áreas
 
@@ -1058,9 +1058,62 @@ Los 31 currículos están extraídos, cotejados y revisados. El [informe de ESO]
 - [x] Ámbito lingüístico y social — [JSON](data/es-cm/eso/materias/ambito-linguistico-y-social-diversificacion.json) — [PDF, Orden 166/2022, anexo I, pp. 9–18](sources/es-cm/normativa/eso/2022-09-02-orden-166-2022-diversificacion-curricular.pdf#page=9)
 - [x] Ámbito científico-tecnológico — [JSON](data/es-cm/eso/materias/ambito-cientifico-tecnologico-diversificacion.json) — [PDF, Orden 166/2022, anexo I, pp. 18–26](sources/es-cm/normativa/eso/2022-09-02-orden-166-2022-diversificacion-curricular.pdf#page=18)
 
+### Bachillerato — materias
+
+50 de 50 currículos extraídos, cotejados y revisados. El [informe de Bachillerato](sources/es-cm/REVISION-BACHILLERATO.md) detalla el alcance y el [registro de Castilla-La Mancha](incidencias/es-cm.md#bachillerato--decisiones-revisadas) reúne las 16 decisiones confirmadas y aplicadas.
+
+- [x] Análisis Musical — [JSON](data/es-cm/bachillerato/materias/analisis-musical.json) — [PDF, Decreto 83/2022, anexo II, pp. 30–35](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=30)
+- [x] Anatomía Aplicada — [JSON](data/es-cm/bachillerato/materias/anatomia-aplicada.json) — [PDF, Decreto 83/2022, anexo II, pp. 35–40](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=35)
+- [x] Artes Escénicas — [JSON](data/es-cm/bachillerato/materias/artes-escenicas.json) — [PDF, Decreto 83/2022, anexo II, pp. 40–47](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=40)
+- [x] Biología, Geología y Ciencias Ambientales — [JSON](data/es-cm/bachillerato/materias/biologia-geologia-y-ciencias-ambientales.json) — [PDF, Decreto 83/2022, anexo II, pp. 47–53](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=47)
+- [x] Biología — [JSON](data/es-cm/bachillerato/materias/biologia.json) — [PDF, Decreto 83/2022, anexo II, pp. 53–58](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=53)
+- [x] Ciencias Generales — [JSON](data/es-cm/bachillerato/materias/ciencias-generales.json) — [PDF, Decreto 83/2022, anexo II, pp. 58–64](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=58)
+- [x] Coro y Técnica Vocal — [JSON](data/es-cm/bachillerato/materias/coro-y-tecnica-vocal.json) — [PDF, Decreto 83/2022, anexo II, pp. 64–69](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=64)
+- [x] Creación de Contenidos Artísticos y Audiovisuales — [JSON](data/es-cm/bachillerato/materias/creacion-de-contenidos-artisticos-y-audiovisuales.json) — [PDF, Decreto 83/2022, anexo II, pp. 69–75](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=69)
+- [x] Cultura Audiovisual — [JSON](data/es-cm/bachillerato/materias/cultura-audiovisual.json) — [PDF, Decreto 83/2022, anexo II, pp. 75–80](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=75)
+- [x] Desarrollo Digital — [JSON](data/es-cm/bachillerato/materias/desarrollo-digital.json) — [PDF, Decreto 83/2022, anexo II, pp. 80–85](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=80)
+- [x] Dibujo Artístico — [JSON](data/es-cm/bachillerato/materias/dibujo-artistico.json) — [PDF, Decreto 83/2022, anexo II, pp. 85–94](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=85)
+- [x] Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño — [JSON](data/es-cm/bachillerato/materias/dibujo-tecnico-aplicado-a-las-artes-plasticas-y-al-diseno.json) — [PDF, Decreto 83/2022, anexo II, pp. 94–99](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=94)
+- [x] Dibujo Técnico — [JSON](data/es-cm/bachillerato/materias/dibujo-tecnico.json) — [PDF, Decreto 83/2022, anexo II, pp. 99–104](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=99)
+- [x] Diseño — [JSON](data/es-cm/bachillerato/materias/diseno.json) — [PDF, Decreto 83/2022, anexo II, pp. 104–110](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=104)
+- [x] Economía, Emprendimiento y Actividad Empresarial — [JSON](data/es-cm/bachillerato/materias/economia-emprendimiento-y-actividad-empresarial.json) — [PDF, Decreto 83/2022, anexo II, pp. 110–115](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=110)
+- [x] Economía — [JSON](data/es-cm/bachillerato/materias/economia.json) — [PDF, Decreto 83/2022, anexo II, pp. 115–120](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=115)
+- [x] Educación Física — [JSON](data/es-cm/bachillerato/materias/educacion-fisica.json) — [PDF, Decreto 83/2022, anexo II, pp. 120–127](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=120)
+- [x] Empresa y Diseño de Modelos de Negocio — [JSON](data/es-cm/bachillerato/materias/empresa-y-diseno-de-modelos-de-negocio.json) — [PDF, Decreto 83/2022, anexo II, pp. 127–132](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=127)
+- [x] Filosofía — [JSON](data/es-cm/bachillerato/materias/filosofia.json) — [PDF, Decreto 83/2022, anexo II, pp. 132–139](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=132)
+- [x] Física y Química — [JSON](data/es-cm/bachillerato/materias/fisica-y-quimica.json) — [PDF, Decreto 83/2022, anexo II, pp. 139–145](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=139)
+- [x] Física — [JSON](data/es-cm/bachillerato/materias/fisica.json) — [PDF, Decreto 83/2022, anexo II, pp. 145–150](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=145)
+- [x] Fundamentos Artísticos — [JSON](data/es-cm/bachillerato/materias/fundamentos-artisticos.json) — [PDF, Decreto 83/2022, anexo II, pp. 150–156](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=150)
+- [x] Fundamentos de Administración y Gestión — [JSON](data/es-cm/bachillerato/materias/fundamentos-de-administracion-y-gestion.json) — [PDF, Decreto 83/2022, anexo II, pp. 156–160](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=156)
+- [x] Geografía — [JSON](data/es-cm/bachillerato/materias/geografia.json) — [PDF, Decreto 83/2022, anexo II, pp. 160–166](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=160)
+- [x] Geología y Ciencias Ambientales — [JSON](data/es-cm/bachillerato/materias/geologia-y-ciencias-ambientales.json) — [PDF, Decreto 83/2022, anexo II, pp. 167–173](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=167)
+- [x] Griego — [JSON](data/es-cm/bachillerato/materias/griego.json) — [PDF, Decreto 83/2022, anexo II, pp. 173–183](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=173)
+- [x] Historia de España — [JSON](data/es-cm/bachillerato/materias/historia-de-espana.json) — [PDF, Decreto 83/2022, anexo II, pp. 183–191](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=183)
+- [x] Historia de la Música y de la Danza — [JSON](data/es-cm/bachillerato/materias/historia-de-la-musica-y-de-la-danza.json) — [PDF, Decreto 83/2022, anexo II, pp. 191–195](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=191)
+- [x] Historia del Arte — [JSON](data/es-cm/bachillerato/materias/historia-del-arte.json) — [PDF, Decreto 83/2022, anexo II, pp. 195–202](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=195)
+- [x] Historia del Mundo Contemporáneo — [JSON](data/es-cm/bachillerato/materias/historia-del-mundo-contemporaneo.json) — [PDF, Decreto 83/2022, anexo II, pp. 202–210](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=202)
+- [x] Historia de la Filosofía — [JSON](data/es-cm/bachillerato/materias/historia-de-la-filosofia.json) — [PDF, Decreto 83/2022, anexo II, pp. 210–216](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=210)
+- [x] Investigación y Desarrollo Científico — [JSON](data/es-cm/bachillerato/materias/investigacion-y-desarrollo-cientifico.json) — [PDF, Decreto 83/2022, anexo II, pp. 216–220](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=216)
+- [x] Latín — [JSON](data/es-cm/bachillerato/materias/latin.json) — [PDF, Decreto 83/2022, anexo II, pp. 220–230](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=220)
+- [x] Lengua Castellana y Literatura — [JSON](data/es-cm/bachillerato/materias/lengua-castellana-y-literatura.json) — [PDF, Decreto 83/2022, anexo II, pp. 230–244](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=230)
+- [x] Lenguaje y Práctica Musical — [JSON](data/es-cm/bachillerato/materias/lenguaje-y-practica-musical.json) — [PDF, Decreto 83/2022, anexo II, pp. 244–248](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=244)
+- [x] Lengua Extranjera — [JSON](data/es-cm/bachillerato/materias/lengua-extranjera.json) — [PDF, Decreto 83/2022, anexo II, pp. 248–259](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=248)
+- [x] Literatura Dramática — [JSON](data/es-cm/bachillerato/materias/literatura-dramatica.json) — [PDF, Decreto 83/2022, anexo II, pp. 259–265](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=259)
+- [x] Literatura Universal — [JSON](data/es-cm/bachillerato/materias/literatura-universal.json) — [PDF, Decreto 83/2022, anexo II, pp. 265–271](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=265)
+- [x] Matemáticas Aplicadas a las Ciencias Sociales — [JSON](data/es-cm/bachillerato/materias/matematicas-aplicadas-a-las-ciencias-sociales.json) — [PDF, Decreto 83/2022, anexo II, pp. 271–281](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=271)
+- [x] Matemáticas Generales — [JSON](data/es-cm/bachillerato/materias/matematicas-generales.json) — [PDF, Decreto 83/2022, anexo II, pp. 281–289](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=281)
+- [x] Matemáticas — [JSON](data/es-cm/bachillerato/materias/matematicas.json) — [PDF, Decreto 83/2022, anexo II, pp. 289–300](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=289)
+- [x] Movimientos Culturales y Artísticos — [JSON](data/es-cm/bachillerato/materias/movimientos-culturales-y-artisticos.json) — [PDF, Decreto 83/2022, anexo II, pp. 300–305](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=300)
+- [x] Proyectos Artísticos de Música, Danza y Arte Dramático — [JSON](data/es-cm/bachillerato/materias/proyectos-artisticos-de-musica-danza-y-arte-dramatico.json) — [PDF, Decreto 83/2022, anexo II, pp. 305–309](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=305)
+- [x] Proyectos Artísticos — [JSON](data/es-cm/bachillerato/materias/proyectos-artisticos.json) — [PDF, Decreto 83/2022, anexo II, pp. 309–313](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=309)
+- [x] Psicología — [JSON](data/es-cm/bachillerato/materias/psicologia.json) — [PDF, Decreto 83/2022, anexo II, pp. 313–317](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=313)
+- [x] Química — [JSON](data/es-cm/bachillerato/materias/quimica.json) — [PDF, Decreto 83/2022, anexo II, pp. 317–324](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=317)
+- [x] Técnicas de Expresión Gráfico-plástica — [JSON](data/es-cm/bachillerato/materias/tecnicas-de-expresion-grafico-plastica.json) — [PDF, Decreto 83/2022, anexo II, pp. 324–329](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=324)
+- [x] Tecnología e Ingeniería — [JSON](data/es-cm/bachillerato/materias/tecnologia-e-ingenieria.json) — [PDF, Decreto 83/2022, anexo II, pp. 329–337](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=329)
+- [x] Volumen — [JSON](data/es-cm/bachillerato/materias/volumen.json) — [PDF, Decreto 83/2022, anexo II, pp. 337–341](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=337)
+- [x] Unión Europea — [JSON](data/es-cm/bachillerato/materias/union-europea.json) — [PDF, Decreto 19/2024, anexo II, pp. 6–10](sources/es-cm/normativa/bachillerato/2024-04-09-decreto-19-2024-modificacion-bachillerato.pdf#page=6)
+
 ### CFGB — ámbitos comunes
 
 - [ ] Ciencias Aplicadas — [Decreto 82/2022, anexo V, pp. 251–259](sources/es-cm/normativa/eso/2022-07-12-decreto-82-2022-curriculo-eso-cfgb.pdf#page=251)
 - [ ] Comunicación y Ciencias Sociales — [Decreto 82/2022, anexo V, pp. 259–268](sources/es-cm/normativa/eso/2022-07-12-decreto-82-2022-curriculo-eso-cfgb.pdf#page=259)
-
-Bachillerato se incorporará al inventario al desglosar su anexo.

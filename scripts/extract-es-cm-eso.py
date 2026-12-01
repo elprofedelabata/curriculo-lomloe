@@ -260,7 +260,7 @@ def knowledge(lines: list[Line], area_code: str, course: int, variant: str = "")
                 for words in node["items"]:
                     number += 1
                     text = joined(words)
-                    if area_code == "UE" and text.startswith("Órganos e instituciones principales"):
+                    if area_code == "UE" and course == 4 and text.startswith("Órganos e instituciones principales"):
                         assert "Parlamento Comisión y Consejo" in text
                         text = text.replace("Parlamento Comisión y Consejo", "Parlamento, Comisión y Consejo")
                     items.append({

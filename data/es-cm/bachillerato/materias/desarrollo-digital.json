@@ -1,0 +1,883 @@
+{
+  "$schema": "../../../../schemas/materia.schema.json",
+  "schemaVersion": "0.8.0",
+  "id": "es-cm.bachillerato.desarrollo-digital",
+  "territorio": "es-cm",
+  "etapa": "bachillerato",
+  "materia": {
+    "codigo": "DD",
+    "nombre": {
+      "es": "Desarrollo Digital"
+    },
+    "cursos": [
+      {
+        "curso": 1,
+        "caracter": "optativa"
+      }
+    ]
+  },
+  "vigencia": {
+    "entradaEnVigor": "2022-07-15",
+    "aplicableDesdeCurso": "2022/2023",
+    "hasta": null,
+    "estado": "vigente"
+  },
+  "fuentes": [
+    {
+      "id": "es-cm-bachillerato-decreto-83-2022",
+      "tipo": "decreto",
+      "titulo": "Decreto 83/2022, de 12 de julio, por el que se establece la ordenación y el currículo de Bachillerato en la comunidad autónoma de Castilla-La Mancha.",
+      "publicacion": "Diario Oficial de Castilla-La Mancha",
+      "numero": "134",
+      "fechaPublicacion": "2022-07-14",
+      "cve": "2022/6706",
+      "urlOficial": "https://docm.jccm.es/docm/eli/es-cm/d/2022/07/12/83/dof/spa/pdf",
+      "urlVerificacion": "https://docm.jccm.es/docm/eli/es-cm/d/2022/07/12/83/dof/spa/pdf",
+      "paginasMateria": {
+        "desde": 80,
+        "hasta": 85
+      },
+      "anexo": "II"
+    },
+    {
+      "id": "es-cm-bachillerato-decreto-19-2024",
+      "tipo": "decreto",
+      "titulo": "Decreto 19/2024, de 9 de abril, por el que se modifica el Decreto 83/2022, de 12 de julio, por el que se establece la ordenación y el currículo de Bachillerato en la comunidad autónoma de Castilla-La Mancha.",
+      "publicacion": "Diario Oficial de Castilla-La Mancha",
+      "numero": "74",
+      "fechaPublicacion": "2024-04-16",
+      "cve": "2024/2817",
+      "urlOficial": "https://docm.jccm.es/docm/eli/es-cm/d/2024/04/09/19/dof/spa/pdf",
+      "urlVerificacion": "https://docm.jccm.es/docm/eli/es-cm/d/2024/04/09/19/dof/spa/pdf",
+      "paginasMateria": {
+        "desde": 11,
+        "hasta": 15
+      },
+      "anexo": "IV"
+    }
+  ],
+  "introduccion": {
+    "es": [
+      "La adquisición de capacidades en el ámbito de la digitalización es un pilar básico para el desarrollo personal y profesional de los ciudadanos. La conexión global de los dispositivos está creando nuevas formas de comunicación y cambia el paradigma de las relaciones entre individuos en cualquier ámbito, generando un rápido progreso tecnológico y social, que requiere nuevos saberes y destrezas que eviten la brecha digital.",
+      "La materia de Desarrollo Digital persigue dar continuidad a las materias afines cursadas en la etapa de Educación Secundaria Obligatoria y contribuir a la consecución de las competencias y los objetivos previstos para la etapa de Bachillerato, proporcionando un conjunto de saberes que permita dar solución a variadas necesidades digitales en su entorno de trabajo y permita adoptar actitudes responsables y críticas en el uso de la tecnología.",
+      "La materia se organiza en seis bloques de saberes básicos que se deben plantear a través de proyectos o situaciones de aprendizaje de carácter práctico.",
+      "El bloque «Dispositivos digitales y sistemas operativos», aborda los métodos de instalación y gestión de los dispositivos del entorno personal de trabajo, indagando tanto en la parte física del ordenador(hardware) como en el sistema operativo que sirve de base para la ejecución de aplicaciones. También se hace referencia a los dispositivos conectados (IoT) que permiten la interacción con el entorno doméstico de forma remota.",
+      "El bloque «Sistemas interconectados», hace referencia a los fundamentos de internet y las redes de dispositivos en particular. Se aporta una visión global del flujo de datos entre dispositivos electrónicos. conociendo distintas topologías y formas de conexión entre equipos, tanto en el ámbito del ordenador personal como con dispositivos móviles y conectados (IoT).",
+      "El bloque «Producción digital de contenidos», tiene como finalidad el desarrollo de productos digitales, bien para el intercambio de información a través de documentos, elementos gráficos y datos, bien para la expresión de ideas mediante la realización de productos visuales y multimedia.",
+      "El bloque «Programación de dispositivos», introduce al alumnado en la creación de programas informáticos, mediante lenguajes de programación que permitan resolver tareas o algoritmos sencillos y evaluar el proceso de desarrollo de una aplicación informática.",
+      "El bloque «Seguridad digital», plantea las medidas de protección de los dispositivos informáticos frente a amenazas y ataques de software malicioso. Asimismo, se abordan temas sobre el mantenimiento de la privacidad de los datos, violencia en la red, así como riesgos físicos y mentales del mal uso de la tecnología.",
+      "El bloque «Ciudadanía digital», plantea sistemas para la gestión online de los trámites administrativos y comerciales y, además, aporta una visión transversal en el uso de la tecnología relacionada con la ética de la información disponible en la red: análisis crítico, sesgos, uso de contenidos digitales respetando los tipos de licencias, así como los fundamentos de la inteligencia artificial y sus repercusiones sociales.",
+      "Para el desarrollo de la materia conviene que los saberes se enfoquen mediante un aprendizaje basado en proyectos o a través de situaciones de aprendizaje en prácticas contextualizadas. Así, el alumnado podrá resolver de forma competente y creativa necesidades concretas de su contexto personal, mejorando su motivación y compromiso con su entorno social y educativo."
+    ]
+  },
+  "competenciasEspecificas": [
+    {
+      "id": "ce-1",
+      "codigoOficial": "1",
+      "enunciado": {
+        "es": "Instalar y configurar dispositivos, identificando, resolviendo los problemas técnicos sencillos que puedan surgir y aplicando los conocimientos digitales de hardware y software, para gestionar las herramientas e instalaciones informáticas del entorno personal de aprendizaje empleadas para comunicarse, trabajar colaborativamente y compartir información."
+      },
+      "descripcion": {
+        "es": [
+          "El uso doméstico de las tecnologías digitales lleva asociado tareas de instalación, mantenimiento y resolución de problemas. Esta competencia plantea las habilidades que el alumnado necesita para gestionar, con autonomía y resiliencia, los dispositivos electrónicos de su entorno de trabajo. Se analizan aspectos fundamentales de los dispositivos, tanto los sistemas operativos como los componentes físicos(hardware) con una perspectiva general, enfocada a la resolución de problemas. Debido a la incorporación de dispositivos IoT a la vida cotidiana, bien sea a través de productos comerciales o de prototipos derivados de la cultura DiY (“Do it Yourself”), es imprescindible que el alumnado realice un análisis de esta tecnología emergente, mediante la programación o configuración de dispositivos, así como con las técnicas de monitorización y visualización de información en línea."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "STEM1",
+        "CD3",
+        "CD4",
+        "CPSAA1.1",
+        "CPSAA3.2",
+        "CE1"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+        "paginas": [
+          81
+        ]
+      }
+    },
+    {
+      "id": "ce-2",
+      "codigoOficial": "2",
+      "enunciado": {
+        "es": "Diseñar y configurar redes de equipos, comprendiendo el funcionamiento del flujo de información digital entre dispositivos y analizando las amenazas del entorno digital, para velar por la seguridad y la salud de las personas."
+      },
+      "descripcion": {
+        "es": [
+          "La llegada de Internet supuso un paso evolutivo en la forma de comunicación que impulsó importantes cambios sociales. Los objetivos que persigue esta competencia específica son que el alumnado conozca, por un lado, la evolución de las redes y sus repercusiones hasta nuestros días y, por otro, el diseño y la implementación de distintas configuraciones y tipos de conexión entre dispositivos electrónicos, tanto en el ámbito local como en el del llamado “internet de las cosas” (IoT), de manera experimental, mediante montajes físicos o simuladores.",
+          "Se abordará el conocimiento de los distintos componentes para la comunicación que integran redes locales y domésticas, así como las tecnologías alámbricas e inalámbricas más comunes. Asimismo, se investigará sobre los dispositivos de funcionamiento en línea (IoT) y sobre la trazabilidad de la información valorando, además, de manera crítica, los riesgos de seguridad y privacidad asociados a estos dispositivos."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL3",
+        "STEM2",
+        "STEM3",
+        "STEM4",
+        "CD1",
+        "CD2",
+        "CD3",
+        "CD4",
+        "CD5",
+        "CPSAA4",
+        "CC1",
+        "CE3"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+        "paginas": [
+          81
+        ]
+      }
+    },
+    {
+      "id": "ce-3",
+      "codigoOficial": "3",
+      "enunciado": {
+        "es": "Producir y utilizar contenidos digitales destinados a la expresión de ideas, al intercambio de información y comunicación, teniendo en cuenta las normas de uso de materiales y herramientas en la red, para fomentar la creatividad, la colaboración inclusiva, así como el uso responsable y ético de la tecnología."
+      },
+      "descripcion": {
+        "es": [
+          "Esta competencia específica tiene como objetivo que el alumnado utilice distintas herramientas para producir contenidos digitales de distinta naturaleza tecnológica, tanto para intercambiar información en forma de textos, datos y formatos numéricos, como para la representación de ideas de origen científico o artístico, a través de la creación de producciones multimedia.",
+          "Las tecnologías asociadas a la producción digital avanzan rápidamente, evolucionando hacia una simplificación de los procedimientos, lo que les convierte en adecuadas para su empleo en el entorno académico. El modelado de productos en 3D, la impresión de objetos, la realidad aumentada o la edición de vídeo son ejemplos de tecnologías disponibles para que el alumnado pueda desarrollar su creatividad, así como su capacidad comunicativa, a través del diseño y la producción de materiales digitales. El proceso de producción requiere búsquedas de información en línea, que implica el conocimiento y respeto de las licencias de uso para la descarga y reutilización de materiales.",
+          "Igualmente se ha de realizar la búsqueda y selección de programas adecuados para la implementación del producto final, dentro de las posibilidades de nuestro entorno de trabajo. Asimismo, debe fomentarse la capacidad del alumnado en la investigación y aprendizaje autónomos de los métodos y técnicas específicas para la creación del producto digital. En cada una de las fases desarrolladas se fomentará la creatividad y la colaboración, desde un enfoque inclusivo."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL3",
+        "STEM3",
+        "STEM4",
+        "CD1",
+        "CD2",
+        "CD3",
+        "CD5",
+        "CPSAA3.1",
+        "CE3",
+        "CCEC3.1",
+        "CCEC4.1"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+        "paginas": [
+          81,
+          82
+        ]
+      }
+    },
+    {
+      "id": "ce-4",
+      "codigoOficial": "4",
+      "enunciado": {
+        "es": "Crear soluciones tecnológicas innovadoras, desarrollando algoritmos con tecnologías digitales, de forma individual o colectiva, respetando las licencias de uso en la reutilización de código fuente, además de mostrar interés por el empleo y la evolución de las tecnologías digitales, para dar respuesta a necesidades concretas en diferentes contextos."
+      },
+      "descripcion": {
+        "es": [
+          "Esta competencia específica tiene como objetivo que el alumnado desarrolle algoritmos, en un entorno de programación adecuado, que resuelvan distintos problemas o situaciones. Para la creación de algoritmos a través de tecnologías digitales se requiere la habilitación de un entorno de desarrollo con herramientas de programación integradas.",
+          "Existen tareas con procesos repetitivos como el tratamiento y explotación de datos, gráficos o animaciones que pueden ser implementados mediante programas, usando un lenguaje de programación adecuado. Esto permitirá desarrollar capacidades relacionadas con el pensamiento abstracto, la organización y secuenciación de eventos y la toma de decisiones, así como aplicar distintas destrezas científicas o artísticas en un contexto digital. En la red global se dispone de distintos entornos de desarrollo libres que facilitan la creación de programas. La selección de uno de ellos dependerá de la disponibilidad de requerimientos técnicos y de la complejidad de la aplicación a realizar. Asimismo, debe fomentarse el aprendizaje y la documentación con las fuentes de información disponibles en línea para el desarrollo de la autonomía y resiliencia necesarias, durante el proceso de creación de programas."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "STEM1",
+        "STEM2",
+        "STEM3",
+        "STEM4",
+        "CD1",
+        "CD2",
+        "CD3",
+        "CD4",
+        "CD5",
+        "CPSAA1.1",
+        "CE3"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+        "paginas": [
+          82
+        ]
+      }
+    },
+    {
+      "id": "ce-5",
+      "codigoOficial": "5",
+      "enunciado": {
+        "es": "Evaluar los riesgos asociados a problemas de seguridad en las tecnologías digitales, analizando las amenazas existentes en el entorno digital y aplicando medidas de protección de dispositivos y datos personales, para promover un uso crítico, legal, seguro y saludable de dichas tecnologías."
+      },
+      "descripcion": {
+        "es": [
+          "Esta competencia indaga en los aspectos relevantes de la seguridad informática, tanto en el ámbito técnico, referido a las vulnerabilidades en dispositivos, como en el ámbito de la salud personal, conociendo las repercusiones físicas y mentales provocadas por la exposición prolongada a dispositivos.",
+          "El alumnado investigará sobre los distintos medios de bloqueo y eliminación de virus informáticos y la mejora de las vulnerabilidades en los dispositivos. También deberá reflexionar sobre las consecuencias de la hiperconexión y la adicción a dispositivos electrónicos.",
+          "Para detectar las amenazas que afectan a la privacidad de los datos en la red, se deben conocer las condiciones de servicio de espacios de trabajo u ocio, como por ejemplo redes sociales y buscadores, pudiendo configurarlas para reducir la huella digital generada en internet."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL3",
+        "STEM5",
+        "CD1",
+        "CD4",
+        "CPSAA1.2",
+        "CPSAA4",
+        "CC3"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+        "paginas": [
+          82
+        ]
+      }
+    },
+    {
+      "id": "ce-6",
+      "codigoOficial": "6",
+      "enunciado": {
+        "es": "Ejercer una ciudadanía digital crítica, conociendo las distintas posibilidades legales existentes para la creación, el uso e intercambio de contenidos digitales en la red e identificando sus repercusiones, para hacer un uso activo, responsable, cívico, sostenible y reflexivo de la tecnología."
+      },
+      "descripcion": {
+        "es": [
+          "Esta competencia aborda el tema del ejercicio de una ciudadanía digital activa, mediante la participación en distintas actividades en línea y la adquisición de conocimiento, a través de la selección crítica y fiable de la información.",
+          "El uso extendido de las gestiones a realizar con tecnologías digitales implica que, cada vez más, servicios públicos y privados demandan que la ciudadanía interactúe en medios digitales, por lo que el conocimiento de estas gestiones es necesario para garantizar el correcto aprovechamiento de la tecnología, así como para hacer consciente al alumnado de la brecha social de acceso y uso que existe para diversos colectivos, además del impacto ecológico y social de las mismas.",
+          "Asimismo, en el contexto de las redes sociales y comunidades de creación e intercambio de contenidos, se requiere que los alumnos y las alumnas indaguen y reflexionen sobre las normas de conducta que les permitan una convivencia saludable.",
+          "En esta competencia específica se incorporan la propiedad intelectual y las licencias de contenidos digitales que servirán de guía al alumnado, para favorecer un uso apropiado en el intercambio de información y productos digitales. También se incluye el paradigma del software libre, cuyos principios éticos conducen a una sociedad digital más libre.",
+          "La inteligencia artificial está revolucionando múltiples aspectos de la vida y, por supuesto, la tecnología digital, consiguiendo hitos tecnológicos no alcanzados hasta ahora. Gracias a la evolución de la capacidad de cómputo de las máquinas y a la ingeniería de datos, se han implementado algoritmos de aprendizaje profundo, que hacen que las propias máquinas demuestren conductas “inteligentes”. Esta competencia permitirá al alumnado discutir, desde una perspectiva ética, las ventajas e inconvenientes asociados a esta nueva tecnología y sus implicaciones sociales."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CD1",
+        "CD2",
+        "CD3",
+        "CD4",
+        "CD5",
+        "CPSAA1.2",
+        "CC1",
+        "CC2",
+        "CC3",
+        "CC4",
+        "CE1"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+        "paginas": [
+          82,
+          83
+        ]
+      }
+    }
+  ],
+  "desarrollos": [
+    {
+      "curso": 1,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-1-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Identificar y resolver problemas técnicos sencillos, analizando componentes y funciones de los dispositivos digitales, evaluando las soluciones de manera crítica y reformulando el procedimiento, en caso necesario."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              83
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Conectar y gestionar dispositivos en línea, seleccionando las plataformas apropiadas para la publicación de información y datos, siguiendo las normas básicas de seguridad en la red."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              83
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-3",
+          "codigoOficial": "1.3",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Instalar y mantener sistemas operativos, configurando sus características en función de sus necesidades personales."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              83
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Diseñar y planificar redes locales, aplicando los conocimientos y procesos asociados a sistemas de comunicación alámbrica e inalámbrica, siguiendo las normas y valorando los riesgos de seguridad asociados."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              83
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Buscar y seleccionar información en función de sus necesidades, respetando las condiciones y licencias de uso, con sentido crítico y siguiendo normas básicas de seguridad en la red."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              83
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-2",
+          "codigoOficial": "3.2",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Crear contenidos digitales, de forma individual o colectiva, seleccionando las herramientas apropiadas para su producción, respetando los derechos de autor y las licencias de uso."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              83
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-3",
+          "codigoOficial": "3.3",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Intercambiar información y productos digitales, a través de entornos colaborativos en línea, publicando contenidos digitales creativos, con una actitud proactiva y respetuosa."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              83
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-1",
+          "codigoOficial": "4.1",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Seleccionar el entorno de programación adecuado, investigando su idoneidad entre distintas soluciones posibles para el desarrollo y depuración de programas, con actitud crítica y teniendo en cuenta criterios de rendimiento y adaptabilidad a los dispositivos."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              83
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-2",
+          "codigoOficial": "4.2",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Diseñar programas sencillos que resuelvan necesidades tecnológicas concretas, creando algoritmos específicos mediante entornos de programación, de manera individual o colectiva, proponiendo las licencias de uso y teniendo en cuenta criterios de accesibilidad y durabilidad."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              83
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-1",
+          "codigoOficial": "5.1",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Aplicar medidas de seguridad preventivas y correctivas sobre los dispositivos digitales, instalando y configurando programas de protección."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              83
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-2",
+          "codigoOficial": "5.2",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Proteger los datos personales y la huella digital generada en internet, configurando las condiciones del servicio de las redes sociales, buscadores y espacios virtuales de trabajo."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              84
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-3",
+          "codigoOficial": "5.3",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Identificar los riesgos en la red y promover prácticas seguras en el uso de la tecnología digital, analizando las situaciones y entornos que representen amenazas para el bienestar físico y mental de las personas."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              84
+            ]
+          }
+        },
+        {
+          "id": "cri-1-6-1",
+          "codigoOficial": "6.1",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Hacer un uso ético de las herramientas y contenidos digitales, respetando las licencias de uso y la propiedad intelectual, reconociendo las implicaciones legales en su uso y distribución, así como los sesgos asociados en el manejo de datos."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              84
+            ]
+          }
+        },
+        {
+          "id": "cri-1-6-2",
+          "codigoOficial": "6.2",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Reconocer las aportaciones de las tecnologías digitales en las gestiones administrativas y el comercio electrónico, analizando los métodos de acceso, uso e impacto ecosocial, siendo conscientes de la brecha digital y el aprovechamiento de dichas tecnologías para diversos colectivos."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              84
+            ]
+          }
+        },
+        {
+          "id": "cri-1-6-3",
+          "codigoOficial": "6.3",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Valorar la importancia de la libertad de expresión que ofrecen los medios digitales conectados, analizando, de forma crítica, los mensajes que se reciben y transmiten, teniendo en cuenta su objetividad, ideología, intencionalidad, sesgos y caducidad."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+            "paginas": [
+              84
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "es": "Dispositivos digitales y sistemas operativos"
+          },
+          "saberes": [
+            {
+              "id": "DD.1.A.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Arquitectura de ordenadores: elementos, montaje y resolución de problemas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            },
+            {
+              "id": "DD.1.A.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Dispositivos móviles y conectados (IoT): Elementos y aplicaciones."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            },
+            {
+              "id": "DD.1.A.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Sistemas operativos: Tipos, instalación y configuración."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "es": "Sistemas interconectados"
+          },
+          "saberes": [
+            {
+              "id": "DD.1.B.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Fundamentos de internet y servicios en línea, como pueden ser: streaming de vídeo, correo web, medios sociales y aplicaciones."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            },
+            {
+              "id": "DD.1.B.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Redes de dispositivos: configuración en el ámbito local y doméstico, tipos de conexiones y salida a internet."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            },
+            {
+              "id": "DD.1.B.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Dispositivos IoT: Conexión, almacenamiento y monitorización de datos en internet."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "C",
+          "nombre": {
+            "es": "Producción digital de contenidos"
+          },
+          "saberes": [
+            {
+              "id": "DD.1.C.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Selección de fuentes de información"
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            },
+            {
+              "id": "DD.1.C.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Edición de textos, hoja de cálculo y base de datos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            },
+            {
+              "id": "DD.1.C.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Edición multimedia: imagen, sonido y vídeo."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            },
+            {
+              "id": "DD.1.C.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Modelado 3D y animación. Realidad virtual y aumentada."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            },
+            {
+              "id": "DD.1.C.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Publicación de contenidos en plataformas en línea y redes sociales."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "D",
+          "nombre": {
+            "es": "Programación de dispositivos"
+          },
+          "saberes": [
+            {
+              "id": "DD.1.D.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Herramientas para la creación de programas o aplicaciones."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            },
+            {
+              "id": "DD.1.D.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Estructuras básicas de un lenguaje de programación."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            },
+            {
+              "id": "DD.1.D.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Elementos de un programa: datos, variables, operaciones aritméticas y lógicas, funciones, bucles y condicionales."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            },
+            {
+              "id": "DD.1.D.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Diagramas de flujo."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            },
+            {
+              "id": "DD.1.D.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Algoritmos para la resolución de problemas, diseño de aplicaciones y depuración."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "E",
+          "nombre": {
+            "es": "Seguridad digital"
+          },
+          "saberes": [
+            {
+              "id": "DD.1.E.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Seguridad en dispositivos. Medidas para hacer frente a amenazas y ataques a los dispositivos por parte de software malicioso."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            },
+            {
+              "id": "DD.1.E.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Seguridad en la protección de la privacidad de los datos. Gestión de la identidad y la huella digital en internet. Medidas preventivas. Configuración de redes sociales."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            },
+            {
+              "id": "DD.1.E.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Seguridad en las personas. Riesgos para la salud física y mental provocados por la hiperconexión. Reputación personal en redes sociales. Situaciones de violencia en la red."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  84
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "F",
+          "nombre": {
+            "es": "Ciudadanía digital"
+          },
+          "saberes": [
+            {
+              "id": "DD.1.F.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Interacción social en la red: libertad de expresión y etiqueta digital. Uso crítico de la información y detección de noticias falsas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  85
+                ]
+              }
+            },
+            {
+              "id": "DD.1.F.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Ética en el uso de materiales y herramientas digitales en la red: propiedad intelectual, licencias de uso, cesión de datos personales, principios del software libre, obsolescencia programada."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  85
+                ]
+              }
+            },
+            {
+              "id": "DD.1.F.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Inteligencia artificial: fundamentos y sesgos asociados al aprendizaje automático."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  85
+                ]
+              }
+            },
+            {
+              "id": "DD.1.F.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Gestiones administrativas: servicios públicos en línea, registros digitales y certificados oficiales."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  85
+                ]
+              }
+            },
+            {
+              "id": "DD.1.F.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Comercio electrónico: facturas digitales, sistemas de pago en línea y criptomonedas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  85
+                ]
+              }
+            },
+            {
+              "id": "DD.1.F.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Huella de carbono digital."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cm-bachillerato-decreto-83-2022",
+                "paginas": [
+                  85
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "estado": "revisado",
+    "fuenteComprobada": true,
+    "fechaUltimaRevision": "2026-12-01",
+    "metodo": "Extracción de texto y coordenadas del PDF y contraste independiente con Poppler.",
+    "notas": [
+      "La abreviatura de materia y los identificadores individuales de saberes son internos. Se conservan las letras de bloque de la fuente.",
+      "Los descriptores se vinculan a la competencia específica. El anexo publica los criterios y saberes por separado.",
+      "Los cursos y el carácter de oferta se contrastan con el articulado y el horario del anexo IV."
+    ]
+  }
+}
