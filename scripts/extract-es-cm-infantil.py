@@ -62,6 +62,8 @@ def joined(lines: list[Line]) -> str:
         # The annex wraps two hyphenated compounds across lines.
         space = "" if result.endswith("-") and line.text[0].islower() else " "
         result += space + line.text
+    for variant in ("Castilla la Mancha", "Castilla La Mancha", "Castilla- La Mancha", "Castilla La-Mancha"):
+        result = result.replace(variant, "Castilla-La Mancha")
     return result
 
 
@@ -204,8 +206,10 @@ def apply_editorial_changes(document: dict) -> None:
         assert target["es"].endswith("los animales que lo habitan")
         target["es"] += "."
         knowledge_items = developments[1]["bloquesSaberes"][2]["saberes"]
-        target = next(item["texto"] for item in knowledge_items if "Espacios protegidos de Castilla La Mancha" in item["texto"]["es"])
-        target["es"] = target["es"].replace("Castilla La Mancha", "Castilla-La Mancha", 1)
+        assert any("Espacios protegidos de Castilla-La Mancha" in item["texto"]["es"] for item in knowledge_items)
+        target = developments[1]["bloquesSaberes"][1]["saberes"][0]["texto"]
+        assert target["es"].endswith("deseos de conocimiento,")
+        target["es"] = target["es"][:-1] + "."
     else:
         for code, ending in (("3.1", "contextos formales e informales"), ("4.2", "la interpretación de mensajes")):
             target = criterion(2, code)
@@ -264,7 +268,7 @@ def extract() -> list[dict]:
             "competenciasEspecificas": specific,
             "desarrollos": developments,
             "revision": {
-                "estado": "revisado", "fuenteComprobada": True, "fechaUltimaRevision": "2026-11-05",
+                "estado": "revisado", "fuenteComprobada": True, "fechaUltimaRevision": "2026-12-01" if code in {"CA", "DEE"} else "2026-11-05",
                 "metodo": "Extracción del texto y las coordenadas del PDF, inspección visual y contraste independiente con Poppler.",
                 "notas": [
                     "Las competencias específicas y sus descriptores publicados son comunes a ambos ciclos. Los criterios y saberes se organizan por ciclo.",

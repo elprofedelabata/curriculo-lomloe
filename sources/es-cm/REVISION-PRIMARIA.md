@@ -1,6 +1,6 @@
 # Revisión de Primaria de Castilla-La Mancha
 
-El 5 de noviembre de 2026 quedaron cotejadas y revisadas las siete áreas. Las diez decisiones confirmadas y aplicadas están en el [registro de Castilla-La Mancha](../../incidencias/es-cm.md#primaria--decisiones-revisadas).
+El 5 de noviembre de 2026 quedaron cotejadas y revisadas las siete áreas. Las once decisiones confirmadas y aplicadas están en el [registro de Castilla-La Mancha](../../incidencias/es-cm.md#primaria--decisiones-revisadas).
 
 ## Cobertura
 
@@ -28,6 +28,8 @@ Cada JSON contiene la introducción del área, sus competencias específicas con
 Los criterios quedan vinculados a la competencia específica que los encabeza. Las listas `saberesBasicosRefs` quedan vacías porque el decreto publica ambos elementos por separado. Los 331 enlaces a descriptores se cotejan con el Perfil de salida del anexo I.
 
 La disposición final primera fija la implantación para 1.º, 3.º y 5.º en 2022/2023 y para 2.º, 4.º y 6.º en 2023/2024. La disposición final tercera fija la entrada en vigor el 15 de julio de 2022.
+
+La auditoría final del 1 de diciembre de 2026 retira el fragmento «educac» de `CM.1.B.06`. La decisión está confirmada y aplicada.
 
 ## Cotejo y reproducción
 

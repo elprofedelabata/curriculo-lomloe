@@ -64,7 +64,11 @@ def verify(source: Source, document: dict, config: tuple, valid_codes: set[str])
             source.take("CL3" if (code, number, ref) == ("CCS", "4", "CCL3") else ref)
         source.take(".")
         source.check_origin(item, start)
-    assert document["materia"]["cursos"] == [{"curso": course, "caracter": "ambito"} for course in (1, 2)]
+    course_codes = ("3163", "3164") if code == "CA" else ("3161", "3162")
+    assert document["materia"]["cursos"] == [
+        {"curso": course, "caracter": "ambito", "codigoOficial": official}
+        for course, official in zip((1, 2), course_codes, strict=True)
+    ]
     first, second = document["desarrollos"]
     assert (first["curso"], second["curso"]) == (1, 2)
     for key in ("criteriosEvaluacion", "bloquesSaberes"):
@@ -149,6 +153,10 @@ def main() -> None:
     assert len(valid_codes) == 34
     fp_text = compact(raw_pages(files[FP], 8, 8)[0])
     assert "cuyoscurrículoscompletosparaCastilla-LaManchaseestablecenenelanexoVdelDecreto82/2022" in fp_text
+    timetable = compact(raw_pages(files[FP], 10, 10)[0])
+    for label in ("3163. Ciencias aplicadas I", "3164. Ciencias aplicadas II.",
+                  "3161. Comunicación y Ciencias Sociales I", "3162. Comunicación y ciencias sociales II."):
+        assert compact(label) in timetable, label
     elements = descriptors = 0
     for config in AREAS:
         document = json.loads((DATA / f"{config[0]}.json").read_text(encoding="utf-8"))

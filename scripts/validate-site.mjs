@@ -38,7 +38,7 @@ const castillaLaManchaInfant = catalog.materias.filter((item) => item.territorio
 check(castillaLaManchaInfant.length === 3 && castillaLaManchaInfant.every((item) => item.revision?.estado === "revisado" && item.ciclos.map((cycle) => cycle.ciclo).join(",") === "1,2" && item.fuentes[0]?.id === "es-cm-infantil-decreto-80-2022"), "Infantil de Castilla-La Mancha debe conservar las tres áreas revisadas, ambos ciclos y su fuente.");
 check(castillaLaManchaInfant.reduce((sum, item) => sum + item.estadisticas.competencias, 0) === 12 && castillaLaManchaInfant.reduce((sum, item) => sum + item.estadisticas.criterios, 0) === 90 && castillaLaManchaInfant.reduce((sum, item) => sum + item.estadisticas.saberes, 0) === 174, "Los recuentos de Infantil de Castilla-La Mancha deben coincidir con el cotejo.");
 const castillaLaManchaInfantIncidents = catalog.incidencias.filter((item) => item.id.startsWith("CM-INF-"));
-check(castillaLaManchaInfantIncidents.length === 11 && castillaLaManchaInfantIncidents.every((item) => item.revisada), "Las once decisiones de Infantil de Castilla-La Mancha deben estar confirmadas.");
+check(castillaLaManchaInfantIncidents.length === 13 && castillaLaManchaInfantIncidents.every((item) => item.revisada), "Las 13 decisiones de Infantil de Castilla-La Mancha deben estar confirmadas.");
 const castillaLaManchaPrimary = catalog.materias.filter((item) => item.territorio === "es-cm" && item.etapa === "primaria");
 check(castillaLaManchaPrimary.length === 7 && castillaLaManchaPrimary.every((item) => item.revision?.estado === "revisado" && item.fuentes[0]?.id === "es-cm-primaria-decreto-81-2022"), "Las siete áreas de Primaria de Castilla-La Mancha deben figurar como revisadas con su fuente.");
 const castillaLaManchaPrimaryCounts = { competencias: 46, criterios: 305, saberes: 634, desarrollos: 19 };
@@ -49,7 +49,7 @@ check(castillaLaManchaPrimary.filter((item) => item.codigo !== "EVCE").every((it
 const castillaLaManchaLanguage = castillaLaManchaPrimary.find((item) => item.codigo === "LE");
 check(castillaLaManchaLanguage?.fuentes.map(({ id }) => id).join(",") === "es-cm-primaria-decreto-81-2022,es-cm-infantil-primaria-orden-75-2023,es-cm-infantil-primaria-correccion-orden-75-2023", "Lengua Extranjera debe enlazar el currículo común y las dos publicaciones sobre la segunda lengua.");
 const castillaLaManchaPrimaryIncidents = catalog.incidencias.filter((item) => item.id.startsWith("CM-PRIM-"));
-check(castillaLaManchaPrimaryIncidents.length === 10 && castillaLaManchaPrimaryIncidents.every((item) => item.revisada), "Las diez decisiones de Primaria de Castilla-La Mancha deben estar confirmadas.");
+check(castillaLaManchaPrimaryIncidents.length === 11 && castillaLaManchaPrimaryIncidents.every((item) => item.revisada), "Las once decisiones de Primaria de Castilla-La Mancha deben estar confirmadas.");
 const castillaLaManchaSecondary = catalog.materias.filter((item) => item.territorio === "es-cm" && item.etapa === "eso");
 check(castillaLaManchaSecondary.length === 31 && castillaLaManchaSecondary.every((item) => item.revision?.estado === "revisado"), "ESO de Castilla-La Mancha debe contener 31 currículos revisados.");
 const castillaLaManchaSecondaryCounts = { competencias: 182, criterios: 1050, saberes: 1996, desarrollos: 61 };
@@ -58,7 +58,7 @@ check(catalog.documentosNormativos.some((item) => item.id === "es-cm-eso-orden-1
 const castillaLaManchaDiversification = castillaLaManchaSecondary.filter((item) => item.fuentes[0]?.id === "es-cm-eso-orden-166-2022");
 check(castillaLaManchaDiversification.length === 2 && castillaLaManchaDiversification.every((item) => item.cursos.map(({ curso, caracter }) => `${curso}-${caracter}`).join(",") === "3-ambito,4-ambito"), "Deben figurar los dos ámbitos de Diversificación con desarrollo en 3.º y 4.º.");
 const castillaLaManchaSecondaryIncidents = catalog.incidencias.filter((item) => item.id.startsWith("CM-ESO-"));
-check(castillaLaManchaSecondaryIncidents.length === 11 && castillaLaManchaSecondaryIncidents.every((item) => item.revisada), "Las once decisiones de ESO de Castilla-La Mancha deben figurar como revisadas.");
+check(castillaLaManchaSecondaryIncidents.length === 15 && castillaLaManchaSecondaryIncidents.every((item) => item.revisada), "Las 15 decisiones de ESO de Castilla-La Mancha deben figurar como revisadas.");
 const castillaLaManchaBachillerato = catalog.materias.filter((item) => item.territorio === "es-cm" && item.etapa === "bachillerato");
 check(castillaLaManchaBachillerato.length === 50 && castillaLaManchaBachillerato.every((item) => item.revision?.estado === "revisado"), "Bachillerato de Castilla-La Mancha debe contener 50 currículos revisados.");
 check(castillaLaManchaBachillerato.filter((item) => item.fuentes[0]?.id === "es-cm-bachillerato-decreto-83-2022").length === 49, "El Decreto 83/2022 contiene 49 currículos propios.");
@@ -67,10 +67,11 @@ check(castillaLaManchaEurope?.fuentes[0]?.id === "es-cm-bachillerato-decreto-19-
 const castillaLaManchaBachCounts = { competencias: 302, criterios: 944, saberes: 1788, desarrollos: 63 };
 check(Object.entries(castillaLaManchaBachCounts).every(([key, total]) => castillaLaManchaBachillerato.reduce((sum, item) => sum + item.estadisticas[key], 0) === total), "Los recuentos de Bachillerato de Castilla-La Mancha deben coincidir con el cotejo.");
 const castillaLaManchaBachIncidents = catalog.incidencias.filter((item) => item.id.startsWith("CM-BACH-"));
-check(castillaLaManchaBachIncidents.length === 16 && castillaLaManchaBachIncidents.every((item) => item.revisada), "Las 16 decisiones de Bachillerato de Castilla-La Mancha deben figurar como confirmadas.");
+check(castillaLaManchaBachIncidents.length === 20 && castillaLaManchaBachIncidents.every((item) => item.revisada), "Las 20 decisiones de Bachillerato de Castilla-La Mancha deben figurar como confirmadas.");
 const castillaLaManchaBasic = catalog.materias.filter((item) => item.territorio === "es-cm" && item.etapa === "cfgb");
 check(castillaLaManchaBasic.length === 2 && castillaLaManchaBasic.every((item) => item.revision?.estado === "revisado" && item.fuentes[0]?.id === "es-cm-eso-cfgb-decreto-82-2022"), "Grado Básico de Castilla-La Mancha debe contener los dos ámbitos revisados con su fuente curricular.");
 check(castillaLaManchaBasic.every((item) => item.cursos.map(({ curso, caracter }) => `${curso}-${caracter}`).join(",") === "1-ambito,2-ambito" && item.fuentes.some((source) => source.id === "es-cm-cfgb-decreto-78-2024")), "Los dos ámbitos comunes deben conservar ambos cursos y la remisión de 2024.");
+check(castillaLaManchaBasic.every((item) => item.cursos.map((course) => course.codigoOficial).join(",") === (item.codigo === "CA" ? "3163,3164" : "3161,3162")), "Los ámbitos de CFGB de Castilla-La Mancha deben conservar sus códigos oficiales por curso.");
 const castillaLaManchaBasicCounts = { competencias: 16, criterios: 88, saberes: 236, desarrollos: 4 };
 check(Object.entries(castillaLaManchaBasicCounts).every(([key, total]) => castillaLaManchaBasic.reduce((sum, item) => sum + item.estadisticas[key], 0) === total), "Los recuentos de CFGB de Castilla-La Mancha deben coincidir con el cotejo.");
 const castillaLaManchaBasicIncidents = catalog.incidencias.filter((item) => item.id.startsWith("CM-CFGB-"));
@@ -261,7 +262,7 @@ check(catalog.optativasAbiertas.every((item) => !catalog.materias.some((matter) 
 check(catalog.etapas.find((item) => item.territorio === "es-as" && item.codigo === "bachillerato")?.optativasAbiertas === 3, "La etapa de Bachillerato de Asturias no refleja sus tres optativas abiertas.");
 const asturiasProgress = catalog.progreso.find((item) => item.territorio === "es-as");
 check(asturiasProgress?.etapas.bachillerato.estado === "completo" && asturiasProgress.etapas.bachillerato.etiqueta === "48/48", "Los 48 currículos estructurables de Bachillerato de Asturias deben figurar como completos.");
-check(catalog.incidencias.length === 402, `Se esperaban 402 incidencias y hay ${catalog.incidencias.length}.`);
+check(catalog.incidencias.length === 413, `Se esperaban 413 incidencias y hay ${catalog.incidencias.length}.`);
 check(catalog.incidencias.every((item) => typeof item.revisada === "boolean"), "Hay incidencias sin estado de revisión válido.");
 check(new Set(catalog.materias.map((item) => item.id)).size === catalog.materias.length, "Hay ID de materia duplicados.");
 check(new Set(catalog.incidencias.map((item) => item.id)).size === catalog.incidencias.length, "Hay ID de incidencia duplicados.");

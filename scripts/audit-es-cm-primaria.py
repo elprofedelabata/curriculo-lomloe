@@ -97,7 +97,10 @@ def verify_sabers(source: Source, development: dict, code: str, dimension: int) 
                 text = saber["texto"]["es"]
                 assert saber["codigoOficial"] is None
                 marker = "-"
-                if code == "EF" and dimension in (2, 3):
+                if saber["id"] == "CM.1.B.06":
+                    assert text == "Estrategias básicas de trabajo en equipo."
+                    text = "Estrategias básicas de trabajo en equipo.educac"
+                elif code == "EF" and dimension in (2, 3):
                     text = text.replace("de manera no específica", "de manera no especifica")
                     text = text.replace("Valoración de la condición física orientada a la salud",
                                         "Valoración de la condición física orientadas a la salud")

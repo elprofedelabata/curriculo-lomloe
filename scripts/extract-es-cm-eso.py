@@ -126,6 +126,8 @@ def joined(lines: list[Line]) -> str:
     for line in lines[1:]:
         sep = "" if text.endswith("-") and line.text[0].isalpha() else " "
         text += sep + line.text
+    for variant in ("Castilla la Mancha", "Castilla La Mancha", "Castilla- La Mancha", "Castilla La-Mancha"):
+        text = text.replace(variant, "Castilla-La Mancha")
     return text
 
 
@@ -372,6 +374,10 @@ def extract(*, selected: str | None = None) -> list[dict]:
                     "La introducción incorpora la mención de «Salud y enfermedad» de la corrección de errores de febrero de 2024.",
                     "El desarrollo común de primero a tercero se reproduce en 1.º y 3.º, los cursos en que se imparte. 4.º es de opción y tiene un desarrollo propio.",
                 ])
+            if code in {"LE", "SLE"}:
+                original = "es ejemplo de implementación de tanto de estos compromisos"
+                assert sum(text.count(original) for text in intro) == 1
+                intro = [text.replace(original, "es ejemplo de implementación tanto de estos compromisos") for text in intro]
             if source_id == DIV:
                 notes.append("Los criterios y saberes del ámbito se publican conjuntamente para ambos cursos.")
             elif source_id != AMENDMENT and code != "DD":
@@ -409,7 +415,7 @@ def extract(*, selected: str | None = None) -> list[dict]:
                              "hasta": None, "estado": "vigente"},
                 "fuentes": references, "introduccion": {"es": intro}, "competenciasEspecificas": ce,
                 "desarrollos": developments, "revision": {"estado": "revisado", "fuenteComprobada": True,
-                    "fechaUltimaRevision": "2026-11-06",
+                    "fechaUltimaRevision": "2026-12-01" if code in {"LCL", "LE", "SLE", "MUS"} else "2026-11-06",
                     "metodo": "Extracción de texto y coordenadas del PDF y contraste con Poppler.",
                     "notas": notes},
             })

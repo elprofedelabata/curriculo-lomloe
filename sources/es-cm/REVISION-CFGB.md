@@ -10,6 +10,8 @@ El currículo de cada ámbito se publica para el conjunto del ciclo. El JSON rep
 
 Los descriptores se conservan por competencia específica. Los criterios y los saberes aparecen en listas separadas en el anexo. Las abreviaturas de los ámbitos y los identificadores individuales de saberes son internos del proyecto.
 
+El campo `codigoOficial` de cada curso conserva los códigos del anexo I del Decreto 78/2024. Ciencias Aplicadas usa 3163 en 1.º y 3164 en 2.º. Comunicación y Ciencias Sociales usa 3161 en 1.º y 3162 en 2.º. La auditoría final del 1 de diciembre de 2026 completó estos metadatos.
+
 La disposición final primera.2 del Decreto 82/2022 implanta el currículo en 1.º en 2022/2023 y en 2.º en 2023/2024, en la página 23. La actualización organizativa de 2024 se implanta en 1.º en 2024/2025 y en 2.º en 2025/2026, según la disposición final primera del Decreto 78/2024, en la página 9. El JSON fecha la entrada en vigor del currículo base el 15 de julio de 2022.
 
 La corrección de febrero de 2024 rectifica la presentación de los anexos del decreto y pasajes del anexo II de ESO. El Decreto 31/2024 modifica el ámbito profesional en el artículo 34.3.c. El texto de los dos ámbitos comunes procede del anexo V de 2022.

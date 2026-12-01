@@ -24,7 +24,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 - **Illes Balears:** 93 de 93
 - **Canarias:** 109 de 109 JSON revisados de las cinco etapas, incluidas las dos concreciones complementarias del silbo gomero
 - **Cantabria:** 102 de 102 JSON revisados de las cinco etapas, con 109 decisiones confirmadas y dos fichas de Diversificación por remisión.
-- **Castilla-La Mancha:** tres áreas de Infantil, siete de Primaria, 31 currículos de ESO, 50 de Bachillerato y los dos ámbitos comunes de CFGB revisados, con 54 decisiones confirmadas. Las fuentes de las cinco etapas están archivadas.
+- **Castilla-La Mancha:** tres áreas de Infantil, siete de Primaria, 31 currículos de ESO, 50 de Bachillerato y los dos ámbitos comunes de CFGB revisados, con 65 decisiones confirmadas. Las fuentes de las cinco etapas están archivadas.
 
 ## Andalucía
 
@@ -1004,7 +1004,7 @@ Las cinco etapas tienen sus fuentes de partida recopiladas. La [guía normativa]
 
 ### Infantil — áreas
 
-Tres JSON cotejados y revisados. El [informe de Infantil](sources/es-cm/REVISION-INFANTIL.md) detalla la extracción y el [registro de Castilla-La Mancha](incidencias/es-cm.md) reúne las 11 decisiones confirmadas.
+Tres JSON cotejados y revisados. El [informe de Infantil](sources/es-cm/REVISION-INFANTIL.md) detalla la extracción y el [registro de Castilla-La Mancha](incidencias/es-cm.md) reúne las 13 decisiones confirmadas.
 
 - [x] Crecimiento en Armonía — [JSON](data/es-cm/infantil/materias/crecimiento-en-armonia.json) — [Decreto 80/2022, anexo II, pp. 19–26](sources/es-cm/normativa/infantil/2022-07-12-decreto-80-2022-curriculo-infantil.pdf#page=19)
 - [x] Descubrimiento y Exploración del Entorno — [JSON](data/es-cm/infantil/materias/descubrimiento-y-exploracion-del-entorno.json) — [Decreto 80/2022, anexo II, pp. 26–31](sources/es-cm/normativa/infantil/2022-07-12-decreto-80-2022-curriculo-infantil.pdf#page=26)
@@ -1012,7 +1012,7 @@ Tres JSON cotejados y revisados. El [informe de Infantil](sources/es-cm/REVISION
 
 ### Primaria — áreas
 
-Siete JSON cotejados y revisados. El [informe de Primaria](sources/es-cm/REVISION-PRIMARIA.md) detalla la extracción y el [registro de Castilla-La Mancha](incidencias/es-cm.md#primaria--decisiones-revisadas) reúne las diez decisiones confirmadas.
+Siete JSON cotejados y revisados. El [informe de Primaria](sources/es-cm/REVISION-PRIMARIA.md) detalla la extracción y el [registro de Castilla-La Mancha](incidencias/es-cm.md#primaria--decisiones-revisadas) reúne las once decisiones confirmadas.
 
 - [x] Conocimiento del Medio Natural, Social y Cultural — [JSON](data/es-cm/primaria/materias/conocimiento-del-medio-natural-social-y-cultural.json) — [Decreto 81/2022, anexo II, pp. 26–41](sources/es-cm/normativa/primaria/2022-07-12-decreto-81-2022-curriculo-primaria.pdf#page=26)
 - [x] Educación Artística — [JSON](data/es-cm/primaria/materias/educacion-artistica.json) — [Decreto 81/2022, anexo II, pp. 42–49](sources/es-cm/normativa/primaria/2022-07-12-decreto-81-2022-curriculo-primaria.pdf#page=42)
@@ -1024,7 +1024,7 @@ Siete JSON cotejados y revisados. El [informe de Primaria](sources/es-cm/REVISIO
 
 ### ESO — materias y ámbitos de Diversificación
 
-Los 31 currículos están extraídos, cotejados y revisados. El [informe de ESO](sources/es-cm/REVISION-ESO.md) recoge el alcance y el [registro de Castilla-La Mancha](incidencias/es-cm.md#eso--decisiones-revisadas) reúne las once decisiones confirmadas.
+Los 31 currículos están extraídos, cotejados y revisados. El [informe de ESO](sources/es-cm/REVISION-ESO.md) recoge el alcance y el [registro de Castilla-La Mancha](incidencias/es-cm.md#eso--decisiones-revisadas) reúne las 15 decisiones confirmadas.
 
 - [x] Artes Escénicas, Danza y Folclore — [JSON](data/es-cm/eso/materias/artes-escenicas-danza-y-folclore.json) — [PDF, Decreto 82/2022, anexo II, pp. 34–38](sources/es-cm/normativa/eso/2022-07-12-decreto-82-2022-curriculo-eso-cfgb.pdf#page=34)
 - [x] Biología y Geología — [JSON](data/es-cm/eso/materias/biologia-y-geologia.json) — [PDF, Decreto 82/2022, anexo II, pp. 39–47](sources/es-cm/normativa/eso/2022-07-12-decreto-82-2022-curriculo-eso-cfgb.pdf#page=39)
@@ -1060,7 +1060,7 @@ Los 31 currículos están extraídos, cotejados y revisados. El [informe de ESO]
 
 ### Bachillerato — materias
 
-50 de 50 currículos extraídos, cotejados y revisados. El [informe de Bachillerato](sources/es-cm/REVISION-BACHILLERATO.md) detalla el alcance y el [registro de Castilla-La Mancha](incidencias/es-cm.md#bachillerato--decisiones-revisadas) reúne las 16 decisiones confirmadas y aplicadas.
+50 de 50 currículos extraídos, cotejados y revisados. El [informe de Bachillerato](sources/es-cm/REVISION-BACHILLERATO.md) detalla el alcance y el [registro de Castilla-La Mancha](incidencias/es-cm.md#bachillerato--decisiones-revisadas) reúne las 20 decisiones confirmadas y aplicadas.
 
 - [x] Análisis Musical — [JSON](data/es-cm/bachillerato/materias/analisis-musical.json) — [PDF, Decreto 83/2022, anexo II, pp. 30–35](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=30)
 - [x] Anatomía Aplicada — [JSON](data/es-cm/bachillerato/materias/anatomia-aplicada.json) — [PDF, Decreto 83/2022, anexo II, pp. 35–40](sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=35)

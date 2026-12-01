@@ -136,6 +136,10 @@ def verify(source: Source, document: dict, config: tuple, profile: str, errata: 
             assert compact(f"«{description[2]}»") in amendment
             description = [*description[:2], description[2].replace("vocabulario latino", "vocabulario griego")
                            .replace("textos latinos", "textos griegos"), *description[3:]]
+        if (code, n) == ("ECO", 5):
+            assert sum(text.count("sectores económicos de Castilla-La Mancha") for text in description) == 1
+            description = [text.replace("sectores económicos de Castilla-La Mancha", "sectores económicos de Castilla La Mancha")
+                           for text in description]
         for paragraph in description:
             source.take(paragraph)
         source.prefix(r"Estacompetenciaespecíficase(?:conecta|relaciona)conlossiguientesdescriptores:")
@@ -193,7 +197,11 @@ def verify(source: Source, document: dict, config: tuple, profile: str, errata: 
                 active = parent
             start = source.position
             source.heading(number)
-            source.take(criterion["texto"]["es"])
+            text = criterion["texto"]["es"]
+            if code == "ECO" and number in {"1.2", "3.2", "5.1"}:
+                assert "Castilla-La Mancha" in text
+                text = text.replace("Castilla-La Mancha", "Castilla La Mancha")
+            source.take(text)
             source.check_origin(criterion, start, source_id)
             assert criterion["competenciaEspecificaRef"] == f"ce-{active}" and not criterion["saberesBasicosRefs"]
             ids.append(criterion["id"])
@@ -218,6 +226,13 @@ def verify(source: Source, document: dict, config: tuple, profile: str, errata: 
                     assert len(node["saberes"]) == 1
                     start = heading_start
                 else:
+                    original_region = {
+                        "CTV.1.A.04": "Castilla- La Mancha", "CTV.2.A.04": "Castilla La Mancha",
+                        "GR.2.E.11": "Castilla La-Mancha", "LD.2.A.18": "Castilla- La Mancha",
+                    }.get(saber["id"])
+                    if original_region:
+                        assert "Castilla-La Mancha" in text
+                        text = text.replace("Castilla-La Mancha", original_region)
                     if code == "HE" and text.startswith("El golpe de Estado de 1936"):
                         assert compact("El golpe de Estado de 1936") in errata
                         text = text.replace("El golpe de Estado de 1936", "El golpe de estado de 1936", 1)

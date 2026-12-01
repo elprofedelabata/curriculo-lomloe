@@ -189,6 +189,10 @@ def audit_remaining(source: Source, document: dict, valid_codes: set[str], amend
         source.position = source.text.index(compact(title))
     source.heading(title)
     for paragraph in document["introduccion"]["es"]:
+        if code in {"LE", "SLE"} and paragraph.startswith("La lengua extranjera, como medio de comunicación universal"):
+            assert "implementación tanto de estos compromisos de Castilla-La Mancha" in paragraph
+            paragraph = paragraph.replace("implementación tanto de", "implementación de tanto de")
+            paragraph = paragraph.replace("compromisos de Castilla-La Mancha", "compromisos de Castilla La Mancha")
         source.take(paragraph)
     source.heading("Competencias específicas")
     descriptors = 0
@@ -256,6 +260,9 @@ def audit_remaining(source: Source, document: dict, valid_codes: set[str], amend
             start = source.position
             source.heading(number)
             text = criterion["texto"]["es"]
+            if code == "LCL" and dev["curso"] == 1 and number == "1.1":
+                assert "Castilla-La Mancha" in text
+                text = text.replace("Castilla-La Mancha", "Castilla la Mancha")
             if code == "LCL" and dev["curso"] == 3 and number == "1.1":
                 assert "Castilla-La Mancha" in text
                 text = text.replace("Castilla-La Mancha", "Castilla- La Macha")
@@ -279,6 +286,12 @@ def audit_remaining(source: Source, document: dict, valid_codes: set[str], amend
                 for saber in node["saberes"]:
                     start = source.position
                     text = saber["texto"]["es"]
+                    if saber["id"] == "LCL.1.A.03":
+                        assert "Castilla-La Mancha" in text
+                        text = text.replace("Castilla-La Mancha", "Castilla- La Mancha")
+                    if saber["id"] in {"MUS.1.B.04", "MUS.1.C.03", "MUS.4.B.03"}:
+                        assert "Castilla-La Mancha" in text
+                        text = text.replace("Castilla-La Mancha", "Castilla La Mancha")
                     if code == "UE":
                         text = text.replace("Parlamento, Comisión y Consejo", "Parlamento Comisión y Consejo")
                     source.take("- " + text)

@@ -1,6 +1,6 @@
 # Revisión de ESO de Castilla-La Mancha
 
-Los 31 JSON quedaron cotejados y revisados el 6 de noviembre de 2026. El [registro de Castilla-La Mancha](../../incidencias/es-cm.md#eso--decisiones-revisadas) recoge las once decisiones editoriales confirmadas y aplicadas.
+Los 31 JSON quedaron cotejados y revisados el 6 de noviembre de 2026. El [registro de Castilla-La Mancha](../../incidencias/es-cm.md#eso--decisiones-revisadas) recoge las quince decisiones editoriales confirmadas y aplicadas.
 
 ## Alcance e inventario
 
@@ -21,6 +21,8 @@ Los 31 JSON suman 182 competencias específicas, 61 desarrollos por curso o vari
 - **Rectificaciones publicadas.** Se aplican los cambios de descriptores de Artes Escénicas, Danza y Folclore, Emprendimiento, Sostenibilidad y Consumo Responsable y Música Activa, Movimiento y Folclore, y la adición de «Salud y enfermedad» a la introducción de Biología y Geología. La rectificación del rótulo de descriptores de Proyectos de Artes Plásticas y Visuales queda recogida mediante la referencia a la corrección oficial. Desarrollo Digital incorpora los párrafos sustituidos de las competencias 3 y 4.
 
 Los códigos de criterio y las letras de bloque proceden del decreto. Las abreviaturas de materia y los identificadores individuales de saber son internos. Los vínculos a descriptores se mantienen por competencia específica. El anexo presenta por separado criterios y saberes.
+
+La auditoría final del 1 de diciembre de 2026 corrige la preposición sobrante en las introducciones de Lengua Extranjera y Segunda Lengua Extranjera y normaliza once menciones del topónimo en esas dos materias, Lengua Castellana y Literatura y Música. Las cuatro decisiones están confirmadas y aplicadas.
 
 ## Cotejo y reproducción
 

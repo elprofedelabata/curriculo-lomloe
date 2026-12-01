@@ -37,11 +37,11 @@ UNNUMBERED_CRITERIA = {
     ("LE", 1, 4): (84, "Interpretar y explicar, de forma guiada, información básica"),
 }
 EDITORIAL_CHANGES = {
+    "CM": ((r"Estrategias básicas de trabajo en equipo\.educac", "Estrategias básicas de trabajo en equipo.", 1),),
     "EF": (
         ("de manera no especifica", "de manera no específica", 2),
         ("Valoración de la condición física orientadas a la salud", "Valoración de la condición física orientada a la salud", 2),
         ("Batería ALPHA-Fitness$", "Batería ALPHA-Fitness.", 1),
-        ("propia cultura de Castilla la Mancha", "propia cultura de Castilla-La Mancha", 1),
     ),
     "EVCE": (("La transversalidad con las que se afrontan", "La transversalidad con la que se afrontan", 1),),
     "LCL": (("del metalenguaje necesario para la reflexionar", "del metalenguaje necesario para reflexionar", 1),),
@@ -89,6 +89,8 @@ def joined(lines: list[Line]) -> str:
     for line in lines[1:]:
         separator = "" if result.endswith("-") and line.text[0].isalpha() else " "
         result += separator + line.text
+    for variant in ("Castilla la Mancha", "Castilla La Mancha", "Castilla- La Mancha", "Castilla La-Mancha"):
+        result = result.replace(variant, "Castilla-La Mancha")
     return result
 
 
@@ -348,7 +350,7 @@ def extract() -> list[dict]:
             "competenciasEspecificas": specific,
             "desarrollos": developments,
             "revision": {
-                "estado": "revisado", "fuenteComprobada": True, "fechaUltimaRevision": "2026-11-05",
+                "estado": "revisado", "fuenteComprobada": True, "fechaUltimaRevision": "2026-12-01" if code == "CM" else "2026-11-05",
                 "metodo": "Extracción del texto y las coordenadas del PDF, inspección visual y contraste independiente con Poppler.",
                 "notas": notes,
             },

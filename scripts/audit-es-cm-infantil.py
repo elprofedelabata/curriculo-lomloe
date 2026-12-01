@@ -31,6 +31,9 @@ TEXT_REVERSALS = (
     ("hábitos ecosaludables", "hábitos ecosaludabes"),
     ("Espacios protegidos de Castilla-La Mancha:", "Espacios protegidos de Castilla La Mancha:"),
     ("interpretación y comprensión.", "interpretación y compresión."),
+    ("Celebraciones, costumbres y tradiciones de Castilla-La Mancha.",
+     "Celebraciones, costumbres y tradiciones de Castilla la Mancha."),
+    ("cuestionamiento y deseos de conocimiento.", "cuestionamiento y deseos de conocimiento,"),
 )
 CRITERION_REVERSALS = {
     ("CA", 2, "2.3"): ("sobre los logros conseguidos.", "sobre los logros conseguidos,"),
@@ -164,6 +167,10 @@ def verify(document: dict, source: Source, index: int, name: str, count: int, ex
             source.optional_period()
             for saber in block["saberes"]:
                 assert saber["codigoOficial"] is None
+                if saber["id"] == "CA.2.D.12":
+                    assert "Castilla-La Mancha" in saber["texto"]["es"]
+                if saber["id"] == "DEE.2.B.01":
+                    assert saber["texto"]["es"].endswith("deseos de conocimiento.")
                 start = source.position
                 source.take(f'- {published(saber["texto"]["es"])}')
                 verify_origin(saber, start)

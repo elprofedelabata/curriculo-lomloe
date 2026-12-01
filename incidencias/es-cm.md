@@ -2,7 +2,9 @@
 
 ## Infantil — decisiones revisadas
 
-Los tres JSON están cotejados y revisados. El usuario confirmó las once decisiones el 5 de noviembre de 2026 y los archivos incorporan las correcciones. Las páginas son posiciones en el [PDF oficial del Decreto 80/2022](../sources/es-cm/normativa/infantil/2022-07-12-decreto-80-2022-curriculo-infantil.pdf). El [Real Decreto 95/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-1654#ai-2) sirve como contraste para los pasajes indicados.
+Los tres JSON están cotejados y revisados. El usuario confirmó las once decisiones iniciales el 5 de noviembre de 2026 y los archivos incorporan las correcciones. Las páginas son posiciones en el [PDF oficial del Decreto 80/2022](../sources/es-cm/normativa/infantil/2022-07-12-decreto-80-2022-curriculo-infantil.pdf). El [Real Decreto 95/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-1654#ai-2) sirve como contraste para los pasajes indicados.
+
+La auditoría final del 1 de diciembre de 2026 añadió 2 decisiones, confirmadas y aplicadas, que se recogen al final de esta tabla.
 
 | Revisada | ID | Materia | Incidencia | Decisión aplicada |
 | --- | --- | --- | --- | --- |
@@ -17,10 +19,15 @@ Los tres JSON están cotejados y revisados. El usuario confirmó las once decisi
 | [X] | CM-INF-009 | [Descubrimiento y Exploración del Entorno](../data/es-cm/infantil/materias/descubrimiento-y-exploracion-del-entorno.json) | Página 31. En el bloque C del segundo ciclo, el saber sobre espacios protegidos dice «Castilla La Mancha». | Se usa «Castilla-La Mancha», como en el título del decreto y en el criterio 3.4 del mismo ciclo. |
 | [X] | CM-INF-010 | [Comunicación y Representación de la Realidad](../data/es-cm/infantil/materias/comunicacion-y-representacion-de-la-realidad.json) | Páginas 37–38. Los criterios 3.1 y 4.2 del segundo ciclo carecen de punto final. | Se añade el punto al final de ambos enunciados. |
 | [X] | CM-INF-011 | [Comunicación y Representación de la Realidad](../data/es-cm/infantil/materias/comunicacion-y-representacion-de-la-realidad.json) | Página 39. Un saber del bloque D del segundo ciclo dice «Primeras hipótesis para la interpretación y compresión». | Se cambia «compresión» por «comprensión», de acuerdo con el sentido de la aproximación al lenguaje escrito. La errata aparece también en el Real Decreto 95/2022. |
+| [X] | CM-INF-012 | [Descubrimiento y Exploración del Entorno](../data/es-cm/infantil/materias/descubrimiento-y-exploracion-del-entorno.json) | [Página 31 del Decreto 80/2022](../sources/es-cm/normativa/infantil/2022-07-12-decreto-80-2022-curriculo-infantil.pdf#page=31). El saber `DEE.2.B.01` del segundo ciclo termina en «deseos de conocimiento,». | Se sustituye la coma final por un punto. |
+| [X] | CM-INF-013 | [Crecimiento en Armonía](../data/es-cm/infantil/materias/crecimiento-en-armonia.json) | [Página 26 del Decreto 80/2022](../sources/es-cm/normativa/infantil/2022-07-12-decreto-80-2022-curriculo-infantil.pdf#page=26). El saber `CA.2.D.12` dice «Celebraciones, costumbres y tradiciones de Castilla la Mancha». | Se normaliza el nombre de la comunidad como «Castilla-La Mancha». |
+
 
 ## Primaria — decisiones revisadas
 
-Las siete áreas están cotejadas y revisadas. Las diez decisiones se confirmaron y aplicaron el 5 de noviembre de 2026. Las páginas son posiciones en el [PDF oficial del Decreto 81/2022](../sources/es-cm/normativa/primaria/2022-07-12-decreto-81-2022-curriculo-primaria.pdf).
+Las siete áreas están cotejadas y revisadas. Las diez decisiones iniciales se confirmaron y aplicaron el 5 de noviembre de 2026. Las páginas son posiciones en el [PDF oficial del Decreto 81/2022](../sources/es-cm/normativa/primaria/2022-07-12-decreto-81-2022-curriculo-primaria.pdf).
+
+La auditoría final del 1 de diciembre de 2026 añadió 1 decisiones, confirmadas y aplicadas, que se recogen al final de esta tabla.
 
 | Revisada | ID | Materia | Incidencia | Decisión aplicada |
 | --- | --- | --- | --- | --- |
@@ -34,10 +41,14 @@ Las siete áreas están cotejadas y revisadas. Las diez decisiones se confirmaro
 | [X] | CM-PRIM-008 | [Lengua Extranjera](../data/es-cm/primaria/materias/lengua-extranjera.json) | Página 85. El criterio 2.1 del segundo ciclo dice «delante del auditoria (grupo-aula)». | Se escribe «delante del auditorio (grupo-aula)». El paréntesis identifica al público de la intervención oral. |
 | [X] | CM-PRIM-009 | [Lengua Extranjera](../data/es-cm/primaria/materias/lengua-extranjera.json) | Página 85. El criterio 4.1 del segundo ciclo empieza con «Interpretar, explica o transmitir». El 4.2 dice «los conocimientos precios». | Se usa el infinitivo «explicar», como en los otros verbos de la enumeración, y se restituye «previos» en el 4.2. |
 | [X] | CM-PRIM-010 | [Lengua Extranjera](../data/es-cm/primaria/materias/lengua-extranjera.json) | Página 89. El párrafo «El legado artístico, literario, patrimonial y natural propio de países de la lengua extranjera.» aparece sin viñeta en el bloque C del tercer ciclo. | Se trata como un saber independiente. Tiene la misma alineación que los saberes del bloque, sigue a un enunciado que ya termina con punto y presenta un contenido propio. |
+| [X] | CM-PRIM-011 | [Conocimiento del Medio Natural, Social y Cultural](../data/es-cm/primaria/materias/conocimiento-del-medio-natural-social-y-cultural.json) | [Página 33 del Decreto 81/2022](../sources/es-cm/normativa/primaria/2022-07-12-decreto-81-2022-curriculo-primaria.pdf#page=33). El saber `CM.1.B.06` del primer ciclo dice «Estrategias básicas de trabajo en equipo.educac». | Se elimina el fragmento «educac» y queda «Estrategias básicas de trabajo en equipo.». |
+
 
 ## ESO — decisiones revisadas
 
-Las once decisiones editoriales se confirmaron y aplicaron el 6 de noviembre de 2026. El [informe de ESO](../sources/es-cm/REVISION-ESO.md) detalla las rectificaciones publicadas en el DOCM y la representación de los currículos.
+Las once decisiones editoriales iniciales se confirmaron y aplicaron el 6 de noviembre de 2026. El [informe de ESO](../sources/es-cm/REVISION-ESO.md) detalla las rectificaciones publicadas en el DOCM y la representación de los currículos.
+
+La auditoría final del 1 de diciembre de 2026 añadió 4 decisiones, confirmadas y aplicadas, que se recogen al final de esta tabla.
 
 | Revisada | ID | Materia | Incidencia | Decisión aplicada |
 | --- | --- | --- | --- | --- |
@@ -52,10 +63,17 @@ Las once decisiones editoriales se confirmaron y aplicaron el 6 de noviembre de 
 | [X] | CM-ESO-009 | [Unión Europea](../data/es-cm/eso/materias/union-europea.json) | [Página 12 del Decreto 31/2024](../sources/es-cm/normativa/eso/2024-06-25-decreto-31-2024-modificacion-eso.pdf#page=12). El primer saber del bloque B enumera «Parlamento Comisión y Consejo». | Se separan las dos primeras instituciones con una coma y queda «Parlamento, Comisión y Consejo». |
 | [X] | CM-ESO-010 | [Ámbito lingüístico y social](../data/es-cm/eso/materias/ambito-linguistico-y-social-diversificacion.json) | [Página 12 de la Orden 166/2022](../sources/es-cm/normativa/eso/2022-09-02-orden-166-2022-diversificacion-curricular.pdf#page=12). La competencia específica 4 cita `CL3`, código ausente del Perfil de salida. | Se usa `CCL3`, descriptor de localización, selección y contraste de información. |
 | [X] | CM-ESO-011 | [Ámbito científico-tecnológico](../data/es-cm/eso/materias/ambito-cientifico-tecnologico-diversificacion.json) | [Página 25 de la Orden 166/2022](../sources/es-cm/normativa/eso/2022-09-02-orden-166-2022-diversificacion-curricular.pdf#page=25). El encabezado del bloque G dice «G La materia y sus cambios». | Se representa como bloque `G` y se separa su título, igual que en los bloques contiguos. |
+| [X] | CM-ESO-012 | [Lengua Extranjera](../data/es-cm/eso/materias/lengua-extranjera.json) | [Página 165 del Decreto 82/2022](../sources/es-cm/normativa/eso/2022-07-12-decreto-82-2022-curriculo-eso-cfgb.pdf#page=165). El párrafo 10 de la introducción dice «es ejemplo de implementación de tanto de estos compromisos de Castilla La Mancha». | Se retira la preposición anterior a «tanto» y se normaliza el topónimo. Queda «es ejemplo de implementación tanto de estos compromisos de Castilla-La Mancha». |
+| [X] | CM-ESO-013 | [Segunda Lengua Extranjera](../data/es-cm/eso/materias/segunda-lengua-extranjera.json) | [Página 218 del Decreto 82/2022](../sources/es-cm/normativa/eso/2022-07-12-decreto-82-2022-curriculo-eso-cfgb.pdf#page=218). El párrafo 10 de la introducción reproduce «es ejemplo de implementación de tanto de estos compromisos de Castilla La Mancha». | Se retira la preposición anterior a «tanto» y se normaliza el topónimo. Queda «es ejemplo de implementación tanto de estos compromisos de Castilla-La Mancha». |
+| [X] | CM-ESO-014 | [Lengua Castellana y Literatura](../data/es-cm/eso/materias/lengua-castellana-y-literatura.json) | [Páginas 154–155 y 157 del Decreto 82/2022](../sources/es-cm/normativa/eso/2022-07-12-decreto-82-2022-curriculo-eso-cfgb.pdf#page=154). El criterio 1.1 de 1.º y 2.º cita «Castilla la Mancha» y el saber A.03 de ambos cursos cita «Castilla- La Mancha». | Las cuatro menciones se normalizan como «Castilla-La Mancha». |
+| [X] | CM-ESO-015 | [Música](../data/es-cm/eso/materias/musica.json) | [Páginas 206–207 del Decreto 82/2022](../sources/es-cm/normativa/eso/2022-07-12-decreto-82-2022-curriculo-eso-cfgb.pdf#page=206). Los saberes `MUS.1.B.04`, `MUS.1.C.03`, `MUS.2.B.04`, `MUS.2.C.03` y `MUS.4.B.03` citan «Castilla La Mancha». | Las cinco menciones se normalizan como «Castilla-La Mancha». |
+
 
 ## Bachillerato — decisiones revisadas
 
-Las 16 decisiones fueron confirmadas por el usuario el 1 de diciembre de 2026 y están aplicadas en los 50 JSON revisados. El [informe de Bachillerato](../sources/es-cm/REVISION-BACHILLERATO.md) distingue las rectificaciones del DOCM de las propuestas editoriales.
+Las 20 decisiones fueron confirmadas por el usuario el 1 de diciembre de 2026 y están aplicadas en los 50 JSON revisados. El [informe de Bachillerato](../sources/es-cm/REVISION-BACHILLERATO.md) distingue las rectificaciones del DOCM de las propuestas editoriales.
+
+La auditoría final del 1 de diciembre de 2026 añadió 4 decisiones, confirmadas y aplicadas, que se recogen al final de esta tabla.
 
 | Revisada | ID | Materia | Incidencia | Decisión aplicada |
 | --- | --- | --- | --- | --- |
@@ -75,6 +93,11 @@ Las 16 decisiones fueron confirmadas por el usuario el 1 de diciembre de 2026 y 
 | [X] | CM-BACH-014 | [Psicología](../data/es-cm/bachillerato/materias/psicologia.json) | [Página 314 del Decreto 83/2022](../sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=314). La competencia 1 cita `CPSAA1`. El anexo I distingue `CPSAA1.1` y `CPSAA1.2`. | Se omite esa referencia del JSON porque el código publicado no identifica un subdescriptor concreto. |
 | [X] | CM-BACH-015 | [Técnicas de Expresión Gráfico-plástica](../data/es-cm/bachillerato/materias/tecnicas-de-expresion-grafico-plastica.json) | [Página 327 del Decreto 83/2022](../sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=327). La competencia 4 cita `CCE3` junto a `CCEC3.2` y `CCEC4.1`. El [Real Decreto 243/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-5521) reproduce la misma lista. | Se usa `CCEC3.1`, que forma pareja con `CCEC3.2` en el anexo I y encaja con la expresión personal de la competencia. La equivalencia es editorial. |
 | [X] | CM-BACH-016 | [Tecnología e Ingeniería](../data/es-cm/bachillerato/materias/tecnologia-e-ingenieria.json) | [Página 334 del Decreto 83/2022](../sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=334). En primero, el rótulo «Competencia específica 4» aparece al final de la misma línea del criterio 3.2. | Se separa el rótulo del texto del criterio 3.2. Los criterios 4.1 y 4.2 se vinculan con la competencia 4. |
+| [X] | CM-BACH-017 | [Coro y Técnica Vocal](../data/es-cm/bachillerato/materias/coro-y-tecnica-vocal.json) | [Páginas 67 y 69 del Decreto 83/2022](../sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=67). Los saberes `CTV.1.A.04` y `CTV.2.A.04` citan «Castilla- La Mancha» y «Castilla La Mancha», respectivamente. | Ambas menciones se normalizan como «Castilla-La Mancha». |
+| [X] | CM-BACH-018 | [Economía](../data/es-cm/bachillerato/materias/economia.json) | [Páginas 117–119 del Decreto 83/2022](../sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=117). La explicación de la competencia 5 y los criterios 1.2, 3.2 y 5.1 citan «Castilla La Mancha». | Las cuatro menciones se normalizan como «Castilla-La Mancha». |
+| [X] | CM-BACH-019 | [Griego](../data/es-cm/bachillerato/materias/griego.json) | [Página 183 del Decreto 83/2022](../sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=183). El saber `GR.2.E.11` cita «Castilla La-Mancha». | Se normaliza como «Castilla-La Mancha». |
+| [X] | CM-BACH-020 | [Literatura Dramática](../data/es-cm/bachillerato/materias/literatura-dramatica.json) | [Página 265 del Decreto 83/2022](../sources/es-cm/normativa/bachillerato/2022-07-12-decreto-83-2022-curriculo-bachillerato.pdf#page=265). El saber `LD.2.A.18` cita «Castilla- La Mancha». | Se normaliza como «Castilla-La Mancha». |
+
 
 ## CFGB — decisiones revisadas
 

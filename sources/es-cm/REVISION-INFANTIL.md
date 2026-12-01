@@ -1,6 +1,6 @@
 # Revisión de Infantil de Castilla-La Mancha
 
-Fecha: 5 de noviembre de 2026. Las tres áreas están cotejadas y revisadas. Las once decisiones confirmadas y aplicadas se documentan en el [registro de Castilla-La Mancha](../../incidencias/es-cm.md).
+Las tres áreas están cotejadas y revisadas. El cotejo inicial se completó el 5 de noviembre de 2026 y la auditoría final se cerró el 1 de diciembre de 2026. Las trece decisiones confirmadas y aplicadas se documentan en el [registro de Castilla-La Mancha](../../incidencias/es-cm.md).
 
 ## Cobertura
 
@@ -20,6 +20,8 @@ Las competencias específicas son comunes a ambos ciclos. El artículo 10.2 da c
 Los criterios conservan su código publicado y su vínculo con la competencia correspondiente. Las letras de bloque se toman del PDF. Las abreviaturas de área y los identificadores de los saberes son internos. Las listas `saberesBasicosRefs` quedan vacías porque la fuente presenta ambos elementos por separado.
 
 La disposición final primera fija la implantación para 2022/2023. La disposición final tercera fija la entrada en vigor el 15 de julio de 2022, día siguiente a la publicación.
+
+La auditoría final del 1 de diciembre de 2026 normaliza el topónimo de `CA.2.D.12` y sustituye por punto la coma final de `DEE.2.B.01`. Las dos decisiones están confirmadas y aplicadas.
 
 ## Cotejo y reproducción
 

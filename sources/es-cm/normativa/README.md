@@ -2,7 +2,7 @@
 
 El archivo reúne las publicaciones de partida de las cinco etapas. Los PDF se conservan tal como se descargaron del DOCM. El catálogo recoge el NID, la fecha de publicación, el número de páginas y la huella SHA-256 de cada archivo.
 
-[Catálogo de fuentes](catalogo.json) · [Inventario inicial](../inventario.json)
+[Catálogo de fuentes](catalogo.json) · [Inventario de currículos](../inventario.json) · [Auditoría final](../REVISION-FINAL.md)
 
 | Norma | Etapa | Copia archivada | Fuente oficial |
 | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ El archivo reúne las publicaciones de partida de las cinco etapas. Los PDF se c
 
 Las páginas son posiciones dentro del PDF, a partir de 1.
 
-- **Infantil.** El anexo II del Decreto 80/2022 (páginas 19–39) reúne las tres áreas. Cada área tiene competencias de etapa y criterios y saberes por ciclo. La Orden 75/2023 y su corrección documentan las condiciones de oferta de Segunda Lengua Extranjera. Las tres áreas están extraídas, cotejadas y revisadas, con once decisiones confirmadas y aplicadas. El [informe de Infantil](../REVISION-INFANTIL.md) detalla la cobertura y el cotejo.
+- **Infantil.** El anexo II del Decreto 80/2022 (páginas 19–39) reúne las tres áreas. Cada área tiene competencias de etapa y criterios y saberes por ciclo. La Orden 75/2023 y su corrección documentan las condiciones de oferta de Segunda Lengua Extranjera. Las tres áreas están extraídas, cotejadas y revisadas, con trece decisiones confirmadas y aplicadas. El [informe de Infantil](../REVISION-INFANTIL.md) detalla la cobertura y el cotejo.
 - **Primaria.** Las siete áreas del anexo II del Decreto 81/2022 (páginas 26–104) están extraídas, cotejadas y revisadas. El anexo IV (107–108) distingue los horarios para centros con Segunda Lengua Extranjera. El [informe de Primaria](../REVISION-PRIMARIA.md) recoge la cobertura y las decisiones de representación.
 - **ESO.** El anexo II del Decreto 82/2022 (páginas 34–245) se lee con la corrección de febrero de 2024 y el Decreto 31/2024. Este incorpora Unión Europea (páginas 9–13), sustituye dos párrafos de Desarrollo Digital (8–9) y actualiza los horarios (13–14). El artículo 33 del decreto base organiza Diversificación. El anexo I de la Orden 166/2022 contiene los currículos propios de sus dos ámbitos (páginas 9–26). El [informe de ESO](../REVISION-ESO.md) detalla los 31 currículos revisados.
 - **Bachillerato.** El anexo II del Decreto 83/2022 (páginas 30–341) se lee con su corrección oficial y el Decreto 19/2024, que añade Unión Europea en primero (páginas 6–10) y modifica pasajes de Diseño y Latín. La Orden 179/2025 regula la autorización de las optativas de centro. El [informe de Bachillerato](../REVISION-BACHILLERATO.md) detalla el inventario y los 50 JSON revisados.

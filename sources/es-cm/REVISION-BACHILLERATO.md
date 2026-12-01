@@ -1,6 +1,6 @@
 # Revisión de Bachillerato de Castilla-La Mancha
 
-Los tres lotes suman 50 JSON cotejados y revisados. Las 16 decisiones fueron confirmadas por el usuario el 1 de diciembre de 2026. El [registro de Castilla-La Mancha](../../incidencias/es-cm.md#bachillerato--decisiones-revisadas) reúne las 16 decisiones confirmadas y aplicadas.
+Los tres lotes suman 50 JSON cotejados y revisados. Las 20 decisiones fueron confirmadas por el usuario el 1 de diciembre de 2026. El [registro de Castilla-La Mancha](../../incidencias/es-cm.md#bachillerato--decisiones-revisadas) reúne las 20 decisiones confirmadas y aplicadas.
 
 ## Alcance
 
@@ -39,6 +39,8 @@ Veintitrés materias desde Historia de España hasta Volumen, en las páginas 18
 - En Latín se aplica el párrafo que el Decreto 19/2024 sustituye en la competencia 1. Los bloques I–V y los apartados A y B siguen el mismo criterio de identificación interna que en Griego.
 - En Literatura Dramática y Literatura Universal se conservan los apartados anidados. Los tres subapartados cuyo título contiene por sí solo un saber se representan con un saber del mismo texto.
 - Las cuatro decisiones editoriales del lote corresponden a Historia de la Música y de la Danza, Psicología, Técnicas de Expresión Gráfico-plástica y Tecnología e Ingeniería. Se recogen en el registro como CM-BACH-013 a CM-BACH-016.
+
+La auditoría final del 1 de diciembre de 2026 normaliza ocho menciones del topónimo en Coro y Técnica Vocal, Economía, Griego y Literatura Dramática. Las cuatro decisiones están confirmadas y aplicadas.
 
 ## Cotejo y reproducción
 

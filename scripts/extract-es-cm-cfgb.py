@@ -23,6 +23,7 @@ AREAS = (
     ("ciencias-aplicadas", "Ciencias Aplicadas", "CA", 251, 259),
     ("comunicacion-y-ciencias-sociales", "Comunicación y Ciencias Sociales", "CCS", 259, 268),
 )
+COURSE_CODES = {"CA": ("3163", "3164"), "CCS": ("3161", "3162")}
 pdf_tools = runpy.run_path(str(ROOT / "scripts/extract-es-cm-eso.py"))
 read_lines = pdf_tools["read_lines"]
 paragraphs = pdf_tools["paragraphs"]
@@ -82,7 +83,9 @@ def extract() -> list[dict]:
                 "$schema": "../../../../schemas/materia.schema.json", "schemaVersion": "0.8.0",
                 "id": f"es-cm.cfgb.{slug}", "territorio": "es-cm", "etapa": "cfgb",
                 "materia": {"codigo": code, "nombre": {"es": name},
-                            "cursos": [{"curso": course, "caracter": "ambito"} for course in (1, 2)]},
+                            "cursos": [{"curso": course, "caracter": "ambito",
+                                        "codigoOficial": COURSE_CODES[code][course - 1]}
+                                       for course in (1, 2)]},
                 "vigencia": {"entradaEnVigor": "2022-07-15", "aplicableDesdeCurso": "2022/2023", "hasta": None, "estado": "vigente"},
                 "fuentes": [source_metadata(sources[BASE], first, last, "V"), source_metadata(sources[FP], 8, 19)],
                 "introduccion": {"es": intro}, "competenciasEspecificas": ce, "desarrollos": developments,
