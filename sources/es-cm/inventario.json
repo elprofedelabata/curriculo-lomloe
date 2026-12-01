@@ -1,7 +1,7 @@
 {
   "territorio": "es-cm",
   "fecha": "2026-12-01",
-  "estado": "extraccion-en-curso",
+  "estado": "revisado",
   "criterioAgrupacion": "El inventario enumera las áreas de Infantil y Primaria, los currículos propios de ESO y Bachillerato y los dos ámbitos comunes de Grado Básico. Los localizadores son posiciones en el PDF. Una página se comparte cuando comienza un currículo después de terminar el anterior. Los informes de etapa documentan las ofertas por remisión y las optativas de centro.",
   "curriculos": [
     {
@@ -2158,7 +2158,7 @@
     {
       "etapa": "cfgb",
       "nombre": "Ciencias Aplicadas",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cm-eso-cfgb-decreto-82-2022",
@@ -2169,14 +2169,26 @@
         {
           "fuenteRef": "es-cm-cfgb-decreto-78-2024",
           "articulo": "undécimo.2.2",
-          "paginaInicio": 8
+          "paginaInicio": 8,
+          "paginaFin": 9
+        },
+        {
+          "fuenteRef": "es-cm-cfgb-decreto-78-2024",
+          "anexo": "I",
+          "paginaInicio": 10,
+          "paginaFin": 19
         }
+      ],
+      "jsonPath": "data/es-cm/cfgb/materias/ciencias-aplicadas.json",
+      "cursos": [
+        1,
+        2
       ]
     },
     {
       "etapa": "cfgb",
       "nombre": "Comunicación y Ciencias Sociales",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cm-eso-cfgb-decreto-82-2022",
@@ -2187,8 +2199,20 @@
         {
           "fuenteRef": "es-cm-cfgb-decreto-78-2024",
           "articulo": "undécimo.2.2",
-          "paginaInicio": 8
+          "paginaInicio": 8,
+          "paginaFin": 9
+        },
+        {
+          "fuenteRef": "es-cm-cfgb-decreto-78-2024",
+          "anexo": "I",
+          "paginaInicio": 10,
+          "paginaFin": 19
         }
+      ],
+      "jsonPath": "data/es-cm/cfgb/materias/comunicacion-y-ciencias-sociales.json",
+      "cursos": [
+        1,
+        2
       ]
     }
   ]

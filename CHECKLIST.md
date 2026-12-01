@@ -13,7 +13,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 
 ## Progreso global
 
-- **Currículos terminados en total:** 700.
+- **Currículos terminados en total:** 702.
 - **Referencias documentadas de Andalucía, Aragón, Asturias e Illes Balears:** 401 (398 currículos con desarrollo cerrado y 3 optativas de desarrollo abierto)
 - **Currículos terminados en esas cuatro comunidades:** 398 de 398
 - **Currículos pendientes entre los inventariados en esas cuatro comunidades:** 0
@@ -24,7 +24,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 - **Illes Balears:** 93 de 93
 - **Canarias:** 109 de 109 JSON revisados de las cinco etapas, incluidas las dos concreciones complementarias del silbo gomero
 - **Cantabria:** 102 de 102 JSON revisados de las cinco etapas, con 109 decisiones confirmadas y dos fichas de Diversificación por remisión.
-- **Castilla-La Mancha:** tres áreas de Infantil, siete de Primaria, 31 currículos de ESO y 50 de Bachillerato revisados, con 48 decisiones confirmadas. Las fuentes de las cinco etapas están archivadas.
+- **Castilla-La Mancha:** tres áreas de Infantil, siete de Primaria, 31 currículos de ESO, 50 de Bachillerato y los dos ámbitos comunes de CFGB revisados, con 54 decisiones confirmadas. Las fuentes de las cinco etapas están archivadas.
 
 ## Andalucía
 
@@ -1115,5 +1115,7 @@ Los 31 currículos están extraídos, cotejados y revisados. El [informe de ESO]
 
 ### CFGB — ámbitos comunes
 
-- [ ] Ciencias Aplicadas — [Decreto 82/2022, anexo V, pp. 251–259](sources/es-cm/normativa/eso/2022-07-12-decreto-82-2022-curriculo-eso-cfgb.pdf#page=251)
-- [ ] Comunicación y Ciencias Sociales — [Decreto 82/2022, anexo V, pp. 259–268](sources/es-cm/normativa/eso/2022-07-12-decreto-82-2022-curriculo-eso-cfgb.pdf#page=259)
+Dos de dos ámbitos extraídos, cotejados y revisados. El [informe de CFGB](sources/es-cm/REVISION-CFGB.md) detalla el alcance y el [registro de Castilla-La Mancha](incidencias/es-cm.md#cfgb--decisiones-revisadas) reúne las seis decisiones confirmadas y aplicadas.
+
+- [x] Ciencias Aplicadas — [JSON](data/es-cm/cfgb/materias/ciencias-aplicadas.json) — [Decreto 82/2022, anexo V, pp. 251–259](sources/es-cm/normativa/eso/2022-07-12-decreto-82-2022-curriculo-eso-cfgb.pdf#page=251)
+- [x] Comunicación y Ciencias Sociales — [JSON](data/es-cm/cfgb/materias/comunicacion-y-ciencias-sociales.json) — [Decreto 82/2022, anexo V, pp. 259–268](sources/es-cm/normativa/eso/2022-07-12-decreto-82-2022-curriculo-eso-cfgb.pdf#page=259)
