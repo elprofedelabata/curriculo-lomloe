@@ -13,7 +13,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 
 ## Progreso global
 
-- **Currículos terminados en total:** 702.
+- **Currículos terminados en total:** 705.
 - **Referencias documentadas de Andalucía, Aragón, Asturias e Illes Balears:** 401 (398 currículos con desarrollo cerrado y 3 optativas de desarrollo abierto)
 - **Currículos terminados en esas cuatro comunidades:** 398 de 398
 - **Currículos pendientes entre los inventariados en esas cuatro comunidades:** 0
@@ -25,6 +25,8 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 - **Canarias:** 109 de 109 JSON revisados de las cinco etapas, incluidas las dos concreciones complementarias del silbo gomero
 - **Cantabria:** 102 de 102 JSON revisados de las cinco etapas, con 109 decisiones confirmadas y dos fichas de Diversificación por remisión.
 - **Castilla-La Mancha:** tres áreas de Infantil, siete de Primaria, 31 currículos de ESO, 50 de Bachillerato y los dos ámbitos comunes de CFGB revisados, con 65 decisiones confirmadas. Las fuentes de las cinco etapas están archivadas.
+
+- **Castilla y León:** fuentes oficiales de las cinco etapas archivadas y 102 capítulos inventariados. Las tres áreas de Infantil están extraídas, cotejadas y revisadas, con 19 decisiones confirmadas y aplicadas.
 
 ## Andalucía
 
@@ -1119,3 +1121,130 @@ Dos de dos ámbitos extraídos, cotejados y revisados. El [informe de CFGB](sour
 
 - [x] Ciencias Aplicadas — [JSON](data/es-cm/cfgb/materias/ciencias-aplicadas.json) — [Decreto 82/2022, anexo V, pp. 251–259](sources/es-cm/normativa/eso/2022-07-12-decreto-82-2022-curriculo-eso-cfgb.pdf#page=251)
 - [x] Comunicación y Ciencias Sociales — [JSON](data/es-cm/cfgb/materias/comunicacion-y-ciencias-sociales.json) — [Decreto 82/2022, anexo V, pp. 259–268](sources/es-cm/normativa/eso/2022-07-12-decreto-82-2022-curriculo-eso-cfgb.pdf#page=259)
+
+## Castilla y León
+
+Fuentes oficiales de las cinco etapas archivadas, con la corrección de Bachillerato y la modificación de CFGB de 2026. La [guía normativa](sources/es-cl/normativa/README.md) explica el alcance y el [inventario inicial](sources/es-cl/inventario.json) localiza todos los capítulos. Las casillas se marcarán después de extraer y revisar los JSON.
+
+### Infantil — áreas
+
+Tres JSON extraídos, cotejados y revisados: 12 competencias, 230 criterios y 531 contenidos. Se conserva el primer ciclo conjunto y los tres cursos del segundo ciclo. Las [19 decisiones de revisión](incidencias/es-cl.md#infantil--decisiones-revisadas) están confirmadas y aplicadas. [Informe de Infantil](sources/es-cl/REVISION-INFANTIL.md).
+
+- [x] Crecimiento en Armonía — [JSON revisado](data/es-cl/infantil/materias/crecimiento-en-armonia.json) — [PDF, anexo III, pp. 39–66](sources/es-cl/normativa/infantil/2022-09-29-decreto-37-2022-curriculo-infantil.pdf#page=39)
+- [x] Descubrimiento y Exploración del Entorno — [JSON revisado](data/es-cl/infantil/materias/descubrimiento-y-exploracion-del-entorno.json) — [PDF, anexo III, pp. 67–88](sources/es-cl/normativa/infantil/2022-09-29-decreto-37-2022-curriculo-infantil.pdf#page=67)
+- [x] Comunicación y Representación de la Realidad — [JSON revisado](data/es-cl/infantil/materias/comunicacion-y-representacion-de-la-realidad.json) — [PDF, anexo III, pp. 88–124](sources/es-cl/normativa/infantil/2022-09-29-decreto-37-2022-curriculo-infantil.pdf#page=88)
+
+### Primaria — áreas
+
+- [ ] Ciencias de la Naturaleza — [PDF, anexo III, pp. 71–115](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=71)
+- [ ] Ciencias Sociales — [PDF, anexo III, pp. 115–163](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=115)
+- [ ] Educación Plástica y Visual — [PDF, anexo III, pp. 164–196](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=164)
+- [ ] Música y Danza — [PDF, anexo III, pp. 196–243](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=196)
+- [ ] Educación Física — [PDF, anexo III, pp. 243–304](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=243)
+- [ ] Lengua Castellana y Literatura — [PDF, anexo III, pp. 304–359](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=304)
+- [ ] Lengua Extranjera — [PDF, anexo III, pp. 360–412](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=360)
+- [ ] Matemáticas — [PDF, anexo III, pp. 413–476](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=413)
+- [ ] Educación en Valores Cívicos y Éticos — [PDF, anexo III, pp. 476–495](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=476)
+- [ ] Segunda Lengua Extranjera — [PDF, anexo III, pp. 495–523](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=495)
+
+### ESO — materias y ámbitos de Diversificación
+
+- [ ] Biología y Geología — [PDF, anexo III, pp. 66–88](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=66)
+- [ ] Conocimiento de las Matemáticas — [PDF, anexo III, pp. 88–106](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=88)
+- [ ] Conocimiento del Lenguaje — [PDF, anexo III, pp. 106–124](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=106)
+- [ ] Control y Robótica — [PDF, anexo III, pp. 124–132](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=124)
+- [ ] Cultura Científica — [PDF, anexo III, pp. 133–145](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=133)
+- [ ] Cultura Clásica — [PDF, anexo III, pp. 146–160](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=146)
+- [ ] Digitalización — [PDF, anexo III, pp. 161–170](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=161)
+- [ ] Economía y Emprendimiento — [PDF, anexo III, pp. 171–183](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=171)
+- [ ] Educación en Valores Cívicos y Éticos — [PDF, anexo III, pp. 183–193](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=183)
+- [ ] Educación Financiera — [PDF, anexo III, pp. 194–203](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=194)
+- [ ] Educación Física — [PDF, anexo III, pp. 203–229](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=203)
+- [ ] Educación Plástica, Visual y Audiovisual — [PDF, anexo III, pp. 230–246](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=230)
+- [ ] Expresión Artística — [PDF, anexo III, pp. 246–256](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=246)
+- [ ] Física y Química — [PDF, anexo III, pp. 256–273](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=256)
+- [ ] Formación para la Empresa y el Empleo — [PDF, anexo III, pp. 274–283](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=274)
+- [ ] Formación y Orientación Personal y Profesional — [PDF, anexo III, pp. 283–294](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=283)
+- [ ] Geografía e Historia — [PDF, anexo III, pp. 294–316](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=294)
+- [ ] Geografía Económica — [PDF, anexo III, pp. 316–325](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=316)
+- [ ] Iniciación a la Actividad Emprendedora y Empresarial — [PDF, anexo III, pp. 325–337](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=325)
+- [ ] Laboratorio de Ciencias — [PDF, anexo III, pp. 337–349](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=337)
+- [ ] Latín — [PDF, anexo III, pp. 349–362](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=349)
+- [ ] Lengua Castellana y Literatura — [PDF, anexo III, pp. 362–396](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=362)
+- [ ] Lengua Extranjera — [PDF, anexo III, pp. 396–451](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=396)
+- [ ] Lengua y Cultura China — [PDF, anexo III, pp. 451–480](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=451)
+- [ ] Literatura Universal — [PDF, anexo III, pp. 480–488](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=480)
+- [ ] Matemáticas — [PDF, anexo III, pp. 489–524](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=489)
+- [ ] Música — [PDF, anexo III, pp. 524–541](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=524)
+- [ ] Programación Informática — [PDF, anexo III, pp. 541–549](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=541)
+- [ ] Resolución de Problemas — [PDF, anexo III, pp. 549–558](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=549)
+- [ ] Segunda Lengua Extranjera — [PDF, anexo III, pp. 558–607](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=558)
+- [ ] Taller de Artes Escénicas — [PDF, anexo III, pp. 607–616](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=607)
+- [ ] Taller de Artes Plásticas — [PDF, anexo III, pp. 617–626](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=617)
+- [ ] Taller de Expresión Musical — [PDF, anexo III, pp. 627–636](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=627)
+- [ ] Taller de Filosofía — [PDF, anexo III, pp. 636–644](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=636)
+- [ ] Tecnología — [PDF, anexo III, pp. 645–655](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=645)
+- [ ] Tecnología y Digitalización — [PDF, anexo III, pp. 656–671](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=656)
+- [ ] Ámbito Científico-Tecnológico — [PDF, anexo III, pp. 15–40](sources/es-cl/normativa/eso/2023-11-14-orden-edu-1332-2023-diversificacion.pdf#page=15)
+- [ ] Ámbito Lingüístico y Social — [PDF, anexo III, pp. 41–62](sources/es-cl/normativa/eso/2023-11-14-orden-edu-1332-2023-diversificacion.pdf#page=41)
+- [ ] Ámbito Práctico — [PDF, anexo III, pp. 63–83](sources/es-cl/normativa/eso/2023-11-14-orden-edu-1332-2023-diversificacion.pdf#page=63)
+
+### Bachillerato — materias
+
+Las materias I y II se agrupan cuando comparten capítulo en el decreto. El recuento refleja capítulos localizados, pendiente de la estructura final de los JSON.
+
+- [ ] Análisis Musical — [PDF, anexo III, pp. 63–75](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=63)
+- [ ] Anatomía Aplicada — [PDF, anexo III, pp. 76–90](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=76)
+- [ ] Artes Escénicas — [PDF, anexo III, pp. 91–103](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=91)
+- [ ] Biología — [PDF, anexo III, pp. 104–116](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=104)
+- [ ] Biología, Geología y Ciencias Ambientales — [PDF, anexo III, pp. 117–130](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=117)
+- [ ] Ciencias Generales — [PDF, anexo III, pp. 131–141](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=131)
+- [ ] Coro y Técnica Vocal — [PDF, anexo III, pp. 142–154](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=142)
+- [ ] Cultura Audiovisual — [PDF, anexo III, pp. 155–166](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=155)
+- [ ] Cultura Científica — [PDF, anexo III, pp. 167–177](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=167)
+- [ ] Dibujo Artístico — [PDF, anexo III, pp. 178–196](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=178)
+- [ ] Dibujo Técnico — [PDF, anexo III, pp. 196–209](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=196)
+- [ ] Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño — [PDF, anexo III, pp. 210–223](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=210)
+- [ ] Diseño — [PDF, anexo III, pp. 224–236](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=224)
+- [ ] Economía — [PDF, anexo III, pp. 237–247](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=237)
+- [ ] Economía, Emprendimiento y Actividad Empresarial — [PDF, anexo III, pp. 248–258](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=248)
+- [ ] Educación Física — [PDF, anexo III, pp. 259–272](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=259)
+- [ ] Empresa y Diseño de Modelos de Negocio — [PDF, anexo III, pp. 273–284](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=273)
+- [ ] Filosofía — [PDF, anexo III, pp. 285–298](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=285)
+- [ ] Física — [PDF, anexo III, pp. 299–309](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=299)
+- [ ] Física y Química — [PDF, anexo III, pp. 310–321](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=310)
+- [ ] Fundamentos Artísticos — [PDF, anexo III, pp. 322–333](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=322)
+- [ ] Fundamentos de Administración y Gestión — [PDF, anexo III, pp. 334–343](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=334)
+- [ ] Geografía — [PDF, anexo III, pp. 344–354](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=344)
+- [ ] Geología y Ciencias Ambientales — [PDF, anexo III, pp. 355–369](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=355)
+- [ ] Griego — [PDF, anexo III, pp. 369–388](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=369)
+- [ ] Historia de España — [PDF, anexo III, pp. 389–405](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=389)
+- [ ] Historia de la Filosofía — [PDF, anexo III, pp. 406–416](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=406)
+- [ ] Historia de la Música y de la Danza — [PDF, anexo III, pp. 417–427](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=417)
+- [ ] Historia del Arte — [PDF, anexo III, pp. 428–443](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=428)
+- [ ] Historia del Mundo Contemporáneo — [PDF, anexo III, pp. 444–459](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=444)
+- [ ] Latín — [PDF, anexo III, pp. 460–479](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=460)
+- [ ] Lengua Castellana y Literatura — [PDF, anexo III, pp. 480–504](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=480)
+- [ ] Lenguaje y Práctica Musical — [PDF, anexo III, pp. 505–515](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=505)
+- [ ] Literatura Dramática — [PDF, anexo III, pp. 516–526](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=516)
+- [ ] Literatura Universal — [PDF, anexo III, pp. 527–538](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=527)
+- [ ] Matemáticas — [PDF, anexo III, pp. 539–556](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=539)
+- [ ] Matemáticas Aplicadas a las Ciencias Sociales — [PDF, anexo III, pp. 557–573](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=557)
+- [ ] Matemáticas Generales — [PDF, anexo III, pp. 574–586](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=574)
+- [ ] Movimientos Culturales y Artísticos — [PDF, anexo III, pp. 587–596](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=587)
+- [ ] Lengua Extranjera — [PDF, anexo III, pp. 597–633](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=597)
+- [ ] Proyectos Artísticos — [PDF, anexo III, pp. 634–642](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=634)
+- [ ] Psicología — [PDF, anexo III, pp. 643–653](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=643)
+- [ ] Química — [PDF, anexo III, pp. 654–665](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=654)
+- [ ] Segunda Lengua Extranjera — [PDF, anexo III, pp. 666–705](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=666)
+- [ ] Técnicas de Expresión Gráfico-Plástica — [PDF, anexo III, pp. 706–718](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=706)
+- [ ] Tecnologías de la Información y la Comunicación — [PDF, anexo III, pp. 719–729](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=719)
+- [ ] Tecnología e Ingeniería — [PDF, anexo III, pp. 730–745](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=730)
+- [ ] Volumen — [PDF, anexo III, pp. 746–756](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=746)
+
+### CFGB — ámbitos comunes
+
+Ciencias Aplicadas incluye el bloque formativo Formación Física.
+
+- [ ] Comunicación y Ciencias Sociales — [PDF, anexo I.A, pp. 12–31](sources/es-cl/normativa/cfgb/2024-11-26-orden-edu-1285-2024-curriculo-grado-basico.pdf#page=12)
+- [ ] Ciencias Aplicadas — [PDF, anexo I.A, pp. 32–52](sources/es-cl/normativa/cfgb/2024-11-26-orden-edu-1285-2024-curriculo-grado-basico.pdf#page=32)

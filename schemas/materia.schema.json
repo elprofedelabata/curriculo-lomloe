@@ -217,6 +217,12 @@
           "uniqueItems": true,
           "items": { "type": "string", "pattern": "^[A-Z]+[0-9]+(?:\\.[0-9]+)?$" }
         },
+        "competenciasClaveRefs": {
+          "type": "array",
+          "description": "Vínculos explícitos de la competencia específica con competencias clave, cuando la fuente no los concreta en descriptores operativos.",
+          "uniqueItems": true,
+          "items": { "type": "string", "enum": ["CCL", "CP", "STEM", "CD", "CPSAA", "CC", "CE", "CCEC"] }
+        },
         "procedencia": { "$ref": "#/$defs/procedencia" }
       }
     },
@@ -227,6 +233,10 @@
       "properties": {
         "curso": { "type": "integer", "minimum": 1, "maximum": 6 },
         "ciclo": { "type": "integer", "minimum": 1, "maximum": 3 },
+        "cursoEnCiclo": {
+          "type": "integer", "minimum": 1, "maximum": 3,
+          "description": "Curso dentro del ciclo indicado, cuando la fuente secuencia por cursos un currículo organizado por ciclos. No es el número de curso de la etapa."
+        },
         "variante": {
           "type": "object",
           "additionalProperties": false,
@@ -256,6 +266,9 @@
           "items": { "$ref": "#/$defs/bloqueSaberes" }
         }
       },
+      "allOf": [
+        { "if": { "required": ["cursoEnCiclo"] }, "then": { "required": ["ciclo"] } }
+      ],
       "oneOf": [
         { "required": ["curso"], "not": { "required": ["ciclo"] } },
         { "required": ["ciclo"], "not": { "required": ["curso"] } }

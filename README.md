@@ -1,6 +1,6 @@
 # Currículo LOMLOE en JSON
 
-Datos estructurados y reutilizables del currículo LOMLOE. Actualmente incluye 702 JSON curriculares revisados, repartidos entre Andalucía (102), Aragón (116), el Principado de Asturias (87), Illes Balears (93), Canarias (109), Cantabria (102) y Castilla-La Mancha (93). Canarias incluye las dos concreciones de Lengua para el silbo gomero de Primaria y ESO. Tres optativas asturianas de Bachillerato, cuyo desarrollo curricular queda abierto en el decreto, se documentan mediante fichas informativas separadas de los JSON curriculares. El avance se detalla en la [checklist](CHECKLIST.md) y las discrepancias detectadas durante el cotejo se reúnen en el [registro de incidencias](INCIDENCIAS.md).
+Datos estructurados y reutilizables del currículo LOMLOE. Actualmente incluye 705 JSON curriculares revisados, repartidos entre Andalucía (102), Aragón (116), el Principado de Asturias (87), Illes Balears (93), Canarias (109), Cantabria (102), Castilla-La Mancha (93) y Castilla y León (3). Canarias incluye las dos concreciones de Lengua para el silbo gomero de Primaria y ESO. Tres optativas asturianas de Bachillerato, cuyo desarrollo curricular queda abierto en el decreto, se documentan mediante fichas informativas separadas de los JSON curriculares. El avance se detalla en la [checklist](CHECKLIST.md) y las discrepancias detectadas durante el cotejo se reúnen en el [registro de incidencias](INCIDENCIAS.md).
 
 ## Progreso del proyecto
 
@@ -15,7 +15,7 @@ El objetivo es convertir a JSON los currículos oficiales de **Infantil, Primari
 | Canarias | ✅ 3/3 | ✅ 10/10 | ✅ 27/27 | ✅ 67/67 | ✅ 2/2 |
 | Cantabria | ✅ 3/3 | ✅ 7/7 | ✅ 37/37 | ✅ 53/53 | ✅ 2/2 |
 | Castilla-La Mancha | ✅ 3/3 | ✅ 7/7 | ✅ 31/31 | ✅ 50/50 | ✅ 2/2 |
-| Castilla y León | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Castilla y León | ✅ 3/3 | 📚 | 📚 | 📚 | 📚 |
 | Cataluña | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Comunitat Valenciana | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Extremadura | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -51,6 +51,8 @@ La [auditoría final de Castilla-La Mancha](sources/es-cm/REVISION-FINAL.md) doc
 En Asturias hay además [tres optativas de Bachillerato con desarrollo abierto](data/es-as/bachillerato/optativas-abiertas.json): se inventarían y muestran como fichas informativas, sin inventar competencias, criterios o saberes comunes.
 
 En Andalucía, CFGB incluye los ámbitos comunes de Ciencias Aplicadas y Comunicación y Ciencias Sociales del anexo V de la Orden de 30 de mayo de 2023. Los dos ámbitos cuentan con JSON revisados; los módulos profesionales quedan fuera de este alcance. Más adelante se podrá estudiar la incorporación del resto de enseñanzas de Formación Profesional.
+
+Castilla y León tiene las [fuentes oficiales de las cinco etapas](sources/es-cl/normativa/README.md) archivadas: los cuatro decretos curriculares, la orden de Diversificación, la de CFGB y sus publicaciones complementarias de 2022 y 2026. El [inventario](sources/es-cl/inventario.json) y la [checklist](CHECKLIST.md#castilla-y-león) localizan todas las áreas, materias y ámbitos. Las tres áreas de Infantil están extraídas, cotejadas y revisadas: 12 competencias específicas, 230 criterios y 531 contenidos, con el primer ciclo conjunto y los tres cursos del segundo ciclo. Sus [19 decisiones de revisión](incidencias/es-cl.md#infantil--decisiones-revisadas) están confirmadas y aplicadas. El [informe de Infantil](sources/es-cl/REVISION-INFANTIL.md) explica la representación y el contraste con el mapa competencial.
 
 ## Sitio web
 
@@ -134,3 +136,5 @@ Desde `schemaVersion` 0.9.0, cada entrada de `materia.cursos` puede incluir `cod
 Una `variante` de desarrollo puede incorporar `condicionesAplicacion`, `requiereAutorizacion` y `procedencia`. No siempre representa una elección libre: deben leerse sus condiciones antes de utilizarla. Las competencias generales del documento reúnen todos los componentes; en cada desarrollo solo aparecen los criterios y saberes de los componentes aplicables. Por ejemplo, Ciencias Aplicadas de Cantabria mantiene separadas la configuración ordinaria y DEVAS. Los recuentos de ambas no se suman como un currículo único exigible a cada alumno.
 
 Estas propiedades son opcionales y mantienen los formatos anteriores. El catálogo 1.10.0 incorpora los códigos oficiales por curso; las condiciones completas de las variantes se consultan en los JSON curriculares.
+
+Desde `schemaVersion` 0.10.0, las competencias específicas pueden incluir `competenciasClaveRefs` cuando la fuente publica vínculos con competencias clave sin descriptores numerados. Un desarrollo por ciclo puede incluir `cursoEnCiclo` para conservar su secuenciación interna: en Infantil de Castilla y León se distingue el primer ciclo conjunto de los tres cursos del segundo ciclo. Este número es relativo al ciclo y no al conjunto de la etapa; los dos campos son opcionales y compatibles con los JSON anteriores.
