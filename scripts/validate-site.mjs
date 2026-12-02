@@ -12,13 +12,19 @@ check(catalog.territorios.length === 17, `Se esperaban 17 territorios y hay ${ca
 check(catalog.progreso.length === 17, `Se esperaban 17 comunidades y hay ${catalog.progreso.length}.`);
 check(catalog.etapas.length === 40, `Se esperaban 40 etapas territoriales y hay ${catalog.etapas.length}.`);
 const castillaYLeonStages = catalog.etapas.filter((item) => item.territorio === "es-cl");
-check(castillaYLeonStages.length === 5 && castillaYLeonStages.every((item) => item.fuentes > 0 && (item.codigo === "infantil" ? item.estado === "completo" && item.materias === 3 : item.estado === "fuentes" && item.materias === 0)), "Castilla y León debe mostrar Infantil revisado y completo y las fuentes de sus otras cuatro etapas.");
+check(castillaYLeonStages.length === 5 && castillaYLeonStages.every((item) => item.fuentes > 0 && (item.codigo === "infantil" ? item.estado === "completo" && item.materias === 3 : item.codigo === "primaria" ? item.estado === "completo" && item.materias === 10 : item.estado === "fuentes" && item.materias === 0)), "Castilla y León debe mostrar Infantil y Primaria completos y revisados y las fuentes de sus otras tres etapas.");
 check(catalog.documentosNormativos.filter((item) => item.territorio === "es-cl").length === 8, "Faltan fuentes oficiales de Castilla y León en el catálogo.");
 const castillaYLeonInfant = catalog.materias.filter((item) => item.territorio === "es-cl" && item.etapa === "infantil");
 check(castillaYLeonInfant.length === 3 && castillaYLeonInfant.every((item) => item.schemaVersion === "0.10.0" && item.revision.estado === "revisado" && item.revision.fuenteComprobada && item.ciclos.map(({ ciclo }) => ciclo).join(",") === "1,2"), "Infantil de Castilla y León debe conservar sus tres áreas cotejadas y revisadas en formato 0.10.0.");
 check(Object.entries({ competencias: 12, desarrollos: 12, criterios: 230, saberes: 531 }).every(([key, count]) => castillaYLeonInfant.reduce((sum, item) => sum + item.estadisticas[key], 0) === count), "Los recuentos de Infantil de Castilla y León no coinciden con el cotejo.");
 const castillaYLeonInfantIncidents = catalog.incidencias.filter((item) => item.id.startsWith("CL-INF-"));
 check(castillaYLeonInfantIncidents.length === 19 && castillaYLeonInfantIncidents.every((item) => item.revisada), "Las 19 decisiones de Infantil de Castilla y León deben figurar confirmadas.");
+const castillaYLeonPrimary = catalog.materias.filter((item) => item.territorio === "es-cl" && item.etapa === "primaria");
+check(castillaYLeonPrimary.length === 10 && castillaYLeonPrimary.every((item) => item.schemaVersion === "0.10.0" && item.revision.estado === "revisado" && item.revision.fuenteComprobada && item.fuentes[0]?.id === "es-cl-primaria-decreto-38-2022"), "Las diez áreas de Primaria de Castilla y León deben conservarse cotejadas y revisadas.");
+check(Object.entries({ competencias: 62, desarrollos: 51, criterios: 920, saberes: 2153 }).every(([key, count]) => castillaYLeonPrimary.reduce((sum, item) => sum + item.estadisticas[key], 0) === count), "Los recuentos de Primaria de Castilla y León no coinciden con el cotejo.");
+check(castillaYLeonPrimary.every((item) => item.cursos.map(({ curso }) => curso).join(",") === (item.codigo === "EVCE" ? "6" : item.codigo === "SLE" ? "5,6" : "1,2,3,4,5,6") && item.ciclos.length === 0), "Primaria de Castilla y León debe conservar sus desarrollos por curso, incluidos Valores en sexto y Segunda Lengua Extranjera en quinto y sexto.");
+const castillaYLeonPrimaryIncidents = catalog.incidencias.filter((item) => item.id.startsWith("CL-PRIM-"));
+check(castillaYLeonPrimaryIncidents.length === 26 && castillaYLeonPrimaryIncidents.every((item) => item.revisada), "Las 26 decisiones de Primaria de Castilla y León deben estar confirmadas.");
 const castillaLaManchaStages = catalog.etapas.filter((item) => item.territorio === "es-cm");
 const castillaLaManchaProgress = {
   infantil: ["completo", 3],
@@ -40,7 +46,7 @@ check(cantabriaStages.find((item) => item.codigo === "eso")?.estado === "complet
 check(cantabriaStages.find((item) => item.codigo === "bachillerato")?.estado === "completo" && cantabriaStages.find((item) => item.codigo === "bachillerato")?.materias === 53, "Bachillerato de Cantabria debe mostrar sus 53 documentos revisados.");
 check(cantabriaStages.find((item) => item.codigo === "cfgb")?.estado === "completo" && cantabriaStages.find((item) => item.codigo === "cfgb")?.materias === 2, "CFGB de Cantabria debe mostrar sus dos ámbitos revisados.");
 check(catalog.documentosNormativos.filter((item) => item.territorio === "es-cb").length === 14, "Faltan fuentes oficiales de Cantabria en el catálogo.");
-check(catalog.materias.length === 705, `Se esperaban 705 materias y hay ${catalog.materias.length}.`);
+check(catalog.materias.length === 715, `Se esperaban 715 materias y hay ${catalog.materias.length}.`);
 check(catalog.materias.filter((item) => item.etapa === "infantil").length === 24, "El catálogo de Infantil no contiene 24 áreas territoriales.");
 const castillaLaManchaInfant = catalog.materias.filter((item) => item.territorio === "es-cm" && item.etapa === "infantil");
 check(castillaLaManchaInfant.length === 3 && castillaLaManchaInfant.every((item) => item.revision?.estado === "revisado" && item.ciclos.map((cycle) => cycle.ciclo).join(",") === "1,2" && item.fuentes[0]?.id === "es-cm-infantil-decreto-80-2022"), "Infantil de Castilla-La Mancha debe conservar las tres áreas revisadas, ambos ciclos y su fuente.");
@@ -150,7 +156,7 @@ const canaryExploration = JSON.parse(await readFile(resolve(dist, "data/es-cn/in
 const canaryScientificBlock = canaryExploration.desarrollos.find((item) => item.ciclo === 1)?.bloquesCompetenciales.find((item) => item.competenciaEspecificaRef === "ce-2");
 check(canaryScientificBlock?.competenciasClaveRefs.includes("CPSAA") && !canaryScientificBlock.competenciasClaveRefs.includes("CPSSAA"), "La vinculación de DEE C2 debe usar CPSAA.");
 check(catalog.incidencias.filter((item) => item.territorio === "es-ib" && !item.revisada).length === 0, "No deben quedar incidencias baleares pendientes de revisión.");
-check(catalog.materias.filter((item) => item.etapa === "primaria").length === 63, "El catálogo de Primaria no contiene 63 documentos curriculares territoriales.");
+check(catalog.materias.filter((item) => item.etapa === "primaria").length === 73, "El catálogo de Primaria no contiene 73 documentos curriculares territoriales.");
 check(catalog.materias.filter((item) => item.territorio === "es-cn" && item.etapa === "primaria").length === 10, "El catálogo de Canarias no contiene sus 9 áreas de Primaria y la concreción del silbo.");
 check(catalog.materias.filter((item) => item.territorio === "es-ib" && item.etapa === "primaria" && item.revision?.estado === "revisado").length === 8, "El catálogo de Illes Balears no contiene sus 8 áreas de Primaria revisadas.");
 const balearValues = catalog.materias.find((item) => item.id === "es-ib.primaria.educacio-en-valors-civics-i-etics");
@@ -270,7 +276,7 @@ check(catalog.optativasAbiertas.every((item) => !catalog.materias.some((matter) 
 check(catalog.etapas.find((item) => item.territorio === "es-as" && item.codigo === "bachillerato")?.optativasAbiertas === 3, "La etapa de Bachillerato de Asturias no refleja sus tres optativas abiertas.");
 const asturiasProgress = catalog.progreso.find((item) => item.territorio === "es-as");
 check(asturiasProgress?.etapas.bachillerato.estado === "completo" && asturiasProgress.etapas.bachillerato.etiqueta === "48/48", "Los 48 currículos estructurables de Bachillerato de Asturias deben figurar como completos.");
-check(catalog.incidencias.length === 432, `Se esperaban 432 incidencias y hay ${catalog.incidencias.length}.`);
+check(catalog.incidencias.length === 458, `Se esperaban 458 incidencias y hay ${catalog.incidencias.length}.`);
 check(catalog.incidencias.every((item) => typeof item.revisada === "boolean"), "Hay incidencias sin estado de revisión válido.");
 check(new Set(catalog.materias.map((item) => item.id)).size === catalog.materias.length, "Hay ID de materia duplicados.");
 check(new Set(catalog.incidencias.map((item) => item.id)).size === catalog.incidencias.length, "Hay ID de incidencia duplicados.");

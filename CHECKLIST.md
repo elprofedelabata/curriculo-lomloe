@@ -13,7 +13,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 
 ## Progreso global
 
-- **Currículos terminados en total:** 705.
+- **Currículos terminados en total:** 715.
 - **Referencias documentadas de Andalucía, Aragón, Asturias e Illes Balears:** 401 (398 currículos con desarrollo cerrado y 3 optativas de desarrollo abierto)
 - **Currículos terminados en esas cuatro comunidades:** 398 de 398
 - **Currículos pendientes entre los inventariados en esas cuatro comunidades:** 0
@@ -26,7 +26,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 - **Cantabria:** 102 de 102 JSON revisados de las cinco etapas, con 109 decisiones confirmadas y dos fichas de Diversificación por remisión.
 - **Castilla-La Mancha:** tres áreas de Infantil, siete de Primaria, 31 currículos de ESO, 50 de Bachillerato y los dos ámbitos comunes de CFGB revisados, con 65 decisiones confirmadas. Las fuentes de las cinco etapas están archivadas.
 
-- **Castilla y León:** fuentes oficiales de las cinco etapas archivadas y 102 capítulos inventariados. Las tres áreas de Infantil están extraídas, cotejadas y revisadas, con 19 decisiones confirmadas y aplicadas.
+- **Castilla y León:** fuentes oficiales de las cinco etapas archivadas y 102 capítulos inventariados. Las tres áreas de Infantil están extraídas, cotejadas y revisadas, con 19 decisiones confirmadas y aplicadas. Las diez áreas de Primaria están extraídas, cotejadas y revisadas, con 26 decisiones confirmadas y aplicadas.
 
 ## Andalucía
 
@@ -1136,16 +1136,18 @@ Tres JSON extraídos, cotejados y revisados: 12 competencias, 230 criterios y 53
 
 ### Primaria — áreas
 
-- [ ] Ciencias de la Naturaleza — [PDF, anexo III, pp. 71–115](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=71)
-- [ ] Ciencias Sociales — [PDF, anexo III, pp. 115–163](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=115)
-- [ ] Educación Plástica y Visual — [PDF, anexo III, pp. 164–196](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=164)
-- [ ] Música y Danza — [PDF, anexo III, pp. 196–243](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=196)
-- [ ] Educación Física — [PDF, anexo III, pp. 243–304](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=243)
-- [ ] Lengua Castellana y Literatura — [PDF, anexo III, pp. 304–359](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=304)
-- [ ] Lengua Extranjera — [PDF, anexo III, pp. 360–412](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=360)
-- [ ] Matemáticas — [PDF, anexo III, pp. 413–476](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=413)
-- [ ] Educación en Valores Cívicos y Éticos — [PDF, anexo III, pp. 476–495](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=476)
-- [ ] Segunda Lengua Extranjera — [PDF, anexo III, pp. 495–523](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=495)
+Diez JSON extraídos, cotejados y revisados: 62 competencias, 51 desarrollos por curso, 920 criterios y 2.153 contenidos. Las [26 decisiones de revisión](incidencias/es-cl.md#primaria--decisiones-revisadas) están confirmadas y aplicadas. [Informe de Primaria](sources/es-cl/REVISION-PRIMARIA.md).
+
+- [x] Ciencias de la Naturaleza — [JSON revisado](data/es-cl/primaria/materias/ciencias-de-la-naturaleza.json) — [PDF, anexo III, pp. 71–115](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=71)
+- [x] Ciencias Sociales — [JSON revisado](data/es-cl/primaria/materias/ciencias-sociales.json) — [PDF, anexo III, pp. 115–163](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=115)
+- [x] Educación Plástica y Visual — [JSON revisado](data/es-cl/primaria/materias/educacion-plastica-y-visual.json) — [PDF, anexo III, pp. 164–196](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=164)
+- [x] Música y Danza — [JSON revisado](data/es-cl/primaria/materias/musica-y-danza.json) — [PDF, anexo III, pp. 196–243](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=196)
+- [x] Educación Física — [JSON revisado](data/es-cl/primaria/materias/educacion-fisica.json) — [PDF, anexo III, pp. 243–304](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=243)
+- [x] Lengua Castellana y Literatura — [JSON revisado](data/es-cl/primaria/materias/lengua-castellana-y-literatura.json) — [PDF, anexo III, pp. 304–359](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=304)
+- [x] Lengua Extranjera — [JSON revisado](data/es-cl/primaria/materias/lengua-extranjera.json) — [PDF, anexo III, pp. 360–412](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=360)
+- [x] Matemáticas — [JSON revisado](data/es-cl/primaria/materias/matematicas.json) — [PDF, anexo III, pp. 413–476](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=413)
+- [x] Educación en Valores Cívicos y Éticos — [JSON revisado](data/es-cl/primaria/materias/educacion-en-valores-civicos-y-eticos.json) — [PDF, anexo III, pp. 476–495](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=476)
+- [x] Segunda Lengua Extranjera — [JSON revisado](data/es-cl/primaria/materias/segunda-lengua-extranjera.json) — [PDF, anexo III, pp. 495–523](sources/es-cl/normativa/primaria/2022-09-29-decreto-38-2022-curriculo-primaria.pdf#page=495)
 
 ### ESO — materias y ámbitos de Diversificación
 
