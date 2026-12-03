@@ -1,0 +1,2236 @@
+{
+  "$schema": "../../../../schemas/materia.schema.json",
+  "schemaVersion": "0.10.0",
+  "id": "es-cl.eso.fisica-y-quimica",
+  "territorio": "es-cl",
+  "etapa": "eso",
+  "materia": {
+    "codigo": "FYQ",
+    "nombre": {
+      "es": "Física y Química"
+    },
+    "cursos": [
+      {
+        "curso": 2,
+        "caracter": "obligatoria"
+      },
+      {
+        "curso": 3,
+        "caracter": "obligatoria"
+      },
+      {
+        "curso": 4,
+        "caracter": "optativa"
+      }
+    ]
+  },
+  "vigencia": {
+    "entradaEnVigor": "2022-10-01",
+    "aplicableDesdeCurso": "2022/2023",
+    "hasta": null,
+    "estado": "vigente"
+  },
+  "fuentes": [
+    {
+      "id": "es-cl-eso-decreto-39-2022",
+      "tipo": "decreto",
+      "titulo": "Decreto 39/2022, de 29 de septiembre, por el que se establece la ordenación y el currículo de la educación secundaria obligatoria en la Comunidad de Castilla y León.",
+      "publicacion": "Boletín Oficial de Castilla y León",
+      "numero": "190",
+      "fechaPublicacion": "2022-09-30",
+      "cve": "BOCYL-D-30092022-3",
+      "urlOficial": "https://bocyl.jcyl.es/boletines/2022/09/30/pdf/BOCYL-D-30092022-3.pdf",
+      "urlVerificacion": "https://bocyl.jcyl.es/boletines/2022/09/30/pdf/BOCYL-D-30092022-3.pdf",
+      "anexo": "III",
+      "paginasMateria": {
+        "desde": 256,
+        "hasta": 273
+      }
+    }
+  ],
+  "introduccion": {
+    "es": [
+      "La materia Física y Química contribuye a que el alumnado comprenda el funcionamiento del universo y las leyes que lo gobiernan, y proporciona los conocimientos, destrezas y actitudes de la ciencia que le permiten desenvolverse con criterio fundamentado en un mundo en continuo desarrollo científico, tecnológico económico y social, promoviendo acciones y conductas que provoquen cambios hacia un mundo más justo e igualitario.",
+      "Desempeña un papel fundamental en la sociedad actual, formando alumnos comprometidos con los retos del siglo XXI y los Objetivos de Desarrollo Sostenible planteados en la Agenda 2030.",
+      "Es una materia que cobra especial importancia en el currículo dentro de las materias STEM, ya que supone la puesta en práctica de las herramientas matemáticas necesarias para modelar procesos fisicoquímicos y, a su vez, establece los cimientos conceptuales de materias como Tecnología y Digitalización y Biología y Geología.",
+      "Contribución de la materia al logro de los objetivos de etapa",
+      "La materia Física y Química permite desarrollar en el alumnado las capacidades necesarias para alcanzar todos y cada uno de los objetivos de la etapa de educación secundaria obligatoria, contribuyendo en mayor grado a algunos de ellos, en los siguientes términos:",
+      "A través de esta materia el alumnado podrá conocer los avances científicos, la importancia de la investigación científica, del fomento y desarrollo de la cooperación y de las relaciones internacionales en cuestiones científicas, para evitar las consecuencias negativas de su uso.",
+      "De la misma forma, a través del conocimiento de los logros de científicas y científicos, es posible inculcar en el alumnado la necesidad de aprovechar el talento científico de hombres y mujeres para aportar ideas que hagan de la ciencia el motor para un adecuado desarrollo social y económico.",
+      "Por otro lado, los conocimientos que proporciona esta materia les permitirán utilizar fuentes de información fiables, detectar noticias falsas y protegerse de las pseudociencias y, utilizando las herramientas necesarias en un proceso colaborativo, crear recursos y contenidos digitales para desarrollar competencias tecnológicas.",
+      "La enseñanza de la Física y Química debe potenciar la investigación científica adecuada al nivel del alumnado al que va dirigida para provocar en ellos la curiosidad, la indagación y comprobación de conocimientos de forma que articule un saber integral que le permita aplicarlo a relacionar saberes dentro de la materia investigada y transferir saberes con otras materias del currículo provocando aprendizajes íntegros, duraderos y significativos.",
+      "Los conocimientos que proporciona esta materia cualificarán al alumnado para intervenir con criterio frente a los problemas a los que se enfrenta actualmente nuestra sociedad. De especial interés es lo que esta materia puede aportar con relación al respeto del medioambiente, el reto que supone la utilización creciente de nuevas fuentes de energía alternativas, evitando que se produzca una separación entre la ciencia que se explica en el aula y el mundo que nos rodea.",
+      "Contribución de la materia al desarrollo de las competencias clave",
+      "La materia Física y Química contribuye a la adquisición de las distintas competencias clave que conforman el Perfil de salida en la siguiente medida:",
+      "Competencia en comunicación lingüística",
+      "La explicación de los fenómenos fisicoquímicos y expresión de sus observaciones con coherencia y corrección, seleccionando bien los recursos para consultar o contrastar información, construir conocimiento o para comunicarse de manera ética y eficaz.",
+      "Competencia plurilingüe",
+      "La respuesta eficaz a sus necesidades comunicativas en investigación y ciencia con el uso de una o más lenguas además de la lengua materna.",
+      "Competencia matemática y competencia en ciencia, tecnología e ingeniería",
+      "La comprensión del mundo utilizando los métodos inductivos y deductivos propios del razonamiento matemático, el método científico a través de la experimentación, la indagación y las estrategias propias del trabajo colaborativo para transmitir e interpretar sus resultados y transformar el entorno de forma comprometida, responsable y sostenible.",
+      "Competencia digital",
+      "El uso seguro, saludable, sostenible, crítico y responsable de las tecnologías digitales que será necesario que utilicen en el tratamiento y selección de la información y a la hora de comunicarse e interpretar y producir materiales en diferentes formatos.",
+      "Competencia personal, social y aprender a aprender",
+      "La incorporación a su aprendizaje de las experiencias de los demás, potenciando sus inquietudes y realizando autoevaluaciones sobre su proceso de aprendizaje y el uso de recursos variados, conociendo los riesgos que puedan tener para la salud.",
+      "Competencia ciudadana",
+      "El manejo con respeto de las reglas y normativa de la física y la química y adopción de una actitud dialogante, respetuosa y argumentada en el trabajo colaborativo valorando la importancia de los avances científicos de hombres y mujeres, sus límites y las cuestiones éticas que se puedan generar.",
+      "Competencia emprendedora",
+      "El empleo de los mecanismos del pensamiento científico para valorar el impacto y sostenibilidad de las metodologías científicas y replantear ideas para la planificación y gestión de proyectos innovadores y sostenibles, aplicando a situaciones concretas conocimientos financieros y económicos.",
+      "Competencia en conciencia y expresión culturales",
+      "Utilizando los mecanismos del pensamiento científico para expresar sus ideas con creatividad y sus opiniones de forma razonada y crítica, argumentándolas en términos científicos y valorando la libertad de expresión y la diversidad cultural de cualquier época.",
+      "Competencias específicas de la materia",
+      "Los descriptores operativos de las competencias clave son el marco de referencia a partir del cual se concretan las competencias específicas, convirtiéndose así éstas en un segundo nivel de concreción de las primeras, ahora sí, específicas para cada materia.",
+      "En el caso de la materia Física y Química, se disponen seis competencias específicas. El alumnado debe comprender los porqués de los fenómenos que ocurren en el medio natural y tratar de explicarlos a través de las leyes físico químicas adecuadas y aplicar metodologías propias de la ciencia: observar, formular hipótesis y aplicar la experimentación, la indagación y la búsqueda de evidencias.",
+      "Deberá, así mismo, interpretar y transmitir información con corrección en el lenguaje universal de la ciencia, usando plataformas digitales y técnicas variadas de colaboración y cooperación; desarrollar capacidades de trabajo en equipo, garantizando la equidad y uniendo puntos de vista diferentes como base para la construcción del conocimiento, y asumir que la ciencia no es un proceso finalizado, sino que está en continua construcción recíproca con la tecnología y con la sociedad.",
+      "Todo esto habilitará al alumnado para comprender la realidad con un pensamiento científico y tomar decisiones argumentadas, respetuosas, colaborativas y responsables en distintos ámbitos como son el de la salud y la sostenibilidad del medio ambiente.",
+      "Criterios de evaluación",
+      "La adquisición de las competencias específicas constituye la base para la evaluación competencial del alumnado.",
+      "El nivel de desarrollo de cada competencia específica vendrá determinado por el grado de consecución de los criterios de evaluación con los que se vincula, por lo que estos han de entenderse como herramientas de diagnóstico en relación con el desarrollo de las propias competencias específicas.",
+      "Estos criterios se han formulado vinculados a los descriptores del perfil de la etapa, a través de las competencias específicas, de tal forma que no se produzca una evaluación de la materia independiente de las competencias clave.",
+      "Este enfoque competencial implica la necesidad de que los criterios de evaluación midan tanto los productos finales esperados (resultados) como los procesos y actitudes que acompañan su elaboración. Para ello, y dado que los aprendizajes propios de Física y Química se han desarrollado habitualmente a partir de situaciones de aprendizaje contextualizadas, bien reales o bien simuladas, los criterios de evaluación se deberán ahora comprobar mediante la puesta en práctica de técnicas y procedimientos también contextualizados a la realidad del alumnado",
+      "Contenidos",
+      "Los contenidos se han formulado integrando conocimientos, destrezas y actitudes cuyo aprendizaje resulta necesario para la adquisición de las competencias específicas. Por ello, a la hora de su determinación se han tenido en cuenta los criterios de evaluación, puesto que estos últimos determinan los aprendizajes necesarios para adquirir cada una de las competencias específicas.",
+      "A pesar de ello, en el currículo establecido en este decreto no se presentan los contenidos vinculados directamente a cada criterio de evaluación, ya que las competencias específicas se evaluarán a través de la puesta en acción de diferentes contenidos. De esta manera se otorga al profesorado la flexibilidad suficiente para que pueda establecer en su programación docente las conexiones que demanden los criterios de evaluación en función de las situaciones de aprendizaje que al efecto diseñe.",
+      "Los contenidos de Física y Química se estructuran en cinco bloques, a saber: las destrezas científicas básicas, la materia, el cambio, la interacción y la energía.",
+      "El primer bloque de contenidos es común a todos los niveles y está dedicado a desarrollar las capacidades inherentes al trabajo científico, partiendo de la observación y experimentación como base del conocimiento. Los contenidos propios del bloque se desarrollan de forma transversal a lo largo del curso, utilizando la elaboración de hipótesis y la toma de datos como pasos imprescindibles para la resolución de cualquier tipo de problema.",
+      "El estudio de la química se desarrolla en los bloques de la materia y el cambio, éste último no se introduce hasta tercero debido a la complejidad de algunos conceptos relacionados con las reacciones químicas.",
+      "El estudio de la física abarca tanto la interacción como la energía, introduciéndose de forma progresiva la estructura formal de esta materia, una vez que el alumnado adquiere los conocimientos matemáticos necesarios.",
+      "Orientaciones metodológicas",
+      "Estas orientaciones se concretan para la materia Física y Química a partir de los principios metodológicos de la etapa establecidos en el anexo II.A.",
+      "Se debe reservar para el alumnado un papel activo y participativo, sea en el laboratorio o en el aula, potenciando la capacidad reflexiva y de aprender por sí mismos, la capacidad de búsqueda selectiva y el tratamiento de información a través de diferentes soportes, de forma que el alumnado sea capaz de crear y comunicar su propio conocimiento.",
+      "El rol del profesorado será principalmente el de facilitador, acompañante y guía del alumnado, así como motor fundamental a la hora de presentar los contenidos con una estructuración clara en sus relaciones, de diseñar secuencias de aprendizaje integradas que planteen la interrelación entre distintos contenidos y planificar tareas y actividades que estimulen el interés y el hábito de la expresión oral y la comunicación.",
+      "Los métodos como el trabajo por proyectos, los centros de interés, el estudio de casos o el aprendizaje basado en problemas favorecen especialmente la adquisición de las competencias clave por parte del alumnado. En algunos casos, en función de las necesidades educativas, especiales, altas capacidades intelectuales, integración tardía o dificultades específicas de aprendizaje, será necesario adaptar el proceso de enseñanza aprendizaje a los distintos ritmos de aprendizaje del alumnado.",
+      "El uso de técnicas de argumentación, de problemas, de demostración, de experimentación, de investigación, de interacción y descubrimiento junto con el trabajo en equipo serán las más adecuadas para la adquisición de las competencias clave. Los materiales y recursos a utilizar pueden ser diversos, desde los tradicionales, las prácticas o investigaciones en el laboratorio hasta el uso de las Tecnologías de la Información y Comunicación(TIC), el uso de simulaciones y distintas aplicaciones informáticas permitirán no solo enriquecer los procesos de enseñanza aprendizaje, sino también que dichos procesos se adapten a la diversidad del alumnado.",
+      "El enfoque multidisciplinar del proceso educativo a través de metodologías activas requiere flexibilidad en espacios y tiempos y trabajo colaborativo desde múltiples ópticas. Dicha metodología debe permitir alternar las actividades individuales con otras de trabajo en grupos heterogéneos, bien sea en el aula o en el laboratorio, generando estructuras tanto de trabajo cooperativo como colaborativo. La organización grupal será flexible, así como la distribución de espacios, favoreciendo la movilidaden las aulas o en el laboratorio y permitiendo un flujo de comunicación real entre alumnos y profesores.",
+      "Orientaciones para la evaluación",
+      "Las orientaciones para la evaluación de la etapa vienen definidas en el anexo II.B. A partir de estas, se concretan las siguientes orientaciones para la evaluación de los aprendizajes del alumnado en la materia Física y Química.",
+      "Los instrumentos de evaluación asociados serán variados y dotados de capacidad diagnóstica y de mejora. Prevalecerán los instrumentos que pertenezcan a técnicas de observación y a técnicas de análisis del desempeño del alumnado, por encima de aquellos instrumentos vinculados a técnicas de rendimiento.",
+      "En concreto, dentro de las técnicas de observación se utilizarán guías de observación y escalas de actitudes; dentro de las técnicas de análisis del desempeño, el cuaderno del alumno, proyectos o trabajos de investigación y en cuanto a las técnicas de rendimiento sería apropiada la utilización de instrumentos (pruebas orales, escritas y prácticas) que permitan respuestas abiertas.",
+      "Situaciones de aprendizaje",
+      "La conceptualización de las situaciones de aprendizaje, junto a las orientaciones generales para su diseño y puesta en práctica, se recogen en el anexo II.C.",
+      "Se plantean aquí, a modo de ejemplo, cuatro propuestas para el desarrollo de situaciones de aprendizaje en escenarios reales, no solo en el ámbito educativo, sino también en el personal, social y profesional.",
+      "Entre las propuestas ligadas al ámbito educativo, dentro de los contextos de organización del espacio y el cuidado del edificio y los materiales, se puede diseñar una situación-problema relacionada con el laboratorio y el uso correcto de los materiales, sustancias, instrumentos y herramientas atendiendo a las normas de uso de cada espacio para asegurar la conservación de la salud propia y comunitaria y el respeto sostenible por el medio ambiente.",
+      "Dentro del ámbito personal, en el contexto del consumo responsable, potenciando la reflexión sobre problemas medioambientales, se puede plantear una situación en la que tengan que estimar el consumo y coste de la luz de los aparatos eléctricos del centro educativo.",
+      "Respecto al ámbito social, en el contexto del bienestar, una propuesta interesante sería la realización de un proyecto relacionado con la aportación de la ciencia al bienestar investigando sobre las aplicaciones, propiedades, y riesgos medioambientales de las radiaciones en su entorno.",
+      "Las situaciones de aprendizaje ligadas al ámbito profesional, en los contextos del trabajo en equipo y la gestión del tiempo, se pondrán de manifiesto cuando el alumnado realice proyectos científicos donde trabajando de manera colaborativa podrá desarrollar la empatía, la asertividad, el respeto entre hombres y mujeres y la gestión del tiempo.",
+      "Aprendizaje interdisciplinar desde la materia",
+      "La interdisciplinariedad puede entenderse como una estrategia pedagógica que implica la interacción de varias disciplinas. El aprendizaje interdisciplinar proporciona al alumnado oportunidades para utilizar conocimientos y destrezas relacionadas con dos o más materias. A su vez, le permite aplicar capacidades en un contexto significativo, desarrollando su habilidad para pensar, razonar y transferir conocimientos, procedimientos y actitudes de una materia a otra.",
+      "El desarrollo de la ciencia y la tecnología requiere del trabajo colaborativo desde diferentes disciplinas científicas, es por ello que el enfoque interdisciplinar cobra especial importancia. La materia Física y Química está vinculada con las materias Biología y Geología, Matemáticas y Tecnología fundamentalmente. La realización de actividades en las que se trabaje de forma interdisciplinar con las anteriores materias ayuda a desarrollar conocimientos desde un punto de vista holístico, y potencia que el alumnado adquiera una visión global de los distintos contenidos que va adquiriendo en su proceso de enseñanza aprendizaje, para que en un futuro sea capaz de transferir y poner en práctica sus conocimientos a diferentes situaciones en el ámbito académico y profesional."
+    ]
+  },
+  "competenciasEspecificas": [
+    {
+      "id": "ce-1",
+      "codigoOficial": "1",
+      "enunciado": {
+        "es": "Comprender y relacionar los motivos por los que ocurren los principales fenómenos fisicoquímicos del entorno, explicándolos en términos de las leyes y teorías científicas adecuadas, para resolver problemas con el fin de aplicarlas para mejorar la realidad cercana y la calidad de vida humana."
+      },
+      "descripcion": {
+        "es": [
+          "La esencia del pensamiento científico es comprender cuáles son los porqués de los fenómenos que ocurren en el medio natural para tratar de explicarlos a través de las leyes físicas y químicas adecuadas. Comprenderlos implica entender las causas que los originan y su naturaleza, permitiendo al alumnado actuar con sentido crítico para mejorar, en la medida de lo posible, la realidad cercana a través de la ciencia.",
+          "El desarrollo de esta competencia específica conlleva hacerse preguntas para comprender cómo es la naturaleza del entorno, cuáles son las interacciones que se producen entre los distintos sistemas materiales y cuáles son las causas y las consecuencias de las mismas. Esta comprensión dota al alumnado de fundamentos críticos en la toma de decisiones, activa los procesos de resolución de problemas y, a su vez, posibilita la creación de nuevo conocimiento científico a través de la interpretación de fenómenos, el uso de herramientas científicas y el análisis de los resultados que se obtienen. Todos estos procesos están relacionados con el resto de las competencias específicas y se engloban en el desarrollo del pensamiento científico, cuestión especialmente importante en la formación integral de personas competentes. Por tanto, para el desarrollo de esta competencia, el individuo requiere un conocimiento de las formas y procedimientos estándar que se utilizan en la investigación científica y su relación con el mundo natural."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL1",
+        "STEM1",
+        "STEM2",
+        "STEM4",
+        "CD1",
+        "CPSAA4"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-eso-decreto-39-2022",
+        "paginas": [
+          261
+        ]
+      }
+    },
+    {
+      "id": "ce-2",
+      "codigoOficial": "2",
+      "enunciado": {
+        "es": "Expresar las observaciones realizadas por el alumnado en forma de preguntas, formulando hipótesis para explicarlas y demostrando dichas hipótesis a través de la experimentación científica, la indagación y la búsqueda de evidencias, para desarrollar los razonamientos propios del pensamiento científico y mejorar las destrezas en el uso de las metodologías científicas."
+      },
+      "descripcion": {
+        "es": [
+          "Una característica inherente a la ciencia y al desarrollo del pensamiento científico en la adolescencia es la curiosidad por conocer y describir los fenómenos naturales. Dotar al alumnado de competencias científicas implica trabajar con las metodologías propias de la ciencia y reconocer su importancia en la sociedad. El alumnado que desarrolla esta competencia debe observar, formular hipótesis y aplicar la experimentación, la indagación y la búsqueda de evidencias para comprobarlas y predecir posibles cambios.",
+          "Utilizar el bagaje propio de los conocimientos que el alumnado adquiere a medida que progresa en su formación básica y contar con una completa colección de recursos científicos, tales como las técnicas de laboratorio o de tratamiento y selección de la información, suponen un apoyo fundamental para la mejora de esta competencia. El alumnado que desarrolla esta competencia emplea los mecanismos del pensamiento científico para interaccionar con la realidad cotidiana y analizar, razonada y críticamente, la información que proviene de las observaciones de su entorno, o que recibe por cualquier otro medio, y expresarla y argumentarla en términos científicos."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL1",
+        "CCL3",
+        "STEM1",
+        "STEM2",
+        "STEM4",
+        "CD1",
+        "CPSAA4",
+        "CE1",
+        "CCEC3"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-eso-decreto-39-2022",
+        "paginas": [
+          261,
+          262
+        ]
+      }
+    },
+    {
+      "id": "ce-3",
+      "codigoOficial": "3",
+      "enunciado": {
+        "es": "Manejar con soltura las reglas y normas básicas de la física y la química en lo referente al lenguaje de la IUPAC, al lenguaje matemático, al empleo de unidades de medida correctas, al uso seguro del laboratorio y a la interpretación y producción de datos e información en diferentes formatos y fuentes, para reconocer el carácter universal y transversal del lenguaje científico y la necesidad de una comunicación fiable en investigación y ciencia entre diferentes países y culturas."
+      },
+      "descripcion": {
+        "es": [
+          "La interpretación y la transmisión de información con corrección juegan un papel muy importante en la construcción del pensamiento científico, pues otorgan al alumnado la capacidad de comunicarse en el lenguaje universal de la ciencia, más allá de las fronteras geográficas y culturales del mundo. Con el desarrollo de esta competencia se pretende que el alumnado se familiarice con los flujos de información multidireccionales característicos de las disciplinas científicas y con las normas que toda la comunidad científica reconoce como universales para establecer comunicaciones efectivas englobadas en un entorno que asegure la salud y el desarrollo medioambiental sostenible. Entre los distintos formatos y fuentes, el alumnado debe ser capaz de interpretar y producir datos en forma de textos, enunciados, tablas, gráficas, informes, manuales, diagramas, fórmulas, esquemas, modelos, símbolos, etc. Además, esta competencia requiere que el alumnado evalúe la calidad de los datos, así como que reconozca la importancia de la investigación previa a un estudio científico.",
+          "Con esta competencia específica se desea fomentar la adquisición de conocimientos, destrezas y actitudes relacionadas con el carácter interdisciplinar de la ciencia, la aplicación de normas, la interrelación de variables, la argumentación, la valoración de la importancia de utilizar un lenguaje universal, la valoración de la diversidad, el respeto hacia las normas y acuerdos establecidos, hacia uno mismo, hacia los demás y hacia el medio ambiente, etc., que son fundamentales en los ámbitos científicos por formar parte de un entorno social y comunitario más amplio."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "STEM4",
+        "STEM5",
+        "CD3",
+        "CPSAA2",
+        "CPSAA4",
+        "CC1",
+        "CCEC2",
+        "CCEC4"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-eso-decreto-39-2022",
+        "paginas": [
+          262
+        ]
+      }
+    },
+    {
+      "id": "ce-4",
+      "codigoOficial": "4",
+      "enunciado": {
+        "es": "Utilizar de forma crítica, eficiente y segura plataformas digitales y recursos variados, tanto para el trabajo individual como en equipo, para fomentar la creatividad, el desarrollo personal y el aprendizaje individual y social, mediante la consulta de información, la creación de materiales y la comunicación efectiva en los diferentes entornos de aprendizaje."
+      },
+      "descripcion": {
+        "es": [
+          "Los recursos, tanto tradicionales como digitales, adquieren un papel crucial en el proceso de enseñanza y aprendizaje en general, y en la adquisición de competencias en particular, pues un recurso bien seleccionado facilita el desarrollo de procesos cognitivos de nivel superior y propicia la comprensión, la creatividad y el desarrollo personal y social del alumnado. La importancia de los recursos, no solo utilizados para la consulta de información sino también para otros fines como la creación de materiales didácticos o la comunicación efectiva con otros miembros de su entorno de aprendizaje, dota al alumnado de herramientas para adaptarse a una sociedad que actualmente demanda personas integradas y comprometidas con su entorno.",
+          "Es por este motivo por lo que esta competencia específica también pretende que el alumno o alumna maneje con soltura recursos y técnicas variadas de colaboración y cooperación, que analice su entorno y localice en él ciertas necesidades que le permitan idear, diseñar y fabricar productos que ofrezcan un valor para uno mismo y para los demás."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL2",
+        "CCL3",
+        "STEM4",
+        "CD1",
+        "CD2",
+        "CD3",
+        "CPSAA3",
+        "CPSAA4",
+        "CE3",
+        "CCEC4"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-eso-decreto-39-2022",
+        "paginas": [
+          262,
+          263
+        ]
+      }
+    },
+    {
+      "id": "ce-5",
+      "codigoOficial": "5",
+      "enunciado": {
+        "es": "Utilizar las estrategias propias del trabajo colaborativo, potenciando el crecimiento entre iguales como base emprendedora de una comunidad científica crítica, ética y eficiente, para comprender la importancia de la ciencia en la mejora de la sociedad, las aplicaciones y repercusiones de los avances científicos, la preservación de la salud y la conservación sostenible del medio ambiente."
+      },
+      "descripcion": {
+        "es": [
+          "Las disciplinas científicas se caracterizan por conformar un todo de contenidos integrados e interrelacionados entre sí. Del mismo modo, las personas dedicadas a la ciencia desarrollan destrezas de trabajo en equipo, pues la colaboración, la empatía, la asertividad, la garantía de la equidad entre mujeres y hombres y la cooperación son la base de la construcción del conocimiento científico en toda sociedad. El alumnado competente estará habituado a las formas de trabajo y a las técnicas más habituales del conjunto de las disciplinas científicas, pues esa es la forma de conseguir, a través del emprendimiento, integrarse en una sociedad que evoluciona. El trabajo en equipo sirve para unir puntos de vista diferentes y crear modelos de investigación unificados que forman parte del progreso de la ciencia.",
+          "El desarrollo de esta competencia específica crea un vínculo de compromiso entre el alumno o alumna y su equipo, así como con el entorno que los rodea, lo que le habilita para entender cuáles son las situaciones y los problemas más importantes de la sociedad actual y cómo mejorarla, cómo actuar para la mejora de la salud propia y comunitaria y cuáles son los estilos de vida que le permiten actuar de forma sostenible para la conservación del medio ambiente desde un punto de vista científico y tecnológico."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL5",
+        "CP3",
+        "STEM3",
+        "STEM5",
+        "CD3",
+        "CPSAA3",
+        "CC3",
+        "CE2"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-eso-decreto-39-2022",
+        "paginas": [
+          263
+        ]
+      }
+    },
+    {
+      "id": "ce-6",
+      "codigoOficial": "6",
+      "enunciado": {
+        "es": "Comprender y valorar la ciencia como una construcción colectiva en continuo cambio y evolución, en la que no solo participan las personas dedicadas a ella, sino que también requiere de una interacción con el resto de la sociedad, para obtener resultados que repercutan en el avance tecnológico, económico, ambiental y social."
+      },
+      "descripcion": {
+        "es": [
+          "Para completar el desarrollo competencial de la materia Física y Química, el alumno o alumna debe asumir que la ciencia no es un proceso finalizado, sino que está en una continua construcción recíproca con la tecnología y la sociedad. La búsqueda de nuevas explicaciones, la mejora de procedimientos, los nuevos descubrimientos científicos, etc. influyen sobre la sociedad, y conocer de forma global los impactos que la ciencia produce sobre ella es fundamental en la elección del camino correcto para el desarrollo. En esta línea, el alumnado competente debe tener en cuenta valores como la importancia de los avances científicos por y para una sociedad demandante, los límites de la ciencia, las cuestiones éticas y la confianza en los científicos y en su actividad.",
+          "Todo esto forma parte de una conciencia social en la que no solo interviene la comunidad científica, sino que requiere de la participación de toda la sociedad puesto que implica un avance individual y social conjunto."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "STEM2",
+        "STEM5",
+        "CD4",
+        "CPSAA1",
+        "CPSAA4",
+        "CC3",
+        "CC4",
+        "CCEC1"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-eso-decreto-39-2022",
+        "paginas": [
+          263,
+          264
+        ]
+      }
+    }
+  ],
+  "desarrollos": [
+    {
+      "curso": 2,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-2-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Identificar y comprender los fenómenos fisicoquímicos cotidianos más relevantes a partir de los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada, utilizando diversidad de soportes (textos, representaciones esquemáticas, tablas, gráficas, aplicaciones informáticas) y medios de comunicación."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM2",
+            "CD1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              264
+            ]
+          }
+        },
+        {
+          "id": "cri-2-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Resolver los problemas fisicoquímicos sencillos planteados utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando adecuadamente los resultados."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM1",
+            "STEM2",
+            "STEM4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              264
+            ]
+          }
+        },
+        {
+          "id": "cri-2-1-3",
+          "codigoOficial": "1.3",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Reconocer y describir en el entorno inmediato situaciones problemáticas reales de índole científica analizando críticamente su impacto en la sociedad."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM2",
+            "CPSAA4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              264
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Emplear las metodologías propias de la ciencia en la identificación y descripción de fenómenos a partir de cuestiones a las que se pueda dar respuesta a través de la indagación, la deducción, el trabajo experimental, simulaciones informáticas y el razonamiento lógico-matemático."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL3",
+            "STEM1",
+            "STEM2",
+            "STEM4",
+            "CD1",
+            "CPSAA4",
+            "CCEC3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              264
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-2",
+          "codigoOficial": "2.2",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, buscando evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL3",
+            "STEM2",
+            "CD1",
+            "CPSAA4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              264
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-3",
+          "codigoOficial": "2.3",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              264
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Emplear datos en diferentes formatos (textos, tablas y gráficos) para interpretar y comunicar información relativa a un proceso fisicoquímico concreto de poca dificultad, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM4",
+            "CD3",
+            "CPSAA4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              264
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-2",
+          "codigoOficial": "3.2",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura de la IUPAC para sustancias simples, consiguiendo una comunicación efectiva con toda la comunidad científica."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM4",
+            "CD3",
+            "CC1",
+            "CCEC2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              264
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-3",
+          "codigoOficial": "3.3",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Poner en práctica las normas elementales de uso en el laboratorio de física y química, asegurando la salud propia y colectiva, la conservación sostenible del medio ambiente y el cuidado de las instalaciones."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM5",
+            "CPSAA2",
+            "CC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              264
+            ]
+          }
+        },
+        {
+          "id": "cri-2-4-1",
+          "codigoOficial": "4.1",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Utilizar recursos variados, tradicionales y digitales, mejorando el aprendizaje autónomo y la interacción con otros miembros de la comunidad educativa, con respeto hacia docentes y estudiantes y analizando críticamente las aportaciones de cada participante."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "STEM4",
+            "CD1",
+            "CD2",
+            "CD3",
+            "CPSAA3",
+            "CPSAA4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              264,
+              265
+            ]
+          }
+        },
+        {
+          "id": "cri-2-4-2",
+          "codigoOficial": "4.2",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Trabajar de forma adecuada y pautada con medios variados, tradicionales y digitales, en la consulta de información, seleccionando con criterio las fuentes más fiables y desechando las menos adecuadas y mejorando el aprendizaje propio y colectivo."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL2",
+            "CCL3",
+            "CD1",
+            "CD3",
+            "CPSAA3",
+            "CE3",
+            "CCEC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              265
+            ]
+          }
+        },
+        {
+          "id": "cri-2-5-1",
+          "codigoOficial": "5.1",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Establecer interacciones constructivas y coeducativas, iniciando actividades de cooperación como forma de explorar un medio de trabajo eficiente en la ciencia."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL5",
+            "CP3",
+            "STEM5",
+            "CD3",
+            "CPSAA3",
+            "CC3",
+            "CE2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              265
+            ]
+          }
+        },
+        {
+          "id": "cri-2-5-2",
+          "codigoOficial": "5.2",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Emprender, de forma guiada y de acuerdo con la metodología adecuada, proyectos científicos sencillos que involucren al alumnado en la mejora de la sociedad y que creen valor para el individuo y para la comunidad."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM3",
+            "STEM5",
+            "CE2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              265
+            ]
+          }
+        },
+        {
+          "id": "cri-2-6-1",
+          "codigoOficial": "6.1",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Reconocer, a través del análisis histórico de los avances científicos logrados por hombres y mujeres de ciencia, que la ciencia es un proceso en permanente construcción y que existen repercusiones mutuas de la ciencia actual con la tecnología, la sociedad y el medio ambiente."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM2",
+            "CD4",
+            "CPSAA1",
+            "CPSAA4",
+            "CC3",
+            "CCEC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              265
+            ]
+          }
+        },
+        {
+          "id": "cri-2-6-2",
+          "codigoOficial": "6.2",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Detectar en el entorno, a partir de una situación concreta, las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM5",
+            "CD4",
+            "CC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              265
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "es": "Las destrezas científicas básicas"
+          },
+          "saberes": [
+            {
+              "id": "FYQ.2.A.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Metodologías de la investigación científica: identificación y formulación de cuestiones, elaboración de hipótesis y comprobación experimental de las mismas, en situaciones sencillas y guiadas por el profesor."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  265
+                ]
+              }
+            },
+            {
+              "id": "FYQ.2.A.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Trabajo experimental y proyectos de investigación sencillos y guiados: estrategias en la resolución de problemas y en el desarrollo de investigaciones mediante la indagación, la deducción, la búsqueda de evidencias y el razonamiento lógico-matemático, haciendo inferencias válidas de las observaciones y obteniendo conclusiones."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  265
+                ]
+              }
+            },
+            {
+              "id": "FYQ.2.A.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Diversos entornos y recursos de aprendizaje científico como el laboratorio o los entornos virtuales: materiales, sustancias, instrumentos y herramientas tecnológicas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  265
+                ]
+              }
+            },
+            {
+              "id": "FYQ.2.A.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Normas de uso elementales de cada espacio, asegurando y protegiendo así la salud propia y comunitaria, la seguridad en las redes y el respeto hacia el medio ambiente."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  265
+                ]
+              }
+            },
+            {
+              "id": "FYQ.2.A.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas básicas en diferentes escenarios científicos y de aprendizaje."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  265
+                ]
+              }
+            },
+            {
+              "id": "FYQ.2.A.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Estrategias de interpretación y producción de información científica utilizando diferentes formatos y diferentes medios: desarrollo del criterio propio basado en lo que el pensamiento científico aporta a la mejora de la sociedad para hacerla más justa, equitativa e igualitaria."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  265
+                ]
+              }
+            },
+            {
+              "id": "FYQ.2.A.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química en el avance y la mejora de la sociedad."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  265,
+                  266
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "es": "La materia"
+          },
+          "saberes": [
+            {
+              "id": "FYQ.2.B.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Teoría cinético-molecular: aplicación a observaciones sobre la materia explicando sus propiedades (generales y específicas como la densidad), los estados de agregación, los cambios de estado (interpretación de las gráficas de calentamiento y enfriamiento), la formación de mezclas y disoluciones (cálculo de la concentración en g/L) y el comportamiento de los gases (relación entre las variables de las que depende el estado de un gas P, V y T cuando una de ellas permanece constante)."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  266
+                ]
+              }
+            },
+            {
+              "id": "FYQ.2.B.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Experimentos sencillos relacionados con los sistemas materiales: conocimiento y descripción de sus propiedades, su composición y su clasificación. Utilización de métodos de separación de mezclas homogéneas y heterogéneas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  266
+                ]
+              }
+            },
+            {
+              "id": "FYQ.2.B.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Estructura atómica: desarrollo histórico de los modelos atómicos, utilización del modelo atómico planetario para entender la formación de iones, la existencia, formación, propiedades y usos tecnológicos y científicos de los isótopos radiactivos y ordenación de los elementos en la tabla periódica. Diferencias entre átomos y moléculas, elementos y compuestos. Sustancias de uso frecuente y conocido."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  266
+                ]
+              }
+            },
+            {
+              "id": "FYQ.2.B.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Nomenclatura: participación de un lenguaje científico común y universal formulando y nombrando sustancias simples, mediante las reglas de nomenclatura de la IUPAC."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  266
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "C",
+          "nombre": {
+            "es": "La energía"
+          },
+          "saberes": [
+            {
+              "id": "FYQ.2.C.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Formulación de cuestiones e hipótesis sobre la energía, propiedades y manifestaciones que la describan como la causa de todos los procesos de cambio. Identificación de las diferentes formas de energía, su transformación y conservación mediante ejemplos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  266
+                ]
+              }
+            },
+            {
+              "id": "FYQ.2.C.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Diseño y comprobación experimental de hipótesis relacionadas con el uso doméstico e industrial de la energía en sus distintas formas y las transformaciones entre ellas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  266
+                ]
+              }
+            },
+            {
+              "id": "FYQ.2.C.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Elaboración fundamentada de hipótesis sobre el medio ambiente y la sostenibilidad a partir de las diferencias entre fuentes de energía renovables y no renovables."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  266
+                ]
+              }
+            },
+            {
+              "id": "FYQ.2.C.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Efectos del calor sobre la materia: análisis de los efectos y aplicación cualitativa en situaciones cotidianas. Funcionamiento del termómetro y mecanismos de transferencia de calor."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  266
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "D",
+          "nombre": {
+            "es": "La interacción"
+          },
+          "saberes": [
+            {
+              "id": "FYQ.2.D.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Predicción del movimiento rectilíneo uniforme a partir de los conceptos de la cinemática, formulando hipótesis comprobables sobre valores futuros de estas magnitudes, validándolas a través del cálculo numérico, la interpretación y elaboración de gráficas posición-tiempo, el trabajo experimental o la utilización de simulaciones informáticas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  266
+                ]
+              }
+            },
+            {
+              "id": "FYQ.2.D.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Las fuerzas como productoras de deformaciones en los sistemas sobre los que actúan. Ley de Hooke. Muelles y dinamómetros."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  266
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "curso": 3,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-3-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Identificar, comprender y explicar los fenómenos fisicoquímicos cotidianos más relevantes a partir de los principios, teorías y leyes científicas adecuadas, expresándolos, de manera argumentada, utilizando diversidad de soportes (textos, representaciones esquemáticas, tablas, gráficas, aplicaciones informáticas) y medios de comunicación."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM2",
+            "CD1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              267
+            ]
+          }
+        },
+        {
+          "id": "cri-3-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Resolver los problemas fisicoquímicos planteados utilizando las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando adecuadamente los resultados."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM1",
+            "STEM2",
+            "STEM4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              267
+            ]
+          }
+        },
+        {
+          "id": "cri-3-1-3",
+          "codigoOficial": "1.3",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Reconocer y describir en el entorno inmediato situaciones problemáticas reales de índole científica y emprender iniciativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución, analizando críticamente su impacto en la sociedad."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM2",
+            "CPSAA4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              267
+            ]
+          }
+        },
+        {
+          "id": "cri-3-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Emplear las metodologías propias de la ciencia en la identificación y descripción de fenómenos a partir de cuestiones a las que se pueda dar respuesta a través de la indagación, la deducción, el trabajo experimental, simulaciones informáticas y el razonamiento lógico-matemático, diferenciándolas de aquellas pseudocientíficas que no admiten comprobación experimental."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL3",
+            "STEM1",
+            "STEM2",
+            "STEM4",
+            "CD1",
+            "CPSAA4",
+            "CCEC3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              267
+            ]
+          }
+        },
+        {
+          "id": "cri-3-2-2",
+          "codigoOficial": "2.2",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Seleccionar, de acuerdo con la naturaleza de las cuestiones que se traten, la mejor manera de comprobar o refutar las hipótesis formuladas, diseñando estrategias de indagación y búsqueda de evidencias que permitan obtener conclusiones y respuestas ajustadas a la naturaleza de la pregunta formulada."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL3",
+            "STEM2",
+            "CD1",
+            "CPSAA4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              267
+            ]
+          }
+        },
+        {
+          "id": "cri-3-2-3",
+          "codigoOficial": "2.3",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Aplicar las leyes y teorías científicas conocidas al formular cuestiones e hipótesis, siendo coherente con el conocimiento científico existente y diseñando, de forma guiada, los procedimientos experimentales o deductivos necesarios para resolverlas o comprobarlas."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM2",
+            "CE1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              267
+            ]
+          }
+        },
+        {
+          "id": "cri-3-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Emplear datos en diferentes formatos (textos, tablas y gráficos) para interpretar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada uno de ellos contiene, y extrayendo en cada caso lo más relevante para la resolución de un problema."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM4",
+            "CD3",
+            "CPSAA4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              267
+            ]
+          }
+        },
+        {
+          "id": "cri-3-3-2",
+          "codigoOficial": "3.2",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso de unidades de medida, las herramientas matemáticas y las reglas de nomenclatura de la IUPAC, consiguiendo una comunicación efectiva con toda la comunidad científica."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM4",
+            "CD3",
+            "CC1",
+            "CCEC2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              267
+            ]
+          }
+        },
+        {
+          "id": "cri-3-3-3",
+          "codigoOficial": "3.3",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Poner en práctica las normas de uso en el laboratorio de física y química, asegurando la salud propia y colectiva, la conservación sostenible del medio ambiente y el cuidado de las instalaciones."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM5",
+            "CPSAA2",
+            "CC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              267
+            ]
+          }
+        },
+        {
+          "id": "cri-3-4-1",
+          "codigoOficial": "4.1",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Utilizar recursos variados, tradicionales y digitales, como el manejo de simulaciones informáticas, mejorando el aprendizaje autónomo y la interacción con otros miembros de la comunidad educativa, con respeto hacia docentes y estudiantes y analizando críticamente las aportaciones de cada participante."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "STEM4",
+            "CD1",
+            "CD2",
+            "CD3",
+            "CPSAA3",
+            "CPSAA4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              267
+            ]
+          }
+        },
+        {
+          "id": "cri-3-4-2",
+          "codigoOficial": "4.2",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Trabajar de forma adecuada con medios variados, tradicionales y digitales, en la consulta de información y la creación de contenidos, seleccionando con criterio las fuentes más fiables y desechando las menos adecuadas y mejorando el aprendizaje propio y colectivo."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL2",
+            "CCL3",
+            "STEM4",
+            "CD1",
+            "CD2",
+            "CD3",
+            "CPSAA3",
+            "CPSAA4",
+            "CE3",
+            "CCEC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              268
+            ]
+          }
+        },
+        {
+          "id": "cri-3-5-1",
+          "codigoOficial": "5.1",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Establecer interacciones constructivas y coeducativas, emprendiendo actividades de cooperación como forma de construir un medio de trabajo eficiente en la ciencia."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL5",
+            "CP3",
+            "STEM5",
+            "CD3",
+            "CPSAA3",
+            "CC3",
+            "CE2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              268
+            ]
+          }
+        },
+        {
+          "id": "cri-3-5-2",
+          "codigoOficial": "5.2",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Emprender, de forma guiada y de acuerdo con la metodología adecuada, proyectos científicos que involucren al alumnado en la mejora de la sociedad y que creen valor para el individuo y para la comunidad."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM3",
+            "STEM5",
+            "CE2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              268
+            ]
+          }
+        },
+        {
+          "id": "cri-3-6-1",
+          "codigoOficial": "6.1",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Reconocer y valorar, a través del análisis histórico de los avances científicos logrados por hombres y mujeres de ciencia, que la ciencia es un proceso en permanente construcción y que existen repercusiones mutuas de la ciencia actual con la tecnología, la sociedad y el medio ambiente."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM2",
+            "CD4",
+            "CPSAA1",
+            "CPSAA4",
+            "CC3",
+            "CCEC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              268
+            ]
+          }
+        },
+        {
+          "id": "cri-3-6-2",
+          "codigoOficial": "6.2",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Detectar en el entorno las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de todos los ciudadanos."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM5",
+            "CD4",
+            "CC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              268
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "es": "Las destrezas científicas básicas"
+          },
+          "saberes": [
+            {
+              "id": "FYQ.3.A.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Metodologías de la investigación científica: identificación y formulación de cuestiones, elaboración de hipótesis y comprobación experimental de las mismas en situaciones guiadas por el profesor."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  268
+                ]
+              }
+            },
+            {
+              "id": "FYQ.3.A.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Trabajo experimental y proyectos de investigación sencillos y guiados: estrategias en la resolución de problemas y en el desarrollo de investigaciones mediante la indagación, la deducción, la búsqueda de evidencias y el razonamiento lógico-matemático, haciendo inferencias válidas de las observaciones y obteniendo conclusiones."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  268
+                ]
+              }
+            },
+            {
+              "id": "FYQ.3.A.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Diversos entornos y recursos de aprendizaje científico como el laboratorio o los entornos virtuales: materiales, sustancias, instrumentos y herramientas tecnológicas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  268
+                ]
+              }
+            },
+            {
+              "id": "FYQ.3.A.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Normas de uso de cada espacio, asegurando y protegiendo así la salud propia y comunitaria, la seguridad en las redes y el respeto hacia el medio ambiente."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  268
+                ]
+              }
+            },
+            {
+              "id": "FYQ.3.A.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "El lenguaje científico: unidades del Sistema Internacional y sus símbolos. Herramientas matemáticas básicas en diferentes escenarios científicos y de aprendizaje."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  268
+                ]
+              }
+            },
+            {
+              "id": "FYQ.3.A.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Estrategias de interpretación y producción de información científica utilizando diferentes formatos y diferentes medios: desarrollo del criterio propio basado en lo que el pensamiento científico aporta a la mejora de la sociedad para hacerla más justa, equitativa e igualitaria."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  268
+                ]
+              }
+            },
+            {
+              "id": "FYQ.3.A.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química en el avance y la mejora de la sociedad."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  268
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "es": "La materia"
+          },
+          "saberes": [
+            {
+              "id": "FYQ.3.B.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Principales compuestos químicos: su formación y sus propiedades físicas y químicas en función del tipo de enlace químico, valoración de sus aplicaciones. Masa atómica y masa molecular."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  269
+                ]
+              }
+            },
+            {
+              "id": "FYQ.3.B.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Nomenclatura: participación de un lenguaje científico común y universal formulando y nombrando sustancias simples, iones monoatómicos y compuestos binarios mediante las reglas de nomenclatura de la IUPAC."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  269
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "C",
+          "nombre": {
+            "es": "La energía"
+          },
+          "saberes": [
+            {
+              "id": "FYQ.3.C.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Diseño y comprobación experimental de hipótesis relacionadas con el uso doméstico e industrial de la energía eléctrica. Estimación del coste de la luz de aparatos eléctricos de uso doméstico. Análisis de medidas para reducir el gasto energético."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  269
+                ]
+              }
+            },
+            {
+              "id": "FYQ.3.C.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Naturaleza eléctrica de la materia: electrización de los cuerpos, conductores y aislantes y circuitos eléctricos. Aplicación de la Ley de Ohm a la resolución de circuitos eléctricos sencillos. Obtención de la energía eléctrica: aspectos industriales y máquinas eléctricas. Concienciación sobre la necesidad del ahorro energético y la conservación sostenible del medio ambiente."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  269
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "D",
+          "nombre": {
+            "es": "La interacción"
+          },
+          "saberes": [
+            {
+              "id": "FYQ.3.D.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Predicción del movimiento rectilíneo uniforme y movimiento rectilíneo uniformemente acelerado a partir de los conceptos de la cinemática, formulando hipótesis comprobables sobre valores futuros de estas magnitudes, validándolas a través del cálculo numérico, la interpretación y elaboración de gráficas, el trabajo experimental o la utilización de simulaciones informáticas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  269
+                ]
+              }
+            },
+            {
+              "id": "FYQ.3.D.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Estudio del carácter vectorial de las fuerzas. Las fuerzas como agentes de cambio en el estado de movimiento o de reposo de un cuerpo."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  269
+                ]
+              }
+            },
+            {
+              "id": "FYQ.3.D.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Aplicación de las leyes de Newton: observación de situaciones cotidianas o de laboratorio que permiten entender cómo se comportan los sistemas materiales ante la acción de las fuerzas y predecir los efectos de estas en situaciones cotidianas y de seguridad vial."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  269
+                ]
+              }
+            },
+            {
+              "id": "FYQ.3.D.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Fenómenos gravitatorios, diferenciación de los conceptos de masa y peso. Interpretación de la aceleración de la gravedad. Fenómenos eléctricos y magnéticos: experimentos sencillos que evidencian la relación con las fuerzas de la naturaleza."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  269
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "E",
+          "nombre": {
+            "es": "El cambio"
+          },
+          "saberes": [
+            {
+              "id": "FYQ.3.E.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Los sistemas materiales: análisis de los diferentes tipos de cambios tanto físicos como químicos que experimentan, relacionando las causas que los producen con las consecuencias que tienen."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  269
+                ]
+              }
+            },
+            {
+              "id": "FYQ.3.E.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Interpretación macroscópica y microscópica de las reacciones químicas utilizando la teoría de las colisiones. Ajuste de reacciones químicas sencillas. Explicación de las relaciones de la química con el medio ambiente, la tecnología y la sociedad."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  269
+                ]
+              }
+            },
+            {
+              "id": "FYQ.3.E.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Ley de conservación de la masa y de la ley de las proporciones definidas: aplicación de estas leyes como evidencias experimentales que permiten validar el modelo atómico-molecular de la materia."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  269
+                ]
+              }
+            },
+            {
+              "id": "FYQ.3.E.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Factores que afectan a la velocidad de las reacciones químicas: predicción cualitativa de la evolución de las reacciones, entendiendo su importancia en la resolución de problemas actuales por parte de la ciencia."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  269
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "curso": 4,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-4-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Comprender y explicar con rigor los fenómenos fisicoquímicos cotidianos a partir de los principios, teorías y leyes científicas adecuadas, expresándolos de manera argumentada, utilizando diversidad de soportes (textos, tablas, representaciones esquemáticas, gráficas y aplicaciones informáticas) y medios de comunicación."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM2",
+            "CD1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              270
+            ]
+          }
+        },
+        {
+          "id": "cri-4-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Resolver los problemas fisicoquímicos planteados mediante las leyes y teorías científicas adecuadas, razonando los procedimientos utilizados para encontrar las soluciones y expresando los resultados con corrección y precisión."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM1",
+            "STEM2",
+            "STEM4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              270
+            ]
+          }
+        },
+        {
+          "id": "cri-4-1-3",
+          "codigoOficial": "1.3",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Reconocer y describir situaciones problemáticas reales de índole científica y emprender iniciativas colaborativas en las que la ciencia, y en particular la física y la química, pueden contribuir a su solución, analizando críticamente su impacto en la sociedad y el medio ambiente."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM2",
+            "CPSAA4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              270
+            ]
+          }
+        },
+        {
+          "id": "cri-4-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Emplear las metodologías propias de la ciencia en la identificación y descripción de fenómenos científicos a partir de situaciones tanto observadas en el mundo natural o generadas en un laboratorio como planteadas a través de enunciados con información textual, gráfica o numérica."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL3",
+            "STEM1",
+            "STEM2",
+            "STEM4",
+            "CD1",
+            "CPSAA4",
+            "CCEC3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              270
+            ]
+          }
+        },
+        {
+          "id": "cri-4-2-2",
+          "codigoOficial": "2.2",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Predecir, para las cuestiones planteadas, respuestas que se puedan comprobar con las herramientas y conocimientos adquiridos, tanto de forma experimental como deductiva, aplicando el razonamiento lógico-matemático en su proceso de validación."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL3",
+            "STEM1",
+            "STEM2",
+            "CD1",
+            "CPSAA4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              270
+            ]
+          }
+        },
+        {
+          "id": "cri-4-2-3",
+          "codigoOficial": "2.3",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Aplicar las leyes y teorías científicas más importantes para validar hipótesis de manera informada y coherente con el conocimiento científico existente, diseñando de forma pautada, los procedimientos experimentales o deductivos necesarios para resolverlas y analizando los resultados críticamente."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM2",
+            "CPSAA4",
+            "CE1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              270
+            ]
+          }
+        },
+        {
+          "id": "cri-4-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Emplear fuentes variadas (textos, gráficas y tablas), fiables y seguras para seleccionar, interpretar, organizar y comunicar información relativa a un proceso fisicoquímico concreto, relacionando entre sí lo que cada una de ellas contiene, extrayendo en cada caso lo más relevante para la resolución de un problema y desechando todo lo que sea irrelevante."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM4",
+            "CD3",
+            "CPSAA4",
+            "CCEC2",
+            "CCEC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              270
+            ]
+          }
+        },
+        {
+          "id": "cri-4-3-2",
+          "codigoOficial": "3.2",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Utilizar adecuadamente las reglas básicas de la física y la química, incluyendo el uso correcto de varios sistemas de unidades, las herramientas matemáticas necesarias y las reglas de nomenclatura avanzadas, consiguiendo una comunicación efectiva con toda la comunidad científica."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM4",
+            "CD3",
+            "CC1",
+            "CCEC2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              270
+            ]
+          }
+        },
+        {
+          "id": "cri-4-3-3",
+          "codigoOficial": "3.3",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Aplicar con rigor las normas de uso de los espacios específicos de la ciencia, como el laboratorio de física y química, asegurando la salud propia y colectiva, la conservación sostenible del medio ambiente y el cuidado de las instalaciones."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM5",
+            "CPSAA2",
+            "CC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              270
+            ]
+          }
+        },
+        {
+          "id": "cri-4-4-1",
+          "codigoOficial": "4.1",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Utilizar de forma eficiente recursos variados, tradicionales y digitales, como el laboratorio o simulaciones informáticas, mejorando el aprendizaje autónomo y la interacción con otros miembros de la comunidad educativa, de forma rigurosa y respetuosa y analizando críticamente las aportaciones de cada participante."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "STEM4",
+            "CD1",
+            "CD2",
+            "CD3",
+            "CPSAA3",
+            "CPSAA4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              270,
+              271
+            ]
+          }
+        },
+        {
+          "id": "cri-4-4-2",
+          "codigoOficial": "4.2",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Trabajar de forma versátil con medios variados, tradicionales y digitales, en la consulta de información y la creación de contenidos, seleccionando y empleando con criterio las fuentes y herramientas más fiables, desechando las menos adecuadas y mejorando el aprendizaje propio y colectivo."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL2",
+            "CCL3",
+            "STEM4",
+            "CD1",
+            "CD2",
+            "CD3",
+            "CPSAA3",
+            "CPSAA4",
+            "CE3",
+            "CCEC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              271
+            ]
+          }
+        },
+        {
+          "id": "cri-4-5-1",
+          "codigoOficial": "5.1",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Establecer interacciones constructivas y coeducativas, emprendiendo actividades de cooperación e iniciando el uso de las estrategias propias del trabajo colaborativo, como forma de construir un medio de trabajo eficiente en la ciencia."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL5",
+            "CP3",
+            "STEM5",
+            "CD3",
+            "CPSAA3",
+            "CC3",
+            "CE2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              271
+            ]
+          }
+        },
+        {
+          "id": "cri-4-5-2",
+          "codigoOficial": "5.2",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Emprender, de forma autónoma y de acuerdo con la metodología adecuada, proyectos científicos que involucren al alumnado en la mejora de la sociedad y que creen valor para el individuo y para la comunidad."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM3",
+            "STEM5",
+            "CE2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              271
+            ]
+          }
+        },
+        {
+          "id": "cri-4-6-1",
+          "codigoOficial": "6.1",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Reconocer y valorar, a través del análisis histórico de los avances científicos logrados por mujeres y hombres, así como de situaciones y contextos actuales (líneas de investigación, instituciones científicas, etc.), que la ciencia es un proceso en permanente construcción y que esta tiene repercusiones e implicaciones importantes sobre la sociedad actual."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM2",
+            "CD4",
+            "CPSAA1",
+            "CPSAA4",
+            "CC3",
+            "CCEC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              271
+            ]
+          }
+        },
+        {
+          "id": "cri-4-6-2",
+          "codigoOficial": "6.2",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Detectar las necesidades tecnológicas, ambientales, económicas y sociales más importantes que demanda la sociedad, entendiendo la capacidad de la ciencia para darles solución sostenible a través de la implicación de la ciudadanía."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM5",
+            "CD4",
+            "CC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              271
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "es": "Las destrezas científicas básicas"
+          },
+          "saberes": [
+            {
+              "id": "FYQ.4.A.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "El lenguaje científico: manejo adecuado de distintos sistemas de unidades y sus símbolos, cobrando especial importancia el Sistema Internacional de unidades. Magnitudes fundamentales y derivadas. Magnitudes escalares y vectoriales. Herramientas matemáticas adecuadas en diferentes entornos científicos y de aprendizaje."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  271
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.A.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Identificación de las diferentes etapas del método científico a partir de un texto donde se refleje la investigación científica."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  271
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.A.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Trabajo experimental y proyectos de investigación: estrategias en la resolución de problemas y el tratamiento del error: incertidumbre absoluta y relativa y la expresión del resultado (medida y error) con el número correcto de cifras significativas, mediante la indagación, la deducción, la búsqueda de evidencias y el razonamiento lógico-matemático, haciendo inferencias válidas de las observaciones y obteniendo conclusiones que vayan más allá de las condiciones experimentales para aplicarlas a nuevos escenarios."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  271
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.A.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Diversos entornos y recursos de aprendizaje científico como el laboratorio o los entornos virtuales: materiales, sustancias, instrumentos y herramientas tecnológicas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  271
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.A.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Normas de uso de cada espacio, asegurando y protegiendo así la salud propia y comunitaria, la seguridad en las redes y el respeto hacia el medio ambiente."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  271
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.A.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Estrategias de interpretación y producción de información científica en diferentes formatos y a partir de diferentes medios: desarrollo de un criterio propio basado en lo que el pensamiento científico aporta a la mejora de la sociedad para hacerla más justa, equitativa e igualitaria."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  272
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.A.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Valoración de la cultura científica y del papel de científicos y científicas en los principales hitos históricos y actuales de la física y la química para el avance y la mejora de la sociedad."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  272
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "es": "La materia"
+          },
+          "saberes": [
+            {
+              "id": "FYQ.4.B.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Cuantificación de la cantidad de materia: cálculo del número de moles de sistemas materiales de diferente naturaleza, manejando con soltura las diferentes formas de medida y expresión de la misma en el entorno científico."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  272
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.B.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Sistemas materiales: resolución de problemas y situaciones de aprendizaje diversas sobre las disoluciones (concentración en g/L, mol/L, porcentaje en masa y volumen) y los gases, entre otros sistemas materiales significativos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  272
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.B.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Modelos atómicos: desarrollo histórico de los principales modelos atómicos clásicos y cuánticos y descripción de las partículas subatómicas, estableciendo su relación con los avances de la física y de la química."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  272
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.B.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Estructura electrónica de los átomos: configuración electrónica de un átomo y su relación con la posición del mismo en la tabla periódica y con sus propiedades fisicoquímicas (radio atómico y carácter metálico y no metálico)."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  272
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.B.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Compuestos químicos: su formación (enlace iónico, covalente y metálico), propiedades físicas y químicas y valoración de su utilidad e importancia en otros campos como la ingeniería, el diseño de materiales o el deporte."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  272
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.B.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Nomenclatura inorgánica: denominación de sustancias simples, iones y compuestos químicos binarios y ternarios mediante las normas de la IUPAC."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  272
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.B.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Introducción a la nomenclatura orgánica: denominación de compuestos orgánicos monofuncionales (alcoholes, éteres, aldehídos, cetonas, ácidos carboxílicos y ésteres) a partir de las normas de la IUPAC como base para entender la gran variedad de compuestos del entorno basados en el carbono."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  272
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "C",
+          "nombre": {
+            "es": "La energía"
+          },
+          "saberes": [
+            {
+              "id": "FYQ.4.C.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "La energía: formulación y comprobación de hipótesis sobre las distintas formas y aplicaciones de la energía, a partir de sus propiedades y del principio de conservación, como base para la experimentación y la resolución de problemas relacionados con la energía mecánica en situaciones cotidianas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  272
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.C.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Transferencias de energía: el trabajo y el calor como formas de transferencia de energía entre sistemas relacionados con fuerzas: conceptos de trabajo y potencia, o la diferencia de temperatura: concepto de calor y equilibrio térmico entre dos sistemas. La luz y el sonido como ondas que transfieren energía."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  272
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.C.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "La energía en nuestro mundo: estimación de la energía consumida en la vida cotidiana mediante la búsqueda de información contrastada, la experimentación y el razonamiento científico, comprendiendo la importancia de la energía en la sociedad, su producción (rendimiento del proceso) y su uso responsable."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  272
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "D",
+          "nombre": {
+            "es": "La interacción"
+          },
+          "saberes": [
+            {
+              "id": "FYQ.4.D.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Predicción y comprobación, utilizando la experimentación y el razonamiento lógico-matemático, de las principales magnitudes de la cinemática, ecuaciones y gráficas que describen el movimiento de un cuerpo (rectilíneo uniforme, movimiento rectilíneo uniformemente acelerado y movimiento circular uniforme), relacionándolo con situaciones cotidianas y la mejora de la calidad de vida."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  273
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.D.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Leyes de Newton. La fuerza como agente de cambios en los cuerpos: principio fundamental de la Física que se aplica a otros campos como el diseño, el deporte y la ingeniería."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  273
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.D.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Carácter vectorial de las fuerzas: uso del álgebra vectorial básica para la realización gráfica y numérica de operaciones con fuerzas y su aplicación a la resolución de problemas relacionados con sistemas sometidos a conjuntos de fuerzas, valorando su importancia en situaciones cotidianas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  273
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.D.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Principales fuerzas del entorno cotidiano: reconocimiento del peso, la normal, el rozamiento, la tensión o el empuje, y su uso en la explicación de fenómenos físicos en distintos escenarios."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  273
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.D.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Ley de gravitación universal: atracción entre los cuerpos que componen el universo. Concepto de peso."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  273
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.D.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Fuerzas y presión en los fluidos: efectos de las fuerzas y la presión sobre los líquidos y los gases, estudiando los principios fundamentales que las describen. Interpretación de fenómenos meteorológicos y mapas del tiempo."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  273
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "E",
+          "nombre": {
+            "es": "El cambio"
+          },
+          "saberes": [
+            {
+              "id": "FYQ.4.E.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Ecuaciones químicas: ajuste de las reacciones químicas, y realización de predicciones cualitativas y cuantitativas basadas en la estequiometría, relacionándolas con procesos fisicoquímicos de la industria, el medioambiente y la sociedad."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  273
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.E.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Descripción cualitativa de reacciones químicas de interés: reacciones de combustión, neutralización y procesos electroquímicos sencillos, valorando las implicaciones que tienen en la tecnología, la sociedad o el medio ambiente."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  273
+                ]
+              }
+            },
+            {
+              "id": "FYQ.4.E.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Factores que influyen en la velocidad de las reacciones químicas: comprensión de cómo ocurre la reordenación de los átomos aplicando modelos como la teoría de colisiones y realización de predicciones en los procesos químicos cotidianos más importantes."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  273
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "estado": "revisado",
+    "fuenteComprobada": true,
+    "fechaUltimaRevision": "2026-12-03",
+    "metodo": "Extracción por coordenadas con PyMuPDF, cotejo íntegro independiente con Poppler, inspección visual y revisión humana final.",
+    "notas": [
+      "Las abreviaturas de materia y los identificadores individuales de contenidos son internos del proyecto. Se conserva la numeración oficial de los criterios y las letras y los títulos de los bloques. Los contenidos publicados sin código individual tienen codigoOficial null.",
+      "Se conservan los descriptores explícitos por competencia y por criterio. Las enumeraciones narrativas se contrastan con los mapas publicados; no se inventan vínculos directos entre criterios y contenidos, por lo que saberesBasicosRefs queda vacío.",
+      "La introducción conserva la presentación, las contribuciones, las explicaciones de los elementos curriculares y las orientaciones metodológicas anteriores al currículo.",
+      "La oferta por cursos se corresponde con los artículos 15 y 16. Primero y tercero se implantan en 2022/2023 y segundo y cuarto en 2023/2024."
+    ]
+  }
+}

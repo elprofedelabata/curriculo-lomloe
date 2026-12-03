@@ -1,8 +1,8 @@
 {
   "territorio": "es-cl",
-  "fecha": "2026-12-02",
+  "fecha": "2026-12-03",
   "estado": "extraccion-iniciada",
-  "criterioAgrupacion": "Inventario de capítulos curriculares de las fuentes. El estado de cada entrada distingue los capítulos localizados, extraídos y revisados; los JSON indican por separado su estado de revisión. Agrupa las materias I y II cuando el decreto las publica en un mismo capítulo; el número de entradas no anticipa necesariamente el de JSON finales. Incluye los tres ámbitos de Diversificación publicados y los dos ámbitos comunes de CFGB. Los localizadores son posiciones del PDF completo, empezando en 1, e incluyen las introducciones y orientaciones de cada capítulo. Las páginas se comparten cuando en la misma termina un capítulo y comienza el siguiente.",
+  "criterioAgrupacion": "Inventario de capítulos curriculares de las fuentes. El estado de cada entrada distingue los capítulos localizados, extraídos y revisados; los JSON indican por separado su estado de revisión. Agrupa las materias I y II cuando el decreto las publica en un mismo capítulo; el número de entradas no anticipa necesariamente el de JSON finales. Incluye los tres ámbitos de Diversificación publicados y los dos ámbitos comunes de CFGB. Los localizadores son posiciones del PDF completo, empezando en 1, e incluyen las introducciones y orientaciones de cada capítulo. Las páginas se comparten cuando en la misma termina un capítulo y comienza el siguiente. Incluye además la ficha de Lengua y Cultura Gallega, cuyo currículo determina cada centro según la Orden EDU/418/2023; esta referencia no equivale a un JSON curricular cerrado.",
   "curriculos": [
     {
       "etapa": "infantil",
@@ -275,7 +275,7 @@
     {
       "etapa": "eso",
       "nombre": "Biología y Geología",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -283,12 +283,18 @@
           "paginaInicio": 66,
           "paginaFin": 88
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/biologia-y-geologia.json",
+      "cursos": [
+        1,
+        3,
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Conocimiento de las Matemáticas",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -296,12 +302,19 @@
           "paginaInicio": 88,
           "paginaFin": 106
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/conocimiento-de-las-matematicas.json",
+      "cursos": [
+        1,
+        2,
+        3,
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Conocimiento del Lenguaje",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -309,12 +322,19 @@
           "paginaInicio": 106,
           "paginaFin": 124
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/conocimiento-del-lenguaje.json",
+      "cursos": [
+        1,
+        2,
+        3,
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Control y Robótica",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -322,12 +342,16 @@
           "paginaInicio": 124,
           "paginaFin": 132
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/control-y-robotica.json",
+      "cursos": [
+        3
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Cultura Científica",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -335,12 +359,16 @@
           "paginaInicio": 133,
           "paginaFin": 145
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/cultura-cientifica.json",
+      "cursos": [
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Cultura Clásica",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -348,12 +376,17 @@
           "paginaInicio": 146,
           "paginaFin": 160
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/cultura-clasica.json",
+      "cursos": [
+        2,
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Digitalización",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -361,12 +394,16 @@
           "paginaInicio": 161,
           "paginaFin": 170
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/digitalizacion.json",
+      "cursos": [
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Economía y Emprendimiento",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -374,12 +411,16 @@
           "paginaInicio": 171,
           "paginaFin": 183
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/economia-y-emprendimiento.json",
+      "cursos": [
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Educación en Valores Cívicos y Éticos",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -387,12 +428,16 @@
           "paginaInicio": 183,
           "paginaFin": 193
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/educacion-en-valores-civicos-y-eticos.json",
+      "cursos": [
+        3
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Educación Financiera",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -400,12 +445,16 @@
           "paginaInicio": 194,
           "paginaFin": 203
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/educacion-financiera.json",
+      "cursos": [
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Educación Física",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -413,12 +462,19 @@
           "paginaInicio": 203,
           "paginaFin": 229
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/educacion-fisica.json",
+      "cursos": [
+        1,
+        2,
+        3,
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Educación Plástica, Visual y Audiovisual",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -426,12 +482,17 @@
           "paginaInicio": 230,
           "paginaFin": 246
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/educacion-plastica-visual-y-audiovisual.json",
+      "cursos": [
+        1,
+        3
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Expresión Artística",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -439,12 +500,16 @@
           "paginaInicio": 246,
           "paginaFin": 256
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/expresion-artistica.json",
+      "cursos": [
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Física y Química",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -452,12 +517,18 @@
           "paginaInicio": 256,
           "paginaFin": 273
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/fisica-y-quimica.json",
+      "cursos": [
+        2,
+        3,
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Formación para la Empresa y el Empleo",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -465,12 +536,16 @@
           "paginaInicio": 274,
           "paginaFin": 283
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/formacion-para-la-empresa-y-el-empleo.json",
+      "cursos": [
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Formación y Orientación Personal y Profesional",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -478,12 +553,16 @@
           "paginaInicio": 283,
           "paginaFin": 294
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/formacion-y-orientacion-personal-y-profesional.json",
+      "cursos": [
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Geografía e Historia",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -491,12 +570,19 @@
           "paginaInicio": 294,
           "paginaFin": 316
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/geografia-e-historia.json",
+      "cursos": [
+        1,
+        2,
+        3,
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Geografía Económica",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -504,12 +590,16 @@
           "paginaInicio": 316,
           "paginaFin": 325
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/geografia-economica.json",
+      "cursos": [
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Iniciación a la Actividad Emprendedora y Empresarial",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -517,12 +607,16 @@
           "paginaInicio": 325,
           "paginaFin": 337
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/iniciacion-a-la-actividad-emprendedora-y-empresarial.json",
+      "cursos": [
+        3
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Laboratorio de Ciencias",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -530,12 +624,16 @@
           "paginaInicio": 337,
           "paginaFin": 349
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/laboratorio-de-ciencias.json",
+      "cursos": [
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Latín",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -543,12 +641,16 @@
           "paginaInicio": 349,
           "paginaFin": 362
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/latin.json",
+      "cursos": [
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Lengua Castellana y Literatura",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -556,12 +658,19 @@
           "paginaInicio": 362,
           "paginaFin": 396
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/lengua-castellana-y-literatura.json",
+      "cursos": [
+        1,
+        2,
+        3,
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Lengua Extranjera",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -569,12 +678,19 @@
           "paginaInicio": 396,
           "paginaFin": 451
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/lengua-extranjera.json",
+      "cursos": [
+        1,
+        2,
+        3,
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Lengua y Cultura China",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -582,12 +698,19 @@
           "paginaInicio": 451,
           "paginaFin": 480
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/lengua-y-cultura-china.json",
+      "cursos": [
+        1,
+        2,
+        3,
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Literatura Universal",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -595,12 +718,16 @@
           "paginaInicio": 480,
           "paginaFin": 488
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/literatura-universal.json",
+      "cursos": [
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Matemáticas",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -609,12 +736,19 @@
           "paginaFin": 524
         }
       ],
-      "notas": "El capítulo agrupa primero a tercero y las opciones A y B de cuarto; se conservará esta distinción al extraerlo."
+      "notas": "El JSON conserva los desarrollos de primero a tercero y las opciones A y B de cuarto mediante variante.codigo a/b, sin sumar las opciones como exigencias simultáneas.",
+      "jsonPath": "data/es-cl/eso/materias/matematicas.json",
+      "cursos": [
+        1,
+        2,
+        3,
+        4
+      ]
     },
     {
       "etapa": "eso",
       "nombre": "Música",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -622,12 +756,18 @@
           "paginaInicio": 524,
           "paginaFin": 541
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/musica.json",
+      "cursos": [
+        2,
+        3,
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Programación Informática",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -635,12 +775,16 @@
           "paginaInicio": 541,
           "paginaFin": 549
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/programacion-informatica.json",
+      "cursos": [
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Resolución de Problemas",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -648,12 +792,16 @@
           "paginaInicio": 549,
           "paginaFin": 558
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/resolucion-de-problemas.json",
+      "cursos": [
+        3
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Segunda Lengua Extranjera",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -661,12 +809,19 @@
           "paginaInicio": 558,
           "paginaFin": 607
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/segunda-lengua-extranjera.json",
+      "cursos": [
+        1,
+        2,
+        3,
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Taller de Artes Escénicas",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -674,12 +829,16 @@
           "paginaInicio": 607,
           "paginaFin": 616
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/taller-de-artes-escenicas.json",
+      "cursos": [
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Taller de Artes Plásticas",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -687,12 +846,16 @@
           "paginaInicio": 617,
           "paginaFin": 626
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/taller-de-artes-plasticas.json",
+      "cursos": [
+        3
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Taller de Expresión Musical",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -700,12 +863,16 @@
           "paginaInicio": 627,
           "paginaFin": 636
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/taller-de-expresion-musical.json",
+      "cursos": [
+        3
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Taller de Filosofía",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -713,12 +880,16 @@
           "paginaInicio": 636,
           "paginaFin": 644
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/taller-de-filosofia.json",
+      "cursos": [
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Tecnología",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -726,12 +897,16 @@
           "paginaInicio": 645,
           "paginaFin": 655
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/tecnologia.json",
+      "cursos": [
+        4
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Tecnología y Digitalización",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-eso-decreto-39-2022",
@@ -739,12 +914,17 @@
           "paginaInicio": 656,
           "paginaFin": 671
         }
+      ],
+      "jsonPath": "data/es-cl/eso/materias/tecnologia-y-digitalizacion.json",
+      "cursos": [
+        1,
+        3
       ]
     },
     {
       "etapa": "eso",
       "nombre": "Ámbito Científico-Tecnológico",
-      "estado": "localizado",
+      "estado": "revisado",
       "cursos": [
         3,
         4
@@ -756,12 +936,13 @@
           "paginaInicio": 15,
           "paginaFin": 40
         }
-      ]
+      ],
+      "jsonPath": "data/es-cl/eso/materias/ambito-cientifico-tecnologico.json"
     },
     {
       "etapa": "eso",
       "nombre": "Ámbito Lingüístico y Social",
-      "estado": "localizado",
+      "estado": "revisado",
       "cursos": [
         3,
         4
@@ -773,12 +954,13 @@
           "paginaInicio": 41,
           "paginaFin": 62
         }
-      ]
+      ],
+      "jsonPath": "data/es-cl/eso/materias/ambito-linguistico-y-social.json"
     },
     {
       "etapa": "eso",
       "nombre": "Ámbito Práctico",
-      "estado": "localizado",
+      "estado": "revisado",
       "cursos": [
         3,
         4
@@ -791,7 +973,8 @@
           "paginaFin": 83
         }
       ],
-      "notas": "Currículo publicado en el anexo III. El artículo 14 permite un currículo específico de centro sujeto a autorización; esta alternativa no constituye un currículo autonómico adicional que se pueda extraer del anexo."
+      "notas": "Currículo publicado en el anexo III. El artículo 14 permite un currículo específico de centro sujeto a autorización; esta alternativa no constituye un currículo autonómico adicional que se pueda extraer del anexo.",
+      "jsonPath": "data/es-cl/eso/materias/ambito-practico.json"
     },
     {
       "etapa": "bachillerato",
@@ -1451,6 +1634,24 @@
         }
       ],
       "notas": "Incluye el bloque formativo Formación Física, integrado en el ámbito según el artículo 2.1.b, con competencias específicas y criterios propios. Se preservarán las dos series de competencias y la secuenciación por cursos."
+    },
+    {
+      "etapa": "eso",
+      "nombre": "Lengua y Cultura Gallega",
+      "estado": "documentado",
+      "cursos": [
+        4
+      ],
+      "jsonPath": "data/es-cl/eso/optativas-abiertas.json",
+      "localizadores": [
+        {
+          "fuenteRef": "es-cl-autonomia-orden-edu-418-2023",
+          "anexo": "III, A.1.c",
+          "paginaInicio": 25,
+          "paginaFin": 25
+        }
+      ],
+      "notas": "Ficha informativa: currículo determinado por el centro educativo, con oferta limitada a centros autorizados para el Programa para la Promoción de la Lengua Gallega. No es un JSON curricular cerrado."
     }
   ]
 }

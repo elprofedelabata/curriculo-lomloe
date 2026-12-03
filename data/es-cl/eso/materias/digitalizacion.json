@@ -1,0 +1,963 @@
+{
+  "$schema": "../../../../schemas/materia.schema.json",
+  "schemaVersion": "0.10.0",
+  "id": "es-cl.eso.digitalizacion",
+  "territorio": "es-cl",
+  "etapa": "eso",
+  "materia": {
+    "codigo": "DIG",
+    "nombre": {
+      "es": "Digitalización"
+    },
+    "cursos": [
+      {
+        "curso": 4,
+        "caracter": "optativa"
+      }
+    ]
+  },
+  "vigencia": {
+    "entradaEnVigor": "2022-10-01",
+    "aplicableDesdeCurso": "2023/2024",
+    "hasta": null,
+    "estado": "vigente"
+  },
+  "fuentes": [
+    {
+      "id": "es-cl-eso-decreto-39-2022",
+      "tipo": "decreto",
+      "titulo": "Decreto 39/2022, de 29 de septiembre, por el que se establece la ordenación y el currículo de la educación secundaria obligatoria en la Comunidad de Castilla y León.",
+      "publicacion": "Boletín Oficial de Castilla y León",
+      "numero": "190",
+      "fechaPublicacion": "2022-09-30",
+      "cve": "BOCYL-D-30092022-3",
+      "urlOficial": "https://bocyl.jcyl.es/boletines/2022/09/30/pdf/BOCYL-D-30092022-3.pdf",
+      "urlVerificacion": "https://bocyl.jcyl.es/boletines/2022/09/30/pdf/BOCYL-D-30092022-3.pdf",
+      "anexo": "III",
+      "paginasMateria": {
+        "desde": 161,
+        "hasta": 170
+      }
+    }
+  ],
+  "introduccion": {
+    "es": [
+      "El avance vertiginoso de la tecnología en los últimos años, especialmente de las tecnologías de la información y la comunicación, hace que sea necesario ofrecer una respuesta formativa a la ciudadanía actual en este campo, especialmente teniendo en cuenta que la mayor parte de las funciones que tendrá que desempeñar el alumnado en el futuro va a requerir una formación importante en el campo digital.",
+      "La materia Digitalización pretende dar respuesta a esta necesidad, formando al alumnado no solo en la adquisición de los conocimientos sino en la utilización de los medios tecnológicos de una manera ética, responsable, segura y crítica.",
+      "Por tanto, esta materia aborda temas que se persiguen dentro de los Objetivos de Desarrollo Sostenible (ODS) 2030, como son el consumo responsable, el acceso a una formación en condiciones de igualdad o el espíritu crítico ante la cantidad ingente de información a la que se puede acceder en el mundo digital.",
+      "Contribución de la materia al logro de los objetivos de etapa",
+      "La materia Digitalización permite desarrollar en el alumnado las capacidades necesarias para alcanzar todos y cada uno de los objetivos de la etapa de educación secundaria obligatoria, contribuyendo en mayor grado a algunos de ellos, en los siguientes términos:",
+      "A través del énfasis en el correcto comportamiento en las interacciones digitales y el respeto por la libertad de expresión, se ayudará a la práctica de la tolerancia, a valorar las diferencias entre hombres y mujeres y a rechazar prejuicios y comportamientos violentos o sexistas.",
+      "El contenido de la materia afianzará y permitirá el desarrollo de las competencias tecnológicas que el alumnado ha ido adquiriendo progresivamente durante todo su paso por la Educación Básica.",
+      "En este sentido, el requisito de responder a retos tecnológicos de forma autónoma para desarrollar aplicaciones que puedan tener una utilidad social contribuirá al fortalecimiento del espíritu emprendedor y la confianza en sí mismo.",
+      "El carácter mediático de determinados contenidos de la materia, que proporcionará herramientas favorecedoras del desarrollo en el alumnado del espíritu crítico imprescindible para hacer un buen uso de los océanos de información de las redes.",
+      "La creación de contenidos para el mundo digital, que ante la necesidad de llegar a un público amplio, incentivará la correcta expresión tanto en lengua castellana como en cualquier lengua extranjera en la que se desarrollen dichos contenidos.",
+      "la adquisición de hábitos saludables en su interacción en el mundo digital, así como el cuidado de su propia seguridad y la de sus datos, fomentado así el bienestar digital del alumnado.",
+      "Finalmente, el trabajo en imágenes digitales ayudará a apreciar la creación de manifestaciones artísticas en este campo y dotará al alumnado de herramientas, para convertirse ellos mismos en creadores de contenido.",
+      "Contribución de la materia al desarrollo de las competencias clave",
+      "La materia Digitalización contribuye a la adquisición de las distintas competencias clave que conforman el Perfil de salida en la siguiente medida:",
+      "Competencia en comunicación lingüística",
+      "La potenciación y fomento de estrategias de búsqueda y selección de información de forma crítica y responsable contribuye a la adquisición de la competencia en comunicación lingüística.",
+      "Competencia plurilingüe",
+      "La toma de contacto con iniciativas globales de todo tipo, así como la utilización y conocimiento de algún lenguaje de programación guardan relación con la competencia plurilingüe, fomentando así su desarrollo.",
+      "Competencia matemática y competencia en ciencia, tecnología e ingeniería",
+      "La competencia matemática y la competencia en ciencia, tecnología e ingeniería se ve fomentada desde diferentes ángulos como, por ejemplo, desde los conocimientos necesarios que han permitido los avances tecnológicos presentes en la sociedad actual, o desde el trabajo intenso en el aula con software con diferentes propósitos: de edición de imágenes, hojas de cálculo, aplicación de algoritmos para la consecución de un determinado objetivo, entre otros.",
+      "Competencia digital",
+      "La competencia digital, como cabría esperar de una materia llamada Digitalización, se trabaja en todas sus dimensiones mediante, por ejemplo, la realización de búsquedas en internet con espíritu crítico, la gestión del espacio personal de aprendizaje, la creación de contenidos digitales de diversa índole, el uso de plataformas digitales para comunicarse y colaborar, la valoración de los riesgos digitales y la adopción de medidas para evitarlos o minimizarlos, o el desarrollo de aplicaciones informáticas.",
+      "Competencia personal, social y aprender a aprender",
+      "La necesidad de resolver los problemas que guarden relación con su entorno personal de aprendizaje, el enfoque colaborativo de muchas de las herramientas digitales que se usan hoy en día o la preocupación por el propio bienestar digital son solo algunos ejemplos en los que esta materia favorece la adquisición de la competencia personal, social y de aprender a aprender.",
+      "Competencia ciudadana",
+      "El ejercicio de una ciudadanía digital crítica, y el uso ético y responsable de la tecnología, son dos aspectos con los que la materia Digitalización contribuye a alcanzar un grado adecuado de consecución de la competencia ciudadana por parte del alumnado.",
+      "Competencia emprendedora",
+      "La creación y gestión de contenido original que pueda responder a alguna necesidad personal y/o social, así como el proceso de ideación que lleva a ese contenido, contribuyen a la adquisición de la competencia emprendedora.",
+      "Competencia en conciencia y expresión culturales",
+      "Finalmente, la creación y edición digital de imágenes en un formato de mapa de bits ayuda al desarrollo de la competencia en conciencia y expresión culturales.",
+      "Competencias específicas de la materia",
+      "Los descriptores operativos de las competencias clave son el marco de referencia a partir del cual se concretan las competencias específicas, convirtiéndose así éstas en un segundo nivel de concreción de las primeras, ahora sí, específicas para cada materia",
+      "En el caso de la materia Digitalización se organizan alrededor de cuatro ejes. Una primera competencia se centra en la gestión y mantenimiento de los dispositivos digitales habituales en el ámbito del alumnado, tanto para la resolución de problemas sencillos que pudieran aparecer, como en el manejo del software básico para el funcionamiento de estos.",
+      "La siguiente competencia aborda los entornos personales digitales de aprendizaje, tanto en su gestión como en la creación y desarrollo de contenidos digitales.",
+      "Una tercera competencia hace referencia a los riesgos existentes en el mundo digital, así como a las medidas de seguridad que hay que tomar a nivel de protección de dispositivos, de protección de los datos y de los propios usuarios.",
+      "Finalmente, la cuarta competencia se centra en el ejercicio de una ciudadanía activa en la red y el uso ético de la tecnología.",
+      "Criterios de evaluación",
+      "La adquisición de las competencias específicas constituye la base para la evaluación competencial del alumnado.",
+      "El nivel de desarrollo de cada competencia específica vendrá determinado por el grado de consecución de los criterios de evaluación con los que se vincula, por lo que estos han de entenderse como herramientas de diagnóstico en relación con el desarrollo de las propias competencias específicas.",
+      "Estos criterios se han formulado vinculados a los descriptores del perfil de la etapa, a través de las competencias específicas, de tal forma que no se produzca una evaluación de la materia independiente de las competencias clave.",
+      "Este enfoque competencial implica la necesidad de que los criterios de evaluación midan tanto los productos finales esperados (resultados) como los procesos y actitudes que acompañan su elaboración. Para ello, y dado que los aprendizajes propios de Digitalización se han desarrollado habitualmente a partir de situaciones de aprendizaje contextualizadas, bien reales o bien simuladas, los criterios de evaluación se deberán ahora comprobar mediante la puesta en práctica de técnicas y procedimientos también contextualizados a la realidad del alumnado.",
+      "Contenidos",
+      "Los contenidos se han formulado integrando conocimientos, destrezas y actitudes cuyo aprendizaje resulta necesario para la adquisición de las competencias específicas. Por ello, a la hora de su determinación se han tenido en cuenta los criterios de evaluación, puesto que estos últimos determinan los aprendizajes necesarios para adquirir cada una de las competencias específicas.",
+      "A pesar de ello, en el currículo establecido en este decreto no se presentan los contenidos vinculados directamente a cada criterio de evaluación, ya que las competencias específicas se evaluarán a través de la puesta en acción de diferentes contenidos. De esta manera se otorga al profesorado la flexibilidad suficiente para que pueda establecer en su programación docente las conexiones que demanden los criterios de evaluación en función de las situaciones de aprendizaje que al efecto diseñe.",
+      "Los contenidos de Digitalización se estructuran en cuatro bloques: Dispositivos digitales, sistemas operativos y de comunicación; Digitalización del entorno personal de aprendizaje; Seguridad y bienestar digital y Ciudadanía digital crítica.",
+      "El primer bloque, de Dispositivos digitales, sistemas operativos y de comunicación, se centra en el conocimiento del hardware y software de los distintos dispositivos digitales que puede usar el alumnado, en su gestión y mantenimiento, y en la resolución de problemas sencillos que pudieran surgir.",
+      "El segundo bloque, de Digitalización del entorno personal de aprendizaje, conecta con buena parte de lo aprendido en competencia digital hasta el momento, incidiendo en la creación y generación de contenidos digitales tales como textos, gráficas o imágenes de mapa de bits, entre otros.",
+      "El tercer bloque de Seguridad y bienestar digital persigue el desarrollo de actitudes preventivas y correctivas en el alumnado en los tres pilares de la seguridad, el de los equipos, el de los datos y el de las personas, conociendo los riesgos existentes en el mundo digital y adquiriendo estrategias para protegerse de ellos.",
+      "El último bloque, de Ciudadanía digital crítica, tiene como objetivo generar en el alumnado una visión crítica de la tecnología digital, un conocimiento del activismo digital y un posicionamiento razonado ante las situaciones que se pueden observar en el mundo digital.",
+      "Orientaciones metodológicas",
+      "Estas orientaciones se concretan para la materia Digitalización a partir de los principios metodológicos de la etapa establecidos en el anexo II.A.",
+      "A su vez, estas orientaciones continúan las propuestas establecidas para la materia Tecnología y Digitalización, presente en los anteriores cursos de educación secundaria obligatoria.",
+      "El grado de autonomía del alumnado del último curso de educación secundaria obligatoria va a aconsejar que el estilo de enseñanza de esta materia se incline más hacia un estilo integrador, que conviva en algún momento concreto con otro más directivo. El profesorado será, por tanto, el supervisor que oriente las actividades del alumnado para que éste adquiera las competencias específicas partiendo de su iniciativa y motivación, guiadas a través de metodologías activas tales como ABP (Aprendizaje Basado en Proyectos) o gamificación.",
+      "Teniendo en cuenta la naturaleza digital de la materia, los materiales que se utilizarán en la misma serán, en su mayoría, diferentes tipos de software (ofimático, de tratamiento de imagen y de sonido, herramientas para la edición de blogs, entre otros) para el trabajo de las distintas competencias. En sincronía con los propios contenidos de la materia, se hace aconsejable utilizar software con licencia libre o abierta, además de cualquier recurso informático que la administración educativa pueda proveer.",
+      "Las características inherentes a la materia determinan que el espacio de trabajo sea un aula digital y, para un aprovechamiento óptimo, sería deseable que cada estudiante contase con un equipo con el que poder trabajar, condicionando los posibles agrupamientos en la materia a este requisito, sin impedir el necesario agrupamiento en parejas o grupos pequeños para la realización de tareas concretas o proyectos colaborativos.",
+      "Tomando como punto de partida la relación del alumnado con sus entornos personales de aprendizaje se podrán establecer retos o tareas para ser abordadas con una mínima guía y asesoramiento del docente, siendo importante propiciar situaciones en las que el propio alumnado ponga en común cómo ha resuelto una determinada situación o exponga el resultado de su creación.",
+      "Orientaciones para la evaluación",
+      "Las orientaciones para la evaluación de la etapa vienen definidas en el anexo II.B. A partir de estas, se concretan las siguientes orientaciones para la evaluación de los aprendizajes del alumnado en la materia Digitalización.",
+      "Los instrumentos de evaluación asociados serán variados y dotados de capacidad diagnóstica y de mejora. Prevalecerán los instrumentos que pertenezcan a técnicas de observación y de análisis del desempeño del alumnado, por encima de aquellos instrumentos vinculados a técnicas de rendimiento.",
+      "Dado que una de las orientaciones de la materia es la gestión de un blog por parte del alumnado, la citada herramienta puede servir como diario donde cada alumno pueda ir reflejando los logros periódicamente, permitiendo así que el docente valore la evolución del mismo. Otra herramienta para determinar el grado de adquisición de las competencias será la exposición de trabajos o investigaciones en los que se debe hacer referencia al proceso de realización de los mismos.",
+      "Situaciones de aprendizaje",
+      "La conceptualización de las situaciones de aprendizaje, junto a las orientaciones generales para su diseño y puesta en práctica, se recogen en el anexo II.C.",
+      "Se plantean aquí, a modo de ejemplo, cuatro propuestas para el desarrollo de situaciones de aprendizaje en escenarios reales, no solo en el ámbito educativo, sino también en el personal, social y profesional.",
+      "Entre las propuestas relacionadas con el ámbito educativo, y continuando en el contexto del bienestar digital, se puede plantear la presentación del dossier elaborado para concienciar de hábitos digitales saludables a cursos inferiores. Para ello, serían necesarias las siguientes fases de trabajo: elaboración de la presentación con el software adecuado, planificación de la actividad y exposición oral de la misma.",
+      "Entre las propuestas ligadas al ámbito personal, en el contexto de la gestión del entorno personal de aprendizaje, se puede plantear el diseño y mantenimiento de un blog a lo largo del curso escolar, en el que se vayan reflejando los logros diarios del alumnado en la materia.",
+      "Entre las propuestas ligadas al ámbito social, en el contexto del bienestar digital, se puede plantear la elaboración de un dossier con distintas prácticas comunes entre los usuarios digitales, y un listado de hábitos digitales saludables con el fin de concienciar de los mismos a otros alumnos. La tarea podría consistir en una búsqueda de información acerca de los riesgos más comunes y la elaboración de un documento atractivo haciendo uso de las herramientas utilizadas en la materia.",
+      "Entre las propuestas relacionadas con el ámbito profesional, en el contexto de la gestión del equipamiento digital, se puede plantear la realización de un proyecto de digitalización para una familia, un colegio o una empresa. Esta tarea requeriría un análisis de las necesidades de la situación real planteada, la elaboración de un listado del equipamiento necesario para satisfacer dichas necesidades y la realización de un presupuesto comparando equipamiento de similares prestaciones.",
+      "Aprendizaje interdisciplinar desde la materia",
+      "La interdisciplinariedad puede entenderse como una estrategia pedagógica que implica la interacción de varias disciplinas. El aprendizaje interdisciplinar proporciona al alumnado oportunidades para utilizar conocimientos y destrezas relacionadas con dos o más materias. A su vez, le permite aplicar capacidades en un contexto significativo, desarrollando su habilidad para pensar, razonar y transferir conocimientos, procedimientos y actitudes de una materia a otra.",
+      "Desde un punto de vista procedimental, los contenidos de esta materia pueden ser de mucha utilidad al alumnado para la realización de tareas en cualquier otra. De manera más específica, esta materia pretende dar continuidad a la de Tecnología y Digitalización, en su parte digital, y precisa de los conocimientos en temas de electrónica, materiales, hardware y software que se imparten en ella.",
+      "Por último, la importancia del diseño de blogs e imágenes digitales se comparte en cierto grado con la materia Educación Plástica, Visual y Audiovisual, así como la realización de gráficas y estadísticas con hojas de cálculo puede conectarse con diversas materias, desde Matemáticas a Geografía e Historia."
+    ]
+  },
+  "competenciasEspecificas": [
+    {
+      "id": "ce-1",
+      "codigoOficial": "1",
+      "enunciado": {
+        "es": "Identificar y resolver problemas técnicos sencillos, conectar y configurar dispositivos a redes domésticas, aplicando los conocimientos de hardware y sistemas operativos, para gestionar las herramientas e instalaciones informáticas y de comunicación de uso cotidiano."
+      },
+      "descripcion": {
+        "es": [
+          "La competencia hace referencia a la gestión y mantenimiento de los dispositivos digitales habituales en el entorno del alumnado, actuando como el principal objetivo de la misma. El uso extendido de las tecnologías digitales implica que el alumnado debe adquirir destrezas relativas al mantenimiento de los dispositivos, al ajuste de los mismos y a la identificación y resolución de problemas técnicos habituales, garantizando el máximo aprovechamiento de estas tecnologías y enfrentándose a ellos con una actitud resiliente. Dotar de autonomía al alumnado en este campo le va a permitir efectuar la conexión de dispositivos, el mantenimiento de los sistemas operativos, así como estar en condiciones de resolver los pequeños problemas que surjan en el día a día digital.",
+          "La competencia engloba aspectos técnicos relativos al funcionamiento de los equipos y a las aplicaciones y programas requeridos para su uso. Asimismo, se debe considerar el papel que asumen en la actualidad las tecnologías de la comunicación y su implicación en la sociedad. Por ello, se considera fundamental abordar las funcionalidades de internet, los elementos de distintos sistemas de comunicación y la incorporación de las nuevas tecnologías relativas a la digitalización y conexión de objetivos (IoT). El avance del internet de las cosas (IoT), en los últimos años, hace necesario que este tipo de tecnología deba estar muy presente en la materia."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "STEM1",
+        "STEM2",
+        "CD1",
+        "CD4",
+        "CD5",
+        "CPSAA1",
+        "CPSAA5",
+        "CE1",
+        "CE3",
+        "CCEC4"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-eso-decreto-39-2022",
+        "paginas": [
+          166
+        ]
+      }
+    },
+    {
+      "id": "ce-2",
+      "codigoOficial": "2",
+      "enunciado": {
+        "es": "Configurar el entorno personal de aprendizaje, interactuando y aprovechando los recursos del ámbito digital, para optimizar y gestionar el aprendizaje permanente."
+      },
+      "descripcion": {
+        "es": [
+          "La presencia de elementos tecnológicos y medios digitales en nuestras vidas es un hecho que, progresivamente, va adquiriendo mayor trascendencia. Es indudable que el avance del mundo digital en nuestra sociedad hace necesaria su inclusión en cualquier proceso educativo o formativo. Por ello, con el fin de optimizar y garantizar un aprendizaje permanente en contextos formales, no formales e informales, se hace necesaria la integración de recursos digitales en el proceso formativo, así como la gestión adecuada del entorno personal de aprendizaje (Personal Learning Environment, PLE) del alumnado del siglo XXI, que contendrá multitud de elementos digitales.",
+          "La competencia abarca aspectos relacionados con la alfabetización informacional y el aprovechamiento apropiado de las estrategias de búsqueda y tratamiento de la información, así como con la generación de nuevo conocimiento mediante la edición, programación y desarrollo de contenidos, empleando aplicaciones digitales. De esta manera, el alumnado puede desarrollar la creatividad y el espíritu de innovación para responder a los retos que se presentan en su vida personal, académica y profesional, respetando los derechos de propiedad intelectual y las licencias de uso, y posibilitando su aprendizaje permanente. De manera concreta, esta competencia pretende ayudar no solo a una adquisición apropiada de contenidos extraídos de fuentes digitales, sino a la creación de contenidos propios como documentos, gráficas, imágenes o blogs, y al respeto, tanto de los derechos de los creadores como al que se debe ejercer en las comunicaciones del mundo digital.",
+          "Asimismo, se abordan las posibilidades que aportan las herramientas para la comunicación y para el trabajo colaborativo, permitiendo compartir y difundir experiencias, ideas e información de distinta naturaleza haciendo uso de la etiqueta digital."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL3",
+        "STEM4",
+        "CD1",
+        "CD2",
+        "CD3",
+        "CD5",
+        "CPSAA1",
+        "CPSAA4",
+        "CPSAA5",
+        "CE3",
+        "CCEC4"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-eso-decreto-39-2022",
+        "paginas": [
+          166,
+          167
+        ]
+      }
+    },
+    {
+      "id": "ce-3",
+      "codigoOficial": "3",
+      "enunciado": {
+        "es": "Desarrollar hábitos que fomenten el bienestar digital, aplicando medidas preventivas y correctivas, para proteger dispositivos, datos personales y la propia salud."
+      },
+      "descripcion": {
+        "es": [
+          "La competencia hace referencia a las medidas de seguridad que han de adoptarse para cuidar dispositivos, datos personales y la salud individual. La estrecha interacción que se realiza de forma habitual con la tecnología y con los dispositivos aumenta la exposición a riesgos, amenazas y ataques. Por ello, la presencia cada vez más constante del ámbito digital en nuestras vidas hace extremadamente importante la adopción de hábitos saludables en nuestras interacciones digitales. Por eso, el alumnado debe adquirir hábitos que le permitan preservar y cuidar su bienestar y su identidad digital, aprendiendo a protegerse ante posibles amenazas que supongan un riesgo para la salud física y mental, y adquiriendo pautas adecuadas de respuesta, eligiendo la mejor opción y evaluando el bienestar individual y colectivo.",
+          "Esta competencia pretende poner de relieve la protección de los dispositivos y de los propios datos, y concienciar al alumnado de los problemas que puede generar un bienestar digital inadecuado, así como proporcionarle estrategias para actuar ante posibles amenazas para su seguridad digital y personal. Asimismo, la competencia engloba tanto aspectos técnicos, relativos a la configuración de dispositivos, como los relacionados con la protección de los datos personales. También incide en la gestión eficaz de la identidad digital del alumnado, abordando el tema del bienestar personal ante posibles amenazas externas en el contexto de problemas como el ciberacoso, la sextorsión, la dependencia tecnológica o el acceso a contenidos inadecuados como la pornografía o el abuso en el juego."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL3",
+        "STEM5",
+        "CD1",
+        "CD4",
+        "CPSAA2",
+        "CPSAA5",
+        "CC2",
+        "CC3"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-eso-decreto-39-2022",
+        "paginas": [
+          167
+        ]
+      }
+    },
+    {
+      "id": "ce-4",
+      "codigoOficial": "4",
+      "enunciado": {
+        "es": "Ejercer una ciudadanía digital crítica, conociendo las posibles acciones que realizar en la red, e identificando sus repercusiones, para hacer un uso activo, responsable y ético de la tecnología."
+      },
+      "descripcion": {
+        "es": [
+          "La competencia hace referencia al conocimiento de las posibles acciones que se pueden realizar parar el ejercicio de una ciudadanía activa en la red mediante la participación proactiva en actividades en línea. Por ello, esta cuarta competencia persigue que el alumnado conozca diversas opciones en las que poder ejercer, desde un punto de vista ético y responsable, una ciudadanía digital activa. Por ejemplo, desde el punto de vista del comportamiento hacia otros usuarios de la red, se pone de manifiesto la importancia que los medios digitales van adquiriendo en nuestro día a día tanto en servicios públicos como privados (relación con la Administración, transacciones económicas, entre otros) o la necesidad de un análisis crítico de la información que llega por medios digitales. El conocimiento de estas situaciones, por parte del alumnado, permitirá concienciarlo de la brecha social de acceso y uso para diversos colectivos, y del impacto ecosocial de las mismas.",
+          "En este curso, esta competencia engloba aspectos de interacción con usuarios y de contenido en la red, de forma que se trabajan tanto el trato correcto al internauta como el respeto a las acciones que otras personales realizan y a la autoría de los materiales ajenos. Aborda también las gestiones administrativas telemáticas, las acciones comerciales electrónicas y el activismo en línea. Asimismo, hace reflexionar al alumnado sobre las tecnologías emergentes y el uso ético de los datos que gestionan estas tecnologías; todo ello para educar a usuarios y usuarias digitales activos, pero sobre todo críticos en el uso de la tecnología. Finalmente, con esta competencia se persigue que el alumnado reflexione sobre las tecnologías que aparecen día a día, así como el impacto que tiene sobre la sociedad la distinta capacidad de acceso a las mismas."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CP2",
+        "CD3",
+        "CD4",
+        "CPSAA1",
+        "CPSAA3",
+        "CPSAA5",
+        "CC1",
+        "CC2",
+        "CC3",
+        "CC4",
+        "CE1",
+        "CE3"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-eso-decreto-39-2022",
+        "paginas": [
+          167,
+          168
+        ]
+      }
+    }
+  ],
+  "desarrollos": [
+    {
+      "curso": 4,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-4-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Conectar dispositivos de red y gestionar redes locales aplicando los conocimientos y procesos asociados a sistemas de comunicación alámbrica e inalámbrica con una actitud proactiva."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM2",
+            "CD4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              168
+            ]
+          }
+        },
+        {
+          "id": "cri-4-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Instalar y mantener sistemas operativos configurando sus características en función de sus necesidades personales."
+          },
+          "descriptoresOperativosRefs": [
+            "CD4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              168
+            ]
+          }
+        },
+        {
+          "id": "cri-4-1-3",
+          "codigoOficial": "1.3",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Identificar y resolver problemas técnicos sencillos analizando componentes y funciones de los dispositivos digitales, evaluando las soluciones de manera crítica y reformulando el procedimiento, en caso necesario."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "CD4",
+            "CD5",
+            "CPSAA1",
+            "CPSAA5",
+            "CE1",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              168
+            ]
+          }
+        },
+        {
+          "id": "cri-4-1-4",
+          "codigoOficial": "1.4",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Configurar y conectar dispositivos IoT y Wearables, midiendo, mandando y recibiendo información a través de Internet."
+          },
+          "descriptoresOperativosRefs": [
+            "CD1",
+            "CD5",
+            "CCEC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              168
+            ]
+          }
+        },
+        {
+          "id": "cri-4-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Gestionar el aprendizaje en el ámbito digital, configurando el entorno personal de aprendizaje mediante la integración de recursos digitales de manera autónoma."
+          },
+          "descriptoresOperativosRefs": [
+            "CD2",
+            "CPSAA1",
+            "CPSAA5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              168
+            ]
+          }
+        },
+        {
+          "id": "cri-4-2-2",
+          "codigoOficial": "2.2",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Buscar, seleccionar y archivar información en función de sus necesidades haciendo uso de las herramientas del entorno personal de aprendizaje con sentido crítico y siguiendo normas básicas de seguridad en la red."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CD1",
+            "CPSAA4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              168
+            ]
+          }
+        },
+        {
+          "id": "cri-4-2-3",
+          "codigoOficial": "2.3",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Crear y editar a un nivel avanzado documentos de texto y hojas de cálculo, seleccionando las herramientas más apropiadas para crear contenidos y respetando derechos de autor y licencias."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM4",
+            "CD2",
+            "CCEC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              168
+            ]
+          }
+        },
+        {
+          "id": "cri-4-2-4",
+          "codigoOficial": "2.4",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Crear, programar, integrar y reelaborar contenidos digitales para dispositivos móviles y web (aplicaciones sencillas y de productividad, realidad virtual, aumentada y mixta) de forma individual o colectiva, seleccionando las herramientas más apropiadas para generar nuevo conocimiento y contenidos digitales de manera creativa, respetando derechos de autor y licencias de uso."
+          },
+          "descriptoresOperativosRefs": [
+            "CD2",
+            "CD3",
+            "CD5",
+            "CE3",
+            "CCEC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              168
+            ]
+          }
+        },
+        {
+          "id": "cri-4-2-5",
+          "codigoOficial": "2.5",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Crear y gestionar blogs, seleccionando las herramientas adecuadas para generar contenido de modo creativo, gestionando sus configuraciones, su privacidad y posibilidad de uso compartido, y respetando los derechos de autor y licencias."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CD1",
+            "CD2",
+            "CD3",
+            "CCEC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              168
+            ]
+          }
+        },
+        {
+          "id": "cri-4-2-6",
+          "codigoOficial": "2.6",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Editar y crear digitalmente imágenes en forma de mapas de bits, en diversos formatos, a través del uso creativo de herramientas adecuadas, respetando derechos de autor y licencias."
+          },
+          "descriptoresOperativosRefs": [
+            "CCEC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              168
+            ]
+          }
+        },
+        {
+          "id": "cri-4-2-7",
+          "codigoOficial": "2.7",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Interactuar en espacios virtuales de comunicación y plataformas de aprendizaje colaborativo, compartiendo, y publicando y difundiendo información y datos, ejerciendo la responsabilidad en redes, y adaptándose a diferentes audiencias con una actitud participativa y respetuosa."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CD3",
+            "CPSAA1",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              168,
+              169
+            ]
+          }
+        },
+        {
+          "id": "cri-4-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Proteger los datos personales, la reputación y las huellas digitales generadas en Internet, configurando las condiciones de privacidad de las redes sociales y espacios virtuales de trabajo."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM5",
+            "CD1",
+            "CD4",
+            "CPSAA2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              169
+            ]
+          }
+        },
+        {
+          "id": "cri-4-3-2",
+          "codigoOficial": "3.2",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Configurar y actualizar, contraseñas, sistemas operativos y antivirus de forma periódica en los distintos dispositivos digitales de uso habitual."
+          },
+          "descriptoresOperativosRefs": [
+            "CD4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              169
+            ]
+          }
+        },
+        {
+          "id": "cri-4-3-3",
+          "codigoOficial": "3.3",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Identificar y saber reaccionar ante situaciones que representan una amenaza en la red, escogiendo la mejor solución entre diversas opciones, desarrollando prácticas saludables y seguras, y valorando el bienestar físico y mental, tanto personal como colectivo."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "STEM5",
+            "CD4",
+            "CPSAA2",
+            "CPSAA5",
+            "CC2",
+            "CC3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              169
+            ]
+          }
+        },
+        {
+          "id": "cri-4-4-1",
+          "codigoOficial": "4.1",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Hacer un uso ético de los datos y las herramientas digitales, aplicando las normas de etiqueta digital y respetando la privacidad y las licencias de uso y propiedad intelectual en la comunicación, colaboración y participación activa en la red."
+          },
+          "descriptoresOperativosRefs": [
+            "CD3",
+            "CC1",
+            "CE1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              169
+            ]
+          }
+        },
+        {
+          "id": "cri-4-4-2",
+          "codigoOficial": "4.2",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Reconocer las aportaciones de las tecnologías digitales en las gestiones administrativas (registros y certificados) y el comercio electrónico (formas de pago digital y criptomonedas), siendo consciente de la brecha social de acceso, uso y aprovechamiento de dichas tecnologías para diversos colectivos."
+          },
+          "descriptoresOperativosRefs": [
+            "CPSAA3",
+            "CC2",
+            "CC3",
+            "CC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              169
+            ]
+          }
+        },
+        {
+          "id": "cri-4-4-3",
+          "codigoOficial": "4.3",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Valorar la importancia de la oportunidad, facilidad y libertad de expresión que suponen los medios digitales conectados, analizando de forma crítica los mensajes que se reciben y transmiten teniendo en cuenta su objetividad, ideología, intencionalidad, sesgos y caducidad."
+          },
+          "descriptoresOperativosRefs": [
+            "CD4",
+            "CPSAA1",
+            "CPSAA5",
+            "CC1",
+            "CC3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              169
+            ]
+          }
+        },
+        {
+          "id": "cri-4-4-4",
+          "codigoOficial": "4.4",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Poner en valor el uso y aprovechamiento de las tecnologías digitales para diversos usos colectivos, conociendo la actividad de plataformas de iniciativas ciudadanas, economía colaborativa, cibervoluntariado y comunidades de desarrollo de software y hardware libres."
+          },
+          "descriptoresOperativosRefs": [
+            "CP2",
+            "CD3",
+            "CPSAA1",
+            "CPSAA3",
+            "CC1",
+            "CC2",
+            "CC3",
+            "CC4",
+            "CE1",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              169
+            ]
+          }
+        },
+        {
+          "id": "cri-4-4-5",
+          "codigoOficial": "4.5",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Analizar la necesidad y los beneficios globales de un uso y desarrollo ecosocialmente responsable de las tecnologías digitales, teniendo en cuenta criterios de accesibilidad, sostenibilidad e impacto."
+          },
+          "descriptoresOperativosRefs": [
+            "CD4",
+            "CC2",
+            "CC3",
+            "CE1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              169
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "es": "Dispositivos digitales, sistemas operativos y de comunicación"
+          },
+          "saberes": [
+            {
+              "id": "DIG.4.A.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Arquitectura de ordenadores y otros dispositivos digitales: elementos, montaje, configuración y resolución de problemas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  169
+                ]
+              }
+            },
+            {
+              "id": "DIG.4.A.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Sistemas operativos: instalación y configuración de usuario."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  169
+                ]
+              }
+            },
+            {
+              "id": "DIG.4.A.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Sistemas de comunicación e Internet. Dispositivos de red y funcionamiento. Procedimiento de configuración de una red doméstica y conexión de dispositivos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  169
+                ]
+              }
+            },
+            {
+              "id": "DIG.4.A.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Dispositivos conectados (IoT+Wearables). Configuración y conexión de dispositivos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  169
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "es": "Digitalización del entorno personal de aprendizaje"
+          },
+          "saberes": [
+            {
+              "id": "DIG.4.B.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Búsqueda, selección y archivo de información."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  169
+                ]
+              }
+            },
+            {
+              "id": "DIG.4.B.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Edición y creación de contenidos: edición avanzada de textos y de hojas de cálculo."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  170
+                ]
+              }
+            },
+            {
+              "id": "DIG.4.B.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Edición y creación de contenidos: aplicaciones de productividad, desarrollo de aplicaciones sencillas para dispositivos móviles y web, realidad virtual, aumentada y mixta."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  170
+                ]
+              }
+            },
+            {
+              "id": "DIG.4.B.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Creación y publicación en la web. Edición de blogs, configuración de privacidad y uso compartido."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  170
+                ]
+              }
+            },
+            {
+              "id": "DIG.4.B.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Edición y creación de contenidos: edición digital de imagen. Formatos de imagen. Formatos de audio."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  170
+                ]
+              }
+            },
+            {
+              "id": "DIG.4.B.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Comunicación y colaboración en red."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  170
+                ]
+              }
+            },
+            {
+              "id": "DIG.4.B.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Publicación y difusión responsable en redes."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  170
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "C",
+          "nombre": {
+            "es": "Seguridad y bienestar digital"
+          },
+          "saberes": [
+            {
+              "id": "DIG.4.C.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Seguridad de dispositivos. Medidas preventivas y correctivas para hacer frente a riesgos, amenazas y ataques a dispositivos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  170
+                ]
+              }
+            },
+            {
+              "id": "DIG.4.C.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Seguridad y protección de datos. Identidad, reputación digital, privacidad y huella digital. Medidas preventivas en la configuración de redes sociales y la gestión de identidades virtuales."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  170
+                ]
+              }
+            },
+            {
+              "id": "DIG.4.C.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Seguridad en la salud física y mental. Riesgos y amenazas al bienestar personal. Opciones de respuesta y prácticas de uso saludable. Situaciones de violencia y de riesgo en la red (ciberacoso, sextorsión, acceso a contenidos inadecuados, dependencia tecnológica, etc.)."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  170
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "D",
+          "nombre": {
+            "es": "Ciudadanía digital crítica"
+          },
+          "saberes": [
+            {
+              "id": "DIG.4.D.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Interactividad en la red: libertad de expresión, etiqueta digital, propiedad intelectual y licencias de uso."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  170
+                ]
+              }
+            },
+            {
+              "id": "DIG.4.D.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Educación mediática: periodismo digital, blogosfera, estrategias comunicativas y uso crítico de la red. Herramientas para detectar noticias falsas y fraudes."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  170
+                ]
+              }
+            },
+            {
+              "id": "DIG.4.D.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Gestiones administrativas: servicios públicos en línea, registros digitales y certificados oficiales."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  170
+                ]
+              }
+            },
+            {
+              "id": "DIG.4.D.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Comercio electrónico: facturas digitales, formas de pago y criptomonedas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  170
+                ]
+              }
+            },
+            {
+              "id": "DIG.4.D.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Ética en el uso de datos y herramientas digitales: inteligencia artificial, sesgos algorítmicos e ideológicos, obsolescencia programada, soberanía tecnológica y digitalización sostenible."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  170
+                ]
+              }
+            },
+            {
+              "id": "DIG.4.D.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Activismo en línea: plataformas de iniciativa ciudadana, economía colaborativa y cibervoluntariado y comunidades de hardware y software libres."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  170
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "estado": "revisado",
+    "fuenteComprobada": true,
+    "fechaUltimaRevision": "2026-12-03",
+    "metodo": "Extracción por coordenadas con PyMuPDF, cotejo íntegro independiente con Poppler, inspección visual y revisión humana final.",
+    "notas": [
+      "Las competencias específicas son comunes a los cursos de la materia. Los criterios y contenidos conservan la secuenciación publicada.",
+      "Los cursos y el carácter de la oferta se corresponden con los artículos 15 y 16. Los capítulos de curso único sin rótulo de curso se asignan según esos artículos.",
+      "Las abreviaturas de materia y los identificadores individuales de contenidos son internos del proyecto. Los contenidos publicados con viñetas tienen codigoOficial null; se conservan los códigos de criterios y las letras y títulos de bloques.",
+      "Los descriptores de las competencias se toman de sus enumeraciones narrativas; el anexo IV permite contrastarlas con los mapas. Se conservan también los descriptores publicados por criterio.",
+      "La fuente no asigna contenidos directamente a criterios: saberesBasicosRefs queda vacío.",
+      "La introducción conserva la presentación, las contribuciones, las explicaciones de los elementos curriculares y las orientaciones previas al currículo de la materia.",
+      "La disposición final primera implanta primero y tercero en 2022/2023 y segundo y cuarto en 2023/2024."
+    ]
+  }
+}

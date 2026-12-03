@@ -13,11 +13,11 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 
 ## Progreso global
 
-- **Currículos terminados en total:** 715.
+- **Currículos terminados en total:** 754.
 - **Referencias documentadas de Andalucía, Aragón, Asturias e Illes Balears:** 401 (398 currículos con desarrollo cerrado y 3 optativas de desarrollo abierto)
 - **Currículos terminados en esas cuatro comunidades:** 398 de 398
 - **Currículos pendientes entre los inventariados en esas cuatro comunidades:** 0
-- **Optativas de desarrollo abierto documentadas:** 3 de 3
+- **Optativas de desarrollo abierto documentadas:** 4 de 4
 - **Andalucía:** 102 de 102
 - **Aragón:** 116 de 116
 - **Principado de Asturias:** 87 de 87 currículos con desarrollo cerrado; 3 fichas informativas
@@ -26,7 +26,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 - **Cantabria:** 102 de 102 JSON revisados de las cinco etapas, con 109 decisiones confirmadas y dos fichas de Diversificación por remisión.
 - **Castilla-La Mancha:** tres áreas de Infantil, siete de Primaria, 31 currículos de ESO, 50 de Bachillerato y los dos ámbitos comunes de CFGB revisados, con 65 decisiones confirmadas. Las fuentes de las cinco etapas están archivadas.
 
-- **Castilla y León:** fuentes oficiales de las cinco etapas archivadas y 102 capítulos inventariados. Las tres áreas de Infantil están extraídas, cotejadas y revisadas, con 19 decisiones confirmadas y aplicadas. Las diez áreas de Primaria están extraídas, cotejadas y revisadas, con 26 decisiones confirmadas y aplicadas.
+- **Castilla y León:** fuentes oficiales de las cinco etapas archivadas y 103 referencias inventariadas, incluida la ficha de Lengua y Cultura Gallega. Las tres áreas de Infantil están extraídas, cotejadas y revisadas, con 19 decisiones confirmadas y aplicadas. Las diez áreas de Primaria están extraídas, cotejadas y revisadas, con 26 decisiones confirmadas y aplicadas. Los 39 currículos de ESO y Diversificación están extraídos, cotejados y revisados, con 73 decisiones confirmadas y aplicadas. Bachillerato y CFGB mantienen sus fuentes recopiladas, pendientes de extracción.
 
 ## Andalucía
 
@@ -1151,45 +1151,51 @@ Diez JSON extraídos, cotejados y revisados: 62 competencias, 51 desarrollos por
 
 ### ESO — materias y ámbitos de Diversificación
 
-- [ ] Biología y Geología — [PDF, anexo III, pp. 66–88](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=66)
-- [ ] Conocimiento de las Matemáticas — [PDF, anexo III, pp. 88–106](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=88)
-- [ ] Conocimiento del Lenguaje — [PDF, anexo III, pp. 106–124](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=106)
-- [ ] Control y Robótica — [PDF, anexo III, pp. 124–132](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=124)
-- [ ] Cultura Científica — [PDF, anexo III, pp. 133–145](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=133)
-- [ ] Cultura Clásica — [PDF, anexo III, pp. 146–160](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=146)
-- [ ] Digitalización — [PDF, anexo III, pp. 161–170](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=161)
-- [ ] Economía y Emprendimiento — [PDF, anexo III, pp. 171–183](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=171)
-- [ ] Educación en Valores Cívicos y Éticos — [PDF, anexo III, pp. 183–193](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=183)
-- [ ] Educación Financiera — [PDF, anexo III, pp. 194–203](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=194)
-- [ ] Educación Física — [PDF, anexo III, pp. 203–229](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=203)
-- [ ] Educación Plástica, Visual y Audiovisual — [PDF, anexo III, pp. 230–246](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=230)
-- [ ] Expresión Artística — [PDF, anexo III, pp. 246–256](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=246)
-- [ ] Física y Química — [PDF, anexo III, pp. 256–273](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=256)
-- [ ] Formación para la Empresa y el Empleo — [PDF, anexo III, pp. 274–283](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=274)
-- [ ] Formación y Orientación Personal y Profesional — [PDF, anexo III, pp. 283–294](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=283)
-- [ ] Geografía e Historia — [PDF, anexo III, pp. 294–316](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=294)
-- [ ] Geografía Económica — [PDF, anexo III, pp. 316–325](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=316)
-- [ ] Iniciación a la Actividad Emprendedora y Empresarial — [PDF, anexo III, pp. 325–337](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=325)
-- [ ] Laboratorio de Ciencias — [PDF, anexo III, pp. 337–349](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=337)
-- [ ] Latín — [PDF, anexo III, pp. 349–362](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=349)
-- [ ] Lengua Castellana y Literatura — [PDF, anexo III, pp. 362–396](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=362)
-- [ ] Lengua Extranjera — [PDF, anexo III, pp. 396–451](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=396)
-- [ ] Lengua y Cultura China — [PDF, anexo III, pp. 451–480](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=451)
-- [ ] Literatura Universal — [PDF, anexo III, pp. 480–488](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=480)
-- [ ] Matemáticas — [PDF, anexo III, pp. 489–524](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=489)
-- [ ] Música — [PDF, anexo III, pp. 524–541](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=524)
-- [ ] Programación Informática — [PDF, anexo III, pp. 541–549](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=541)
-- [ ] Resolución de Problemas — [PDF, anexo III, pp. 549–558](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=549)
-- [ ] Segunda Lengua Extranjera — [PDF, anexo III, pp. 558–607](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=558)
-- [ ] Taller de Artes Escénicas — [PDF, anexo III, pp. 607–616](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=607)
-- [ ] Taller de Artes Plásticas — [PDF, anexo III, pp. 617–626](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=617)
-- [ ] Taller de Expresión Musical — [PDF, anexo III, pp. 627–636](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=627)
-- [ ] Taller de Filosofía — [PDF, anexo III, pp. 636–644](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=636)
-- [ ] Tecnología — [PDF, anexo III, pp. 645–655](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=645)
-- [ ] Tecnología y Digitalización — [PDF, anexo III, pp. 656–671](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=656)
-- [ ] Ámbito Científico-Tecnológico — [PDF, anexo III, pp. 15–40](sources/es-cl/normativa/eso/2023-11-14-orden-edu-1332-2023-diversificacion.pdf#page=15)
-- [ ] Ámbito Lingüístico y Social — [PDF, anexo III, pp. 41–62](sources/es-cl/normativa/eso/2023-11-14-orden-edu-1332-2023-diversificacion.pdf#page=41)
-- [ ] Ámbito Práctico — [PDF, anexo III, pp. 63–83](sources/es-cl/normativa/eso/2023-11-14-orden-edu-1332-2023-diversificacion.pdf#page=63)
+39 JSON extraídos, cotejados y revisados: 36 materias y los tres ámbitos, con 228 competencias, 79 desarrollos, 1.469 criterios y 3.085 contenidos. Las 73 decisiones están confirmadas y aplicadas: quince de la primera tanda y [58 de la segunda](incidencias/es-cl.md#eso-y-diversificación--decisiones-revisadas). [Informe de ESO](sources/es-cl/REVISION-ESO.md).
+
+- [x] Biología y Geología — [JSON revisado](data/es-cl/eso/materias/biologia-y-geologia.json) — [PDF, anexo III, pp. 66–88](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=66)
+- [x] Conocimiento de las Matemáticas — [JSON revisado](data/es-cl/eso/materias/conocimiento-de-las-matematicas.json) — [PDF, anexo III, pp. 88–106](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=88)
+- [x] Conocimiento del Lenguaje — [JSON revisado](data/es-cl/eso/materias/conocimiento-del-lenguaje.json) — [PDF, anexo III, pp. 106–124](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=106)
+- [x] Control y Robótica — [JSON revisado](data/es-cl/eso/materias/control-y-robotica.json) — [PDF, anexo III, pp. 124–132](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=124)
+- [x] Cultura Científica — [JSON revisado](data/es-cl/eso/materias/cultura-cientifica.json) — [PDF, anexo III, pp. 133–145](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=133)
+- [x] Cultura Clásica — [JSON revisado](data/es-cl/eso/materias/cultura-clasica.json) — [PDF, anexo III, pp. 146–160](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=146)
+- [x] Digitalización — [JSON revisado](data/es-cl/eso/materias/digitalizacion.json) — [PDF, anexo III, pp. 161–170](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=161)
+- [x] Economía y Emprendimiento — [JSON revisado](data/es-cl/eso/materias/economia-y-emprendimiento.json) — [PDF, anexo III, pp. 171–183](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=171)
+- [x] Educación en Valores Cívicos y Éticos — [JSON revisado](data/es-cl/eso/materias/educacion-en-valores-civicos-y-eticos.json) — [PDF, anexo III, pp. 183–193](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=183)
+- [x] Educación Financiera — [JSON revisado](data/es-cl/eso/materias/educacion-financiera.json) — [PDF, anexo III, pp. 194–203](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=194)
+- [x] Educación Física — [JSON revisado](data/es-cl/eso/materias/educacion-fisica.json) — [PDF, anexo III, pp. 203–229](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=203)
+- [x] Educación Plástica, Visual y Audiovisual — [JSON revisado](data/es-cl/eso/materias/educacion-plastica-visual-y-audiovisual.json) — [PDF, anexo III, pp. 230–246](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=230)
+- [x] Expresión Artística — [JSON revisado](data/es-cl/eso/materias/expresion-artistica.json) — [PDF, anexo III, pp. 246–256](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=246)
+- [x] Física y Química — [JSON revisado](data/es-cl/eso/materias/fisica-y-quimica.json) — [PDF, anexo III, pp. 256–273](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=256)
+- [x] Formación para la Empresa y el Empleo — [JSON revisado](data/es-cl/eso/materias/formacion-para-la-empresa-y-el-empleo.json) — [PDF, anexo III, pp. 274–283](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=274)
+- [x] Formación y Orientación Personal y Profesional — [JSON revisado](data/es-cl/eso/materias/formacion-y-orientacion-personal-y-profesional.json) — [PDF, anexo III, pp. 283–294](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=283)
+- [x] Geografía e Historia — [JSON revisado](data/es-cl/eso/materias/geografia-e-historia.json) — [PDF, anexo III, pp. 294–316](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=294)
+- [x] Geografía Económica — [JSON revisado](data/es-cl/eso/materias/geografia-economica.json) — [PDF, anexo III, pp. 316–325](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=316)
+- [x] Iniciación a la Actividad Emprendedora y Empresarial — [JSON revisado](data/es-cl/eso/materias/iniciacion-a-la-actividad-emprendedora-y-empresarial.json) — [PDF, anexo III, pp. 325–337](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=325)
+- [x] Laboratorio de Ciencias — [JSON revisado](data/es-cl/eso/materias/laboratorio-de-ciencias.json) — [PDF, anexo III, pp. 337–349](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=337)
+- [x] Latín — [JSON revisado](data/es-cl/eso/materias/latin.json) — [PDF, anexo III, pp. 349–362](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=349)
+- [x] Lengua Castellana y Literatura — [JSON revisado](data/es-cl/eso/materias/lengua-castellana-y-literatura.json) — [PDF, anexo III, pp. 362–396](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=362)
+- [x] Lengua Extranjera — [JSON revisado](data/es-cl/eso/materias/lengua-extranjera.json) — [PDF, anexo III, pp. 396–451](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=396)
+- [x] Lengua y Cultura China — [JSON revisado](data/es-cl/eso/materias/lengua-y-cultura-china.json) — [PDF, anexo III, pp. 451–480](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=451)
+- [x] Literatura Universal — [JSON revisado](data/es-cl/eso/materias/literatura-universal.json) — [PDF, anexo III, pp. 480–488](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=480)
+- [x] Matemáticas — [JSON revisado](data/es-cl/eso/materias/matematicas.json) — [PDF, anexo III, pp. 489–524](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=489)
+- [x] Música — [JSON revisado](data/es-cl/eso/materias/musica.json) — [PDF, anexo III, pp. 524–541](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=524)
+- [x] Programación Informática — [JSON revisado](data/es-cl/eso/materias/programacion-informatica.json) — [PDF, anexo III, pp. 541–549](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=541)
+- [x] Resolución de Problemas — [JSON revisado](data/es-cl/eso/materias/resolucion-de-problemas.json) — [PDF, anexo III, pp. 549–558](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=549)
+- [x] Segunda Lengua Extranjera — [JSON revisado](data/es-cl/eso/materias/segunda-lengua-extranjera.json) — [PDF, anexo III, pp. 558–607](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=558)
+- [x] Taller de Artes Escénicas — [JSON revisado](data/es-cl/eso/materias/taller-de-artes-escenicas.json) — [PDF, anexo III, pp. 607–616](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=607)
+- [x] Taller de Artes Plásticas — [JSON revisado](data/es-cl/eso/materias/taller-de-artes-plasticas.json) — [PDF, anexo III, pp. 617–626](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=617)
+- [x] Taller de Expresión Musical — [JSON revisado](data/es-cl/eso/materias/taller-de-expresion-musical.json) — [PDF, anexo III, pp. 627–636](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=627)
+- [x] Taller de Filosofía — [JSON revisado](data/es-cl/eso/materias/taller-de-filosofia.json) — [PDF, anexo III, pp. 636–644](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=636)
+- [x] Tecnología — [JSON revisado](data/es-cl/eso/materias/tecnologia.json) — [PDF, anexo III, pp. 645–655](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=645)
+- [x] Tecnología y Digitalización — [JSON revisado](data/es-cl/eso/materias/tecnologia-y-digitalizacion.json) — [PDF, anexo III, pp. 656–671](sources/es-cl/normativa/eso/2022-09-29-decreto-39-2022-curriculo-eso.pdf#page=656)
+- [x] Ámbito Científico-Tecnológico — [JSON revisado](data/es-cl/eso/materias/ambito-cientifico-tecnologico.json) — [PDF, anexo III, pp. 15–40](sources/es-cl/normativa/eso/2023-11-14-orden-edu-1332-2023-diversificacion.pdf#page=15)
+- [x] Ámbito Lingüístico y Social — [JSON revisado](data/es-cl/eso/materias/ambito-linguistico-y-social.json) — [PDF, anexo III, pp. 41–62](sources/es-cl/normativa/eso/2023-11-14-orden-edu-1332-2023-diversificacion.pdf#page=41)
+- [x] Ámbito Práctico — [JSON revisado](data/es-cl/eso/materias/ambito-practico.json) — [PDF, anexo III, pp. 63–83](sources/es-cl/normativa/eso/2023-11-14-orden-edu-1332-2023-diversificacion.pdf#page=63)
+
+#### Oferta con currículo definido por los centros
+
+- [x] Lengua y Cultura Gallega — 4.º — [Ficha informativa](data/es-cl/eso/optativas-abiertas.json) — [Orden EDU/418/2023, anexo III, A.1.c, p. 25](sources/es-cl/normativa/eso/2023-03-22-orden-edu-418-2023-proyectos-autonomia.pdf#page=25). La ficha no cuenta como un currículo cerrado terminado.
 
 ### Bachillerato — materias
 

@@ -1,0 +1,490 @@
+{
+  "$schema": "../../../../schemas/materia.schema.json",
+  "schemaVersion": "0.10.0",
+  "id": "es-cl.eso.programacion-informatica",
+  "territorio": "es-cl",
+  "etapa": "eso",
+  "materia": {
+    "codigo": "PI",
+    "nombre": {
+      "es": "Programación Informática"
+    },
+    "cursos": [
+      {
+        "curso": 4,
+        "caracter": "optativa"
+      }
+    ]
+  },
+  "vigencia": {
+    "entradaEnVigor": "2022-10-01",
+    "aplicableDesdeCurso": "2023/2024",
+    "hasta": null,
+    "estado": "vigente"
+  },
+  "fuentes": [
+    {
+      "id": "es-cl-eso-decreto-39-2022",
+      "tipo": "decreto",
+      "titulo": "Decreto 39/2022, de 29 de septiembre, por el que se establece la ordenación y el currículo de la educación secundaria obligatoria en la Comunidad de Castilla y León.",
+      "publicacion": "Boletín Oficial de Castilla y León",
+      "numero": "190",
+      "fechaPublicacion": "2022-09-30",
+      "cve": "BOCYL-D-30092022-3",
+      "urlOficial": "https://bocyl.jcyl.es/boletines/2022/09/30/pdf/BOCYL-D-30092022-3.pdf",
+      "urlVerificacion": "https://bocyl.jcyl.es/boletines/2022/09/30/pdf/BOCYL-D-30092022-3.pdf",
+      "anexo": "III",
+      "paginasMateria": {
+        "desde": 541,
+        "hasta": 549
+      }
+    }
+  ],
+  "introduccion": {
+    "es": [
+      "La programación ha propulsado el avance de la tecnología hasta su nivel de desarrollo actual, permitiendo la creación de aplicaciones que facilitan la vida a las personas. Se puede decir, sin riesgo a equivocarse, que la programación es la base del presente y del futuro. En la actualidad, se puede encontrar la programación en todo tipo de industrias; es por ello por lo que la materia complementa transversalmente a otras disciplinas, y a su vez integra diversas materias, debido a que la implementación de un programa abarca múltiples conocimientos y capacidades externas a su ámbito estricto.",
+      "La materia ha sido diseñada para que el alumnado sea capaz de generar aplicaciones informáticas sencillas, permitiéndole aprender a resolver problemas con aplicación a la vida real, a crear soluciones desde cero en base a un pensamiento computacional, estructurado, lógico y creativo, analizando siempre el impacto de sus creaciones o programas en términos de sostenibilidad, dentro de los Objetivos de Desarrollo Sostenible (ODS 2030).",
+      "Al ser una materia de cuarto de educación secundaria obligatoria, facilitará la asimilación de muchos contenidos de módulos profesionales de ciclos formativos de grado medio (Formación Profesional) o materias del bachillerato de Ciencias y Tecnología, tales como Tecnología e Ingeniería y Tecnología de la Información y la Comunicación. Además, como ha quedado acreditado desde el ámbito de la neurociencia, ejecutar pensamiento computacional afecta positivamente a todas las ramas del conocimiento.",
+      "Contribución de la materia al logro de los objetivos de etapa",
+      "La materia Programación Informática permite desarrollar en el alumnado las capacidades necesarias para alcanzar todos y cada uno de los objetivos de la etapa de educación secundaria obligatoria, contribuyendo en mayor grado a algunos de ellos, en los siguientes términos:",
+      "Esta materia, eminentemente práctica, implica aspectos como asumir responsabilidades, respetar a los demás, practicar la tolerancia y cooperación entre las personas, respetar la igualdad de derechos y oportunidades entre sexos y contribuir a resolver conflictos de forma pacífica.",
+      "Ayuda especialmente a rechazar los estereotipos que supongan discriminación entre mujeres y hombres, ya que históricamente este tipo de disciplina ha sido masculina.",
+      "Aporta habilidades en el uso adecuado de las fuentes de información para adquirir nuevos conocimientos y, como no puede ser de otra forma, colabora de una forma indiscutible a desarrollar las competencias tecnológicas básicas, apoyadas siempre en la ética sobre su funcionamiento y utilización.",
+      "Además, en la materia Programación Informática el alumnado integrará conocimientos de otras disciplinas y resolverá problemas en los que utilizará diversos campos de conocimiento. Por tanto, se trata de la plataforma ideal para mostrar la creatividad, especialmente en la resolución de problemas y el entretenimiento multimedia, permitiendo el desarrollo de videojuegos, gráficos y aplicaciones para mostrar ideas emergentes de negocio o para satisfacer necesidades.",
+      "Un programa está formado por las estructuras de datos y los algoritmos, que determinan las secuencias finitas y ordenadas de instrucciones que tienen que ser ejecutadas para resolver un problema. Los algoritmos pueden ser representados de forma gráfica, a través de diagramas de flujo, o bien de forma textual, a través de pseudocódigo. En ambos casos, se da pie a su traducción a un lenguaje de programación, que permita obtener la aplicación diseñada con el objetivo de dar solución al problema inicial.",
+      "Contribución de la materia al desarrollo de las competencias clave",
+      "La materia Programación Informática contribuye a la adquisición de las distintas competencias clave que conforman el Perfil de salida en la siguiente medida:",
+      "Competencia en comunicación lingüística",
+      "La competencia en comunicación lingüística se ve promocionada cuando se trata de presentar un proyecto, programa o idea de forma oral, escrita o signada de manera coherente y adecuada en diferentes ámbitos y contextos y con diferentes propósitos comunicativos.",
+      "Competencia plurilingüe",
+      "Contribuye a su adquisición cuando al presentar un proyecto o idea se utilizan distintas lenguas, orales o signadas de forma apropiada.",
+      "Competencia matemática y competencia en ciencia, tecnología e ingeniería.",
+      "La materia aporta los conocimientos y métodos precisos para transformar nuestra sociedad, en un marco de seguridad, responsabilidad y sostenibilidad, influyendo decididamente en la consecución de la competencia STEM, una de las más representadas por ella.",
+      "Competencia digital",
+      "A través de la programación informática se aborda la resolución de problemas y el pensamiento computacional y crítico, creando programas y aplicando todas y cada una de las normas de seguridad pertinentes.",
+      "Competencia personal, social y aprender a aprender",
+      "El imprescindible concurso del esfuerzo personal, el autoaprendizaje exigido por la velocidad de aparición de nuevos contenidos y herramientas y el trabajo cooperativo, son un aspecto clave en la competencia personal, social y de aprender a aprender.",
+      "Competencia ciudadana",
+      "La aportación de la materia a esta competencia viene dada por su contribución a la forma de gestionar el tiempo y la información, de colaborar en equipo de forma constructiva, de ser constantes, de adaptarse a los cambios y de mantener el interés y la capacidad de continuar aprendiendo a lo largo de la vida.",
+      "Competencia emprendedora",
+      "Se hace presente cuando el alumnado trata de hacer real su programa o idea, y trabaja para darle valor y promocionarla, utilizando la imaginación, la creatividad y el pensamiento estratégico, siempre aplicando una reflexión ética a cada decisión adoptada.",
+      "Competencia en conciencia y expresión culturales",
+      "Se favorece a través de la utilización de diversos medios, soportes y técnicas plásticas, visuales y audiovisuales en la presentación de proyectos o programas, identificando las oportunidades de desarrollo personal, social y económico que ofrecen.",
+      "Competencias específicas de la materia.",
+      "Los descriptores operativos de las competencias clave son el marco de referencia a partir del cual se concretan las competencias específicas, convirtiéndose así éstas en un segundo nivel de concreción de las primeras, ahora sí, específicas para cada materia.",
+      "En el caso de la materia Programación Informática, las competencias específicas se organizan en torno a tres ejes que se relacionan entre sí. El primero hace referencia a la elección de la solución de un problema entre varias alternativas, aplicando el pensamiento computacional y los lenguajes de programación, que tienen una vertiente social importante, ya que los trabajos de programación funcionan tanto desde el enfoque colectivo como desde el individual. El segundo se adentra en el diseño de aplicaciones digitales utilizando la programación por bloques. El tercer y último eje invita al alumnado a diseñar aplicaciones digitales con entornos de programación textuales.",
+      "Criterios de evaluación",
+      "La adquisición de las competencias específicas constituye la base para la evaluación competencial del alumnado.",
+      "El nivel de desarrollo de cada competencia específica vendrá determinado por el grado de consecución de los criterios de evaluación con los que se vincula, por lo que estos han de entenderse como herramientas de diagnóstico en relación con el desarrollo de las propias competencias específicas.",
+      "Estos criterios se han formulado vinculados a los descriptores del perfil de la etapa, a través de las competencias específicas, de tal forma que no se produzca una evaluación de la materia independiente de las competencias clave.",
+      "Este enfoque competencial implica la necesidad de que los criterios de evaluación midan tanto los productos finales esperados (resultados) como los procesos y actitudes que acompañan su elaboración. Para ello, y dado que los aprendizajes propios de Programación Informática se han desarrollado habitualmente a partir de situaciones de aprendizaje contextualizadas, bien reales o bien simuladas, los criterios de evaluación se deberán ahora comprobar mediante la puesta en práctica de técnicas y procedimientos también contextualizados a la realidad del alumnado.",
+      "Se han redactado dos criterios para cada una de las competencias específicas 1 y 2 y un criterio para la competencia específica 3.",
+      "Contenidos",
+      "Los contenidos se han formulado integrando conocimientos, destrezas y actitudes cuyo aprendizaje resulta necesario para la adquisición de las competencias específicas. Por ello, a la hora de su determinación se han tenido en cuenta los criterios de evaluación, puesto que estos últimos determinan los aprendizajes necesarios para adquirir cada una de las competencias específicas.",
+      "A pesar de ello, en el currículo establecido en este decreto no se presentan los contenidos vinculados directamente a cada criterio de evaluación, ya que las competencias específicas se evaluarán a través de la puesta en acción de diferentes contenidos. De esta manera se otorga al profesorado la flexibilidad suficiente para que pueda establecer en su programación docente las conexiones que demanden los criterios de evaluación en función de las situaciones de aprendizaje que al efecto diseñe.",
+      "Los contenidos de Programación Informática se estructuran en tres bloques, a saber:",
+      "El primero trata de introducir el concepto de pensamiento computacional y las estrategias que se precisan para resolver un determinado problema, así como la definición del concepto de “lenguaje de programación”.",
+      "El segundo bloque se centra en la programación gráfica por bloques, de aplicaciones informáticas para teléfonos inteligentes y tabletas.",
+      "El último bloque se adentra en el desarrollo de aplicaciones haciendo uso de lenguajes de programación textuales.",
+      "Orientaciones metodológicas",
+      "Estas orientaciones se concretan para la materia Programación Informática a partir de los principios metodológicos de la etapa establecidos en el anexo II.A.",
+      "El pensamiento computacional requiere un aprendizaje con unas características que incluyen el pensamiento abstracto, una base que no implique la memorización y un desarrollo del pensamiento matemático. Sin embargo, lo más importante en el pensamiento computacional no es el producto, sino la idea. Por tanto, estimula la imaginación y la habilidad para combinar elementos digitales con el fin de crear algo nuevo. Por otro lado, la programación incide positivamente en la autoestima del estudiante, no solo porque se siente partícipe de su propio aprendizaje, sino porque hay una apropiación del trabajo realizado, tanto en el proceso como en el resultado final.",
+      "En cuanto al estilo de enseñanza, tanto el nivel de desarrollo evolutivo del alumnado como la naturaleza de la materia a impartir, aconsejan la coexistencia de enfoques directivos a la hora de presentar las propuestas o planteamientos generales, y de enfoques más integradores, en donde el papel del alumnado sea más activo en la toma de decisiones en sus procesos de aprendizaje. En ese sentido, las estrategias metodológicas fundamentales descansan en la filosofía de las metodologías activas, el aprendizaje por retos y el aprendizaje basado en proyectos (ABP). Para continuar por esta senda, se proponen técnicas como el aprendizaje invertido (flipped classroom), la consecución de retos a corto plazo (hora lectiva) y medio plazo (semana lectiva), así como la vertebración de los contenidos a través de proyectos transversales globalizadores de mayor plazo temporal.",
+      "Dentro de la autonomía pedagógica del docente y del departamento, los materiales didácticos -impresos o digitales-serán los adecuados al nivel requerido por las competencias específicas, con rigor científico y operatividad de uso, actualizados al estado del desarrollo tecnológico y en continuo avance.",
+      "Los recursos hardware y software tendrán un papel decisivo, por cuanto serán los vehículos de creación de contenidos digitales, y de comunicación y participación en plataformas colaborativas y en entidades colectivas de todo tipo.",
+      "La naturaleza de los agrupamientos será diversa, en función de las competencias a adquirir. En muchos casos, los retos requerirán exclusivamente del esfuerzo e implicación individuales. En otras situaciones, se promoverán agrupaciones heterogéneas de alumnado, especialmente en aquellas vinculadas al uso de plataformas colaborativas de edición compartida y de edición multiusuario. La posibilidad de trabajar en la nube de modo colaborativo tanto en modo síncrono como asíncrono facilita esta modalidad.",
+      "El espacio educativo se planificará siempre en torno a aulas de informática, con equipamiento adecuado (ordenadores, tabletas, proyectores, paneles interactivos y pizarras digitales, entre otras posibilidades). Sería deseable una ratio de un alumno por dispositivo digital (ordenador o tableta), más allá de que la flexibilidad de actividades pueda aconsejar en ocasiones otras distribuciones.",
+      "Hacer hincapié en esta flexibilidad es importante, dado que ello potenciará un ambiente de trabajo creativo, agradable, inspirador, acogedor de ideas e iniciativas que generen una experiencia educativa satisfactoria para todos los agentes implicados.",
+      "En cuanto a la organización temporal, será importante que los momentos de explicación y de muestra de los resultados del aprendizaje – intervalos de máxima atención por parte del alumnado-antecedan a los momentos de trabajo autónomo, más pausado, donde el profesorado asista y determine la distribución de pausas lógicas a lo largo de toda sesión.",
+      "Orientaciones para la evaluación",
+      "Las orientaciones para la evaluación de la etapa vienen definidas en el anexo II.B. A partir de estas, se concretan las siguientes orientaciones para la evaluación de los aprendizajes del alumnado en la materia Programación Informática.",
+      "Para una correcta evaluación del alumno será preciso utilizar la mayor variedad posible de pruebas pertenecientes a diferentes técnicas. De cara a una evaluación competencial (en sintonía con la enseñanza y aprendizaje competencial), se requiere el uso de técnicas e instrumentos que valoren los procesos (técnicas de observación y análisis de desempeño) junto con los resultados finales (técnicas de rendimiento).",
+      "En concreto, en esta materia se postulan elementos de detección de evidencias como técnicas de observación (con instrumentos como escalas y diarios de observación), técnicas de análisis del desempeño (con instrumentos como el portfolio digital, y la consecución de retos intermedios, mensurados mediante la rúbrica) y técnicas de rendimiento (pruebas objetivas , que tendrán necesariamente un carácter práctico, y medirán el grado de alcance de las competencias específicas mediante la generación de productos finales que demuestren el desempeño autónomo adquirido por el alumnado).",
+      "Situaciones de aprendizaje",
+      "La conceptualización de las situaciones de aprendizaje, junto a las orientaciones generales para su diseño y puesta en práctica, se recogen en el anexo II.C.",
+      "Se plantean aquí, a modo de ejemplo, cuatro propuestas para el desarrollo de situaciones de aprendizaje en escenarios reales, no solo en el ámbito educativo, sino también en el personal, social y profesional.",
+      "Entre las propuestas ligadas al ámbito educativo, en el contexto de las actividades complementarias, se propone la creación un videojuego en el que parte del entorno gráfico esté formado por imágenes de instalaciones del centro, con un personaje que gane puntos al superar una serie de pruebas (laberintos, quizzes y otras). Este videojuego puede ubicarse en la carpeta de recursos online del propio centro, y ser una actividad que realice el alumnado en momentos de ocio, pudiéndose establecer una liga interna. Para ello, será necesaria la programación por bloques con variables múltiples, eventos y condicionales, con el objetivo de crear un recurso transversal para toda la comunidad educativa.",
+      "Entre las propuestas ligadas al ámbito personal, en los contextos del fomento de la autoestima y el desarrollo de la autonomía, se propone la creación de una aplicación para usar en el teléfono inteligente, que optimice los tiempos del alumnado, ayudándole a organizar su calendario, dando avisos con antelación a la realización de exámenes, almacenando las notas obtenidas y calculando los promedios de sus calificaciones. El objetivo es generar de manera autónoma una herramienta que mejore su rendimiento escolar, con la programación basada en bloques de eventos y procedimientos.",
+      "Entre las propuestas relacionadas con el ámbito social, en el contexto del trabajo en las normas de convivencia, se sugiere la creación de un material audiovisual de alto impacto con Processing, que sea proyectado en las pantallas de las zonas comunes del centro educativo, con mensajes dinámicos sobre las pautas que la comunidad escolar se ha dado para promover un clima de convivencia adecuado. Estos productos serán proyectados en bucle, aprovechando las posibilidades de Processing para crear materiales muy eficaces visualmente a través de la programación de bucles, arrays y geometrías variables.",
+      "Entre las propuestas ligadas al ámbito profesional, en el contexto del liderazgo en las profesiones, se plantea la creación de varias animaciones en bucle en Processing, exportable hacia Java, utilizables en creaciones audiovisuales que formen parte de la ambientación de eventos musicales, deportivos y sociales, a través de su proyección en pantallas gigantes. Para ello, el alumnado deberá asumir tareas ligadas a la programación de bucles, arrays, entorno gráfico en el IDE y exportación de los archivos a formatos audiovisuales. Todo ello con el objetivo de crear un producto, con características de tipo comercial, que forme parte del atrezo de eventos de todo tipo.",
+      "Aprendizaje interdisciplinar desde la materia",
+      "La interdisciplinariedad puede entenderse como una estrategia pedagógica que implica la interacción de varias disciplinas. El aprendizaje interdisciplinar proporciona al alumnado oportunidades para utilizar conocimientos y destrezas relacionadas con dos o más materias. A su vez, le permite aplicar capacidades en un contexto significativo, desarrollando su habilidad para pensar, razonar y transferir conocimientos, procedimientos y actitudes de una materia a otra.",
+      "Programación Informática es una materia muy relacionada con Matemáticas, sobre todo en la parte que tiene que ver con la lógica y la creación de algoritmos, y sin duda con la materia Digitalización, por cuanto ambas tienen en la computación su razón de ser. La relación con las materias Tecnología y Digitalización y Control y Robótica es evidente, en todo lo que engloba los bloques de Operadores Tecnológicos y Pensamiento Computacional, Automatización y Robótica. De hecho, la materia Control y Robótica incluye un bloque denominado “Programación asociada a Control y Robótica”. Está relacionada también con la materia Lengua Extranjera o Segunda Lengua Extranjera: Inglés, ya que infinidad de programas y recursos utilizados están escritos en este idioma y/o utilizan siglas y denominaciones que provienen del mismo."
+    ]
+  },
+  "competenciasEspecificas": [
+    {
+      "id": "ce-1",
+      "codigoOficial": "1",
+      "enunciado": {
+        "es": "Identificar las diferentes estrategias que brinda el pensamiento computacional, utilizando técnicas gráficas y textuales de representación de algoritmos, así como lenguajes de programación, para obtener la mejor solución a un problema planteado."
+      },
+      "descripcion": {
+        "es": [
+          "Las destrezas y procesos asociados al pensamiento computacional, y el uso de técnicas y herramientas adecuadas para representar sus resultados, contribuirán positivamente a encontrar la solución idónea para cualquier reto. Se hace, así, imprescindible, el conocimiento de dichas técnicas, y de los tipos de lenguajes de programación en que se apoyan. La optimización de la futura experiencia de usuario, en términos de usabilidad de los productos creados, será una prioridad."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL2",
+        "CCL3",
+        "CP1",
+        "CP2",
+        "STEM1",
+        "STEM2",
+        "CD1",
+        "CD5"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-eso-decreto-39-2022",
+        "paginas": [
+          547
+        ]
+      }
+    },
+    {
+      "id": "ce-2",
+      "codigoOficial": "2",
+      "enunciado": {
+        "es": "Diseñar aplicaciones digitales en entornos de programación por bloques, depurando y autocorrigiendo posibles errores de programación, atendiendo a buenas prácticas en cuanto a experiencia de usuario y a licencias y uso de materiales de la Red, para generar aplicaciones informáticas que respondan al propósito requerido en cada caso."
+      },
+      "descripcion": {
+        "es": [
+          "El desarrollo de aplicaciones informáticas destinadas al uso del público general requiere una puesta en valor de la experiencia de usuario en relación con la interfaz que medie. En este sentido, programar con bloques requerirá elegir las mejores opciones para optimizar esa experiencia, siendo capaces, además, de tematizar las aplicaciones de uso en cada dispositivo, siendo rigurosos en la corrección de errores y en la aplicación de pautas de mejora.",
+          "Al estar en entornos de trabajo donde lo colaborativo y el almacenamiento en la nube son moneda común, el respeto a la propiedad intelectual se manifiesta como una característica esencial."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL2",
+        "CCL3",
+        "STEM1",
+        "STEM2",
+        "STEM3",
+        "STEM4",
+        "CD1",
+        "CD2",
+        "CD3",
+        "CD5",
+        "CPSAA1",
+        "CPSAA4",
+        "CPSAA5",
+        "CC2",
+        "CE1",
+        "CE3",
+        "CCEC4"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-eso-decreto-39-2022",
+        "paginas": [
+          547
+        ]
+      }
+    },
+    {
+      "id": "ce-3",
+      "codigoOficial": "3",
+      "enunciado": {
+        "es": "Diseñar aplicaciones digitales en entornos de programación textuales, depurando y autocorrigiendo posibles errores de programación, atendiendo a buenas prácticas en cuanto a licencias y uso de materiales de la Red, para crear aplicaciones informáticas para ordenadores y dispositivos móviles que respondan al propósito requerido en cada caso."
+      },
+      "descripcion": {
+        "es": [
+          "La creación de secuencias de programación por código Processing suponen un paso fundamental en la adquisición de esta competencia, al acercarnos más al código real que las máquinas utilizan para llevarlas a cabo. Requiere un nivel de lógica que irá en consonancia con la complejidad del producto a obtener y con la calidad del resultado, siempre desde la óptica del respecto a la propiedad intelectual y la optimización de la experiencia de usuario."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL2",
+        "CCL3",
+        "CP2",
+        "STEM1",
+        "STEM2",
+        "STEM3",
+        "STEM4",
+        "CD1",
+        "CD2",
+        "CD3",
+        "CD5",
+        "CPSAA1",
+        "CPSAA4",
+        "CPSAA5",
+        "CC2",
+        "CE1",
+        "CE3",
+        "CCEC4"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-eso-decreto-39-2022",
+        "paginas": [
+          547
+        ]
+      }
+    }
+  ],
+  "desarrollos": [
+    {
+      "curso": 4,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-4-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Identificar la solución óptima de un problema planteado, proponiendo diferentes alternativas a través del pensamiento computacional, y seleccionando de manera argumentada la mejor de ellas."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL2",
+            "CCL3",
+            "CP1",
+            "CP2",
+            "STEM1",
+            "STEM2",
+            "CD1",
+            "CD5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              548
+            ]
+          }
+        },
+        {
+          "id": "cri-4-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Analizar los diferentes niveles de los lenguajes de programación, distinguiendo las características, necesidad, conveniencia y aplicación de cada uno de ellos."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              548
+            ]
+          }
+        },
+        {
+          "id": "cri-4-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Utilizar con destreza un entorno de programación gráfica por bloques, enfocando sus potencialidades hacia la generación de juegos y animaciones para ordenadores y otros dispositivos digitales, seleccionando las herramientas más apropiadas para generar nuevo contenido digital de manera creativa, respetando derechos de autor y licencias."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL2",
+            "CCL3",
+            "STEM1",
+            "STEM2",
+            "STEM3",
+            "STEM4",
+            "CD1",
+            "CD2",
+            "CD3",
+            "CD5",
+            "CPSAA1",
+            "CPSAA4",
+            "CPSAA5",
+            "CC2",
+            "CE1",
+            "CE3",
+            "CCEC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              548
+            ]
+          }
+        },
+        {
+          "id": "cri-4-2-2",
+          "codigoOficial": "2.2",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Desarrollar, programar y publicar aplicaciones -apps-en entornos de programación por bloques para dispositivos móviles, seleccionando las herramientas más apropiadas para generar contenido digital de modo creativo, respetando derechos de autor y licencias."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL2",
+            "CCL3",
+            "STEM1",
+            "STEM2",
+            "STEM3",
+            "STEM4",
+            "CD1",
+            "CD2",
+            "CD3",
+            "CD5",
+            "CPSAA1",
+            "CPSAA4",
+            "CPSAA5",
+            "CC2",
+            "CE1",
+            "CE3",
+            "CCEC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              548
+            ]
+          }
+        },
+        {
+          "id": "cri-4-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Desarrollar programas en el lenguaje de programación textual de código abierto Processing, gestionando sus potencialidades multimedia, exportando sus archivos finales y depurando los posibles errores sobrevenidos en el diseño del código, atendiendo además a derechos de autor y licencias de uso."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL2",
+            "CCL3",
+            "CP2",
+            "STEM1",
+            "STEM2",
+            "STEM3",
+            "STEM4",
+            "CD1",
+            "CD2",
+            "CD3",
+            "CD5",
+            "CPSAA1",
+            "CPSAA4",
+            "CPSAA5",
+            "CC2",
+            "CE1",
+            "CE3",
+            "CCEC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-eso-decreto-39-2022",
+            "paginas": [
+              548
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "es": "Introducción a la programación"
+          },
+          "saberes": [
+            {
+              "id": "PI.4.A.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Pensamiento Computacional: Definición. Estrategias para la resolución de problemas mediante pensamiento computacional."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  548
+                ]
+              }
+            },
+            {
+              "id": "PI.4.A.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Lenguaje de programación: Definición. Lenguajes de alto y bajo nivel. Características."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  548
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "es": "Entornos de programación gráfica por bloques"
+          },
+          "saberes": [
+            {
+              "id": "PI.4.B.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Aplicaciones para ordenador y otros dispositivos digitales de programación por bloques. Apariencia, movimientos, bucles, eventos, realimentaciones, comparadores, operadores, variables de entorno y sensórica. Licencias y uso de materiales en la red y propios."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  548
+                ]
+              }
+            },
+            {
+              "id": "PI.4.B.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Aplicaciones –apps-para dispositivos móviles (tabletas y teléfonos inteligentes). Paletas de bloques, eventos, variables, procedimientos y pantallas de interacción. Sensores, simulación, conectividad y publicación. Licencias y uso de materiales en la red y propios."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  548
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "C",
+          "nombre": {
+            "es": "Lenguajes de programación mediante código"
+          },
+          "saberes": [
+            {
+              "id": "PI.4.C.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Elementos de un lenguaje de programación. Sintaxis. Variables."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  548
+                ]
+              }
+            },
+            {
+              "id": "PI.4.C.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Estructuras de control. Vectores. Arrays. Funciones. Objetos. Imágenes y archivos multimedia. Compiladores. Depuración de errores. Licencias y uso de materiales en la Red y propios. Processing."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-eso-decreto-39-2022",
+                "paginas": [
+                  549
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "estado": "revisado",
+    "fuenteComprobada": true,
+    "fechaUltimaRevision": "2026-12-03",
+    "metodo": "Extracción por coordenadas con PyMuPDF, cotejo íntegro independiente con Poppler, inspección visual y revisión humana final.",
+    "notas": [
+      "Las abreviaturas de materia y los identificadores individuales de contenidos son internos del proyecto. Se conserva la numeración oficial de los criterios y las letras y los títulos de los bloques. Los contenidos publicados sin código individual tienen codigoOficial null.",
+      "Se conservan los descriptores explícitos por competencia y por criterio. Las enumeraciones narrativas se contrastan con los mapas publicados; no se inventan vínculos directos entre criterios y contenidos, por lo que saberesBasicosRefs queda vacío.",
+      "La introducción conserva la presentación, las contribuciones, las explicaciones de los elementos curriculares y las orientaciones metodológicas anteriores al currículo.",
+      "La oferta por cursos se corresponde con los artículos 15 y 16. Primero y tercero se implantan en 2022/2023 y segundo y cuarto en 2023/2024."
+    ]
+  }
+}
