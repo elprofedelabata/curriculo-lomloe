@@ -1,0 +1,2812 @@
+{
+  "$schema": "../../../../schemas/materia.schema.json",
+  "schemaVersion": "0.10.0",
+  "id": "es-cl.bachillerato.matematicas",
+  "territorio": "es-cl",
+  "etapa": "bachillerato",
+  "materia": {
+    "codigo": "MAT",
+    "nombre": {
+      "es": "Matemáticas"
+    },
+    "cursos": [
+      {
+        "curso": 1,
+        "caracter": "modalidad"
+      },
+      {
+        "curso": 2,
+        "caracter": "modalidad"
+      }
+    ]
+  },
+  "vigencia": {
+    "entradaEnVigor": "2022-10-01",
+    "aplicableDesdeCurso": "2022/2023",
+    "hasta": null,
+    "estado": "vigente"
+  },
+  "fuentes": [
+    {
+      "id": "es-cl-bachillerato-decreto-40-2022",
+      "tipo": "decreto",
+      "titulo": "Decreto 40/2022, de 29 de septiembre, por el que se establece la ordenación y el currículo del bachillerato en la Comunidad de Castilla y León.",
+      "publicacion": "Boletín Oficial de Castilla y León",
+      "numero": "190",
+      "fechaPublicacion": "2022-09-30",
+      "cve": "BOCYL-D-30092022-4",
+      "urlOficial": "https://bocyl.jcyl.es/boletines/2022/09/30/pdf/BOCYL-D-30092022-4.pdf",
+      "urlVerificacion": "https://bocyl.jcyl.es/boletines/2022/09/30/pdf/BOCYL-D-30092022-4.pdf",
+      "anexo": "III",
+      "paginasMateria": {
+        "desde": 539,
+        "hasta": 556
+      }
+    }
+  ],
+  "introduccion": {
+    "es": [
+      "Las matemáticas son el motor de desarrollo de la actividad humana; cualquier avance científico y tecnológico se ha visto sustentado e impulsado gracias al avance de la investigación matemática. Las matemáticas dotan de procedimientos y estructuras mentales útiles para la realización de tareas cotidianas, así como de la capacidad de abstracción que permite interconectar conocimientos y progresar en el aprendizaje.",
+      "La sociedad actual y futura precisa de ciudadanos competentes capaces de adaptarse a los nuevos lenguajes científicos y tecnológicos. Las matemáticas constituyen la base de estos lenguajes, siendo además claves para el desarrollo del pensamiento computacional y de la capacidad de abstracción.",
+      "Los ODS de la agenda 2030 están vinculados a aspectos científicos, sociales y del comportamiento humano, muy relacionados con las Matemáticas, para que el alumnado ejerza una crítica razonada y constructiva sobre su consecución, planteando futuras mejoras.",
+      "La finalidad de las matemáticas en el bachillerato científico es dotar al alumnado de la base fundamental para desarrollar la abstracción y la capacidad de relación entre los diferentes conceptos científicos y tecnológicos. Es importante dominar el lenguaje matemático para comprender el resto de las materias, especialmente las científicas que serán bases para sus estudios posteriores",
+      "Contribución de la materia al logro de los objetivos de etapa",
+      "La materia Matemáticas permite desarrollar en el alumnado las capacidades necesarias para alcanzar todos y cada uno de los objetivos de la etapa de bachillerato, contribuyendo en mayor grado a algunos de ellos, en los siguientes términos:",
+      "La resolución de problemas y tareas matemáticas requiere la argumentación y contribución desde diferentes puntos de vista, transmitiendo al alumnado la necesidad de escuchar y respetar las opiniones de otros, así como a defender las suyas propias, lo que supone desarrollar actitudes de tolerancia, cooperación y solidaridad.",
+      "Las matemáticas en esta etapa requieren esfuerzo, constancia y perseverancia en la búsqueda de las soluciones por lo que contribuyen al desarrollo y refuerzo de los hábitos de estudio y disciplina.",
+      "En el bachillerato el alumnado debe expresarse con precisión científica utilizando los términos adecuados dentro del lenguaje matemático, para ello se precisa una correcta expresión oral y escrita, así como una comprensión lectora adecuada.",
+      "En la sociedad de la información cobra especial importancia una selección adecuada de las fuentes para garantizar la fiabilidad de las mismas. La materia Matemáticas aporta al alumnado, a través de la necesidad de relacionar conocimientos y contrastar resultados, así como de los instrumentos de análisis de datos, sentido crítico para seleccionar y utilizar las herramientas digitales más adecuadas a cada situación, reconociendo aquellas interpretaciones incorrectas o manipuladas de los datos con los que trabaja y argumentando la interpretación correcta de los mismos.",
+      "La investigación en matemáticas requiere desarrollar creatividad y flexibilidad en el razonamiento y aporta perseverancia, capacidad de trabajo y de abstracción mediante la resolución de problemas, aprendiendo a trabajar tanto individualmente como en grupo, cualidades esenciales en el desarrollo social y laboral de la persona.",
+      "Finalmente, el razonamiento matemático, propicia que el alumnado de bachillerato tenga una percepción más objetiva de la realidad, y sea capaz de resolver problemas que contribuirán a la mejora de su salud física y mental y de su relación con el medio ambiente.",
+      "Contribución de la materia al desarrollo de las competencias clave",
+      "La materia Matemáticas contribuye a la adquisición de las distintas competencias clave en el bachillerato en la siguiente medida:",
+      "Competencia en comunicación lingüística",
+      "Contribuye a la competencia lingüística (CCL) puesto que el lenguaje es el vehículo para comprender e interpretar las situaciones que se matematizan, argumentar y comunicar resultados y sus implicaciones, interactuar en tareas grupales y definir con precisión conceptos propios de la matemática",
+      "Competencia plurilingüe",
+      "Las matemáticas son un lenguaje universal que requiere adquirir destrezas de traducción con el lenguaje ordinario que debe ser transmitido con precisión, de manera independiente de lenguas, culturas o creencias, facilitando la comunicación global, por lo que supone una aportación importante a la competencia plurilingüe (CP).",
+      "Competencia matemática y competencia en ciencia, tecnología e ingeniería",
+      "La competencia matemática y competencia en ciencia, tecnología e ingeniería (STEM) es a la que más contribuye la materia Matemáticas. La materia aportará las herramientas de análisis, abstracción y síntesis que requiere la competencia STEM. Permitirá al alumnado construir modelos que permitan dar soluciones a los problemas científicos y tecnológicos.",
+      "Competencia digital",
+      "La contribución de la materia a la Competencia digital (CD) tiene que ver con el uso de herramientas digitales en el tratamiento de la información y en la resolución de problemas científicos y tecnológicos, así como con el desarrollo del pensamiento computacional. Esto supone la selección de la información, el tratamiento y análisis de la misma, así como el desarrollo de soluciones tecnológicas.",
+      "Competencia personal, social y aprender a aprender",
+      "La forma de abordar los problemas de matemáticas está directamente relacionada con la competencia personal, social y aprender a aprender (CPSAA). El desarrollo de la resiliencia al aceptar el error propio y la empatía al valorar los avances del grupo son propios de los procesos de metacognición de las matemáticas.",
+      "Competencia ciudadana",
+      "Dado que las matemáticas están conectadas con casi todas las áreas del conocimiento, y en su desarrollo se requiere asumir todo el proceso histórico y social que ha llevado a los logros actuales, es una materia clave para adoptar una actitud dialogante que permita avanzar a través del respeto a las ideas ajenas, facilitando la igualdad efectiva de hombres y mujeres, así como del resto de los ODS. Esta característica es clave en la consecución de la competencia ciudadana (CC).",
+      "Competencia emprendedora",
+      "La resolución de problemas, basada en la modelización de situaciones reales, la investigación, la formulación y la comprobación de conjeturas contribuye de manera eficaz a la competencia emprendedora (CE), ya que requiere creatividad y flexibilidad en la toma de decisiones para aplicar los conocimientos específicos a la resolución eficaz e innovadora de distintos retos.",
+      "Competencia en conciencia y expresión culturales",
+      "Conocer y experimentar la relación de las matemáticas con el proceso de creación de expresiones culturales en nuestro patrimonio, así como con los elementos tecnológicos que han ayudado en su desarrollo, facilita el análisis del papel que tienen en la transformación del mundo que nos rodea. De esta forma se pone en valor la diversidad cultural y se contribuye al desarrollo de la competencia en conciencia y expresiones culturales (CCEC).",
+      "Competencias específicas de la materia",
+      "Los descriptores operativos de las competencias clave son el marco de referencia a partir del cual se concretan las competencias específicas, convirtiéndose así éstas en un segundo nivel de concreción de las primeras, ahora sí, específicas para cada materia.",
+      "En Matemáticas I y II, las competencias específicas se relacionan entre sí y han sido agrupadas en torno a cinco bloques competenciales, según su naturaleza: resolución de problemas (competencias específicas 1 y 2), razonamiento y prueba (competencias específicas3 y 4), conexiones (competencias específicas 5 y 6), comunicación y representación (competencias específicas 7 y 8) y desarrollo socioafectivo (competencia específica 9).",
+      "La continuidad de estos bloques con los de la educación secundaria obligatoria, permitirán al alumnado construir conocimientos sólidos basados en la comprensión de los conceptos y procedimientos matemáticos, además, permitirán desarrollar de forma satisfactoria las destrezas de representación y comunicación, junto con las destrezas socioafectivas.",
+      "Criterios de evaluación",
+      "La adquisición de las competencias específicas constituye la base para la evaluación competencial del alumnado.",
+      "El nivel de desarrollo de cada competencia específica vendrá determinado por el grado de consecución de los criterios de evaluación con los que se vincula, por lo que estos han de entenderse como herramientas de diagnóstico en relación con el desarrollo de las propias competencias específicas.",
+      "Estos criterios se han formulado vinculados a los descriptores de las competencias clave en la etapa, a través de las competencias específicas, de tal forma que no se produzca una evaluación de la materia independiente de las competencias clave.",
+      "Este enfoque competencial implica la necesidad de que los criterios de evaluación midan tanto los productos finales esperados (resultados) como los procesos y actitudes que acompañan su elaboración. Para ello, y dado que los aprendizajes propios de Matemáticas se han desarrollado habitualmente a partir de situaciones de aprendizaje contextualizadas, bien reales o bien simuladas, los criterios de evaluación se deberán ahora comprobar mediante la puesta en práctica de técnicas y procedimientos también contextualizados a la realidad del alumnado.",
+      "Contenidos",
+      "Los contenidos se han formulado integrando conocimientos, destrezas y actitudes cuyo aprendizaje resulta necesario para la adquisición de las competencias específicas. Por ello, a la hora de su determinación se han tenido en cuenta los criterios de evaluación, puesto que estos últimos determinan los aprendizajes necesarios para adquirir cada una de las competencias específicas.",
+      "A pesar de ello, en el currículo establecido en este decreto no se presentan los contenidos vinculados directamente a cada criterio de evaluación, ya que las competencias específicas se evaluarán a través de la puesta en acción de diferentes contenidos. De esta manera se otorga al profesorado la flexibilidad suficiente para que pueda establecer en su programación docente las conexiones que demanden los criterios de evaluación en función de las situaciones de aprendizaje que al efecto diseñe.",
+      "Los contenidos de Matemáticas se estructuran en 6 bloques por continuidad con etapas anteriores, denominados sentidos, término que destaca la funcionalidad de los mismos, a saber:",
+      "Bloque 1: El sentido numérico se refiere a la aplicación de la comprensión de los números, sus operaciones, sus representaciones y su utilización de manera flexible en diferentes contextos.",
+      "Bloque 2: El sentido de la medida aborda tanto la comprensión y comparación de cualidades medibles en objetos del mundo real como la medida de la incertidumbre.",
+      "Bloque 3: El sentido espacial se caracteriza por la habilidad para comprender y representar formas y figuras, reconocer sus propiedades, identificar relaciones entre ellas, ubicarlas, clasificarlas y razonar con ellas.",
+      "Bloque 4: El sentido algebraico conlleva el uso del lenguaje matemático, así como reconocer relaciones y funciones, modelizar, establecer generalidades a partir de casos particulares y formalizarlas en el lenguaje simbólico apropiado. En este sentido está incluido el pensamiento computacional.",
+      "Bloque 5: El sentido estocástico aborda el análisis e interpretación de datos para elaborar argumentos, conjeturas y decisiones informadas, así como la modelización de fenómenos aleatorios.",
+      "Bloque 6: El sentido socioafectivo conlleva identificar y gestionar las emociones, afrontar los desafíos y mantener la motivación y la perseverancia en el aprendizaje de las matemáticas. Incluye además el trabajo en equipo, fomentando la inclusión y la tolerancia.",
+      "Orientaciones metodológicas",
+      "Estas orientaciones se concretan para la materia Matemáticas a partir de los principios metodológicos de la etapa establecidos en el anexo II.A.",
+      "En esta etapa se debe fomentar la autonomía del alumnado en lo que se refiere a su aprendizaje, autonomía que ha ido adquiriendo de forma progresiva a lo largo de la etapa de ESO, para convertirse en bachillerato en un aspecto importante para determinar el estilo de enseñanza del profesorado. Éste adaptará su intervención a las necesidades del alumnado, por lo que en algunos casos será un guía y en otros deberá dirigir más la actividad, siempre a través de preguntas que orienten la acción del alumnado.",
+      "La resolución de problemas sigue siendo una componente importante de la enseñanza de las matemáticas, que en esta etapa se complementa con la investigación matemática. Ambas permiten poner en juego procesos cognitivos como el razonamiento, la demostración, la creatividad, el pensamiento abstracto o las conexiones dentro de las matemáticas y, entre las matemáticas, la ciencia y la tecnología. De esta manera se consideran simultáneamente su aspecto formativo e instrumental. Muchos de los problemas que se plantean se pueden contextualizar utilizando situaciones de la ciencia y la tecnología, pero para que las matemáticas sean una herramienta eficaz es necesario trabajar también situaciones en contextos puramente matemáticos.",
+      "La atención a la diversidad es importante también en esta etapa, por lo que el diseño de actividades debe contemplar, como en la etapa anterior, tareas que pongan en juego habilidades de pensamiento matemático y habilidades de reflexión.",
+      "En esta etapa la madurez del alumnado permite desarrollar un mayor número de tareas grupales, que a su vez fomentan la comunicación y el uso correcto del lenguaje ordinario y del lenguaje matemático, además de favorecer la componente emocional a nivel personal y social.",
+      "En cuanto a los recursos deben ser variados, para que permitan representaciones diversas de los conceptos y procedimientos matemáticos. Las herramientas tecnológicas como calculadoras, programas de geometría dinámica, hojas de cálculo, aplicaciones de representación de funciones, animaciones y vídeos educativos, tienen un papel importante en el aprendizaje. Los recursos tecnológicos facilitan la representación y, por tanto, la comprensión de los conceptos, permiten profundizar en el uso de las matemáticas para resolver problemas complejos al ahorrar tiempo y esfuerzo en cálculos rutinarios, y permiten conectar las matemáticas con la realidad mejorando así la motivación del alumnado. La importancia que se da en esta etapa al uso correcto del lenguaje y notación matemática lleva a valorar también el uso de recursos como artículos de prensa o libros de divulgación para fomentar el espíritu crítico.",
+      "El espacio debería ser flexible, de manera que puedan realizarse tareas en grupo e individuales y también los recursos y tiempos para poder atender a las necesidades educativas del alumnado. Las actividades y/o tareas que se lleven a cabo fomentarán el aprendizaje individual, entre iguales y la reflexión sobre los procesos de enseñanza aprendizaje, poniendo al alumno en el centro de su propio aprendizaje.",
+      "Orientaciones para la evaluación",
+      "Las orientaciones para la evaluación de la etapa vienen definidas en el anexo II.B. A partir de estas, se concretan las siguientes orientaciones para la evaluación de los aprendizajes del alumnado en la materia Matemáticas.",
+      "Los instrumentos de evaluación asociados serán variados y dotados de capacidad diagnóstica y de mejora. Prevalecerán los instrumentos que pertenezcan a técnicas de observación y a técnicas de análisis del desempeño del alumnado, que promuevan la valoración del proceso tanto o más que el resultado final de la actividad desarrollada en el aula, por encima de aquellos instrumentos vinculados a técnicas de rendimiento que únicamente valoren el producto final del aprendizaje.",
+      "La evaluación de las competencias específicas de matemáticas solo es posible si se hace en el marco de tareas, proyectos o trabajos de investigación en las que el alumnado ponga en juego habilidades de pensamiento matemático. El proceso de resolución de dichas tareas o pruebas debe ser recogido a partir de evidencias variadas a lo largo de todo el proceso de enseñanza-aprendizaje (pruebas orales o escritas, informes de investigación, observación, etc.).",
+      "Situaciones de aprendizaje",
+      "La conceptualización de las situaciones de aprendizaje, junto a las orientaciones generales para su diseño y puesta en práctica, se recogen en el anexo II.C.",
+      "Se plantean aquí, a modo de ejemplo, cuatro propuestas para el desarrollo de situaciones de aprendizaje en escenarios reales, no solo en el ámbito educativo, sino también en el personal, social y profesional.",
+      "En el ámbito educativo dentro del contexto cuidado del edificio y los materiales se puede realizar un problema de optimización para mejorar la iluminación del aula de clase, ampliando las ventanas y reorganizando la disposición de las mesas y la pizarra. Los alumnos elaborarán un pequeño informe con los planos, diseños y resultados calculados.",
+      "En el ámbito personal en el contexto de desarrollo de la autonomía y del autoconocimiento se propone analizar e interpretar la correlación entre dos variables: número de horas de estudio y número de aprobados. Así se puede reconocer la relación entre las variables, causa-efecto, para finalmente obtener conclusiones y valorar la posibilidad de realizar inferencias.",
+      "En el ámbito social en el contexto de estudios sociológicos, se pueden recoger datos e información de diferentes medios de comunicación sobre movimientos poblacionales, u otras situaciones sociales como desempleo o tasas de natalidad, y buscar la función que los modeliza para obtener conclusiones e interpretarlas desde un punto de vista matemático.",
+      "En el ámbito profesional, dentro de un contexto científico o tecnológico, se pueden recoger datos de laboratorio y buscar la función que pueda ajustarse a ellos, (por ejemplo: exponencial, polinómica, racional, trigonométrica) para estudiar sus propiedades y predecir resultados.",
+      "Aprendizaje interdisciplinar desde la materia",
+      "La interdisciplinariedad puede entenderse como una estrategia pedagógica que implica la interacción de varias disciplinas. El aprendizaje interdisciplinar proporciona al alumnado oportunidades para utilizar conocimientos y destrezas relacionadas con dos o más materias. A su vez, le permite aplicar capacidades en un contexto significativo, desarrollando su habilidad para pensar, razonar y transferir conocimientos, procedimientos y actitudes de una materia a otra.",
+      "Las matemáticas están conectadas con todas las materias del ámbito científico y tecnológico a través de todos los sentidos en los que se estructuran los contenidos. Es sencillo encontrar conexiones con Física, Química, Tecnología, Dibujo, Biología, Geología y por supuesto con otras materias como la Economía o la Psicología, a través de la resolución de ecuaciones, el estudio de modelos funcionales, el Álgebra Lineal, la Geometría o la Estadística.",
+      "El gran avance de las tecnologías de la información y la comunicación ha hecho que la matemática discreta se desarrolle en gran medida, estableciéndose conexiones entre las matemáticas y el pensamiento computacional de forma natural, y abriéndose continuamente nuevos campos de aplicación de las matemáticas para resolver problemas. Sin duda el manejo y la interpretación de grandes bases de datos está siendo un aporte de valor incalculable para todas las Ciencias.",
+      "Incluir un enfoque interdisciplinar en la enseñanza de las matemáticas ayuda a que el alumnado se sienta más motivado, alcanzando un aprendizaje más significativo y aumentando su comprensión de otras materias."
+    ]
+  },
+  "competenciasEspecificas": [
+    {
+      "id": "ce-1",
+      "codigoOficial": "1",
+      "enunciado": {
+        "es": "Modelizar y resolver problemas de la vida cotidiana y de la ciencia y la tecnología aplicando diferentes estrategias y formas de razonamiento para obtener posibles soluciones."
+      },
+      "descripcion": {
+        "es": [
+          "La modelización y la resolución de problemas constituyen un eje fundamental en el aprendizaje de las matemáticas, ya que son procesos centrales en la construcción del conocimiento matemático. Estos procesos aplicados en contextos diversos pueden motivar el aprendizaje y establecer unos cimientos cognitivos sólidos que permitan construir conceptos y experimentar las matemáticas como herramienta para describir, analizar y ampliar la comprensión de situaciones de la vida cotidiana o de la ciencia y la tecnología.",
+          "El desarrollo de esta competencia conlleva los procesos de formulación del problema; la sistematización en la búsqueda de datos u objetos relevantes y sus relaciones; su codificación al lenguaje matemático o a un lenguaje fácil de interpretar por un sistema informático; la creación de modelos abstractos de situaciones reales, y el uso de estrategias heurísticas de resolución, como la analogía con otros problemas, estimación, ensayo y error, resolverlo de manera inversa (ir hacia atrás) o la descomposición en problemas más sencillos, entre otras."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL2",
+        "STEM1",
+        "STEM2",
+        "STEM3",
+        "CD2",
+        "CD5",
+        "CPSAA4",
+        "CPSAA5",
+        "CE3"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          544,
+          545
+        ]
+      }
+    },
+    {
+      "id": "ce-2",
+      "codigoOficial": "2",
+      "enunciado": {
+        "es": "Verificar la validez de las posibles soluciones de un problema empleando el razonamiento y la argumentación para contrastar su idoneidad."
+      },
+      "descripcion": {
+        "es": [
+          "El análisis de las soluciones obtenidas en la resolución de un problema potencia la reflexión crítica, el razonamiento y la argumentación. La interpretación de las soluciones y conclusiones obtenidas, considerando, además de la validez matemática, diferentes perspectivas como la sostenibilidad, el consumo responsable, la equidad, la no discriminación o la igualdad de género, entre otras, ayuda a tomar decisiones razonadas y a evaluar las estrategias.",
+          "El desarrollo de esta competencia conlleva procesos reflexivos propios de la metacognición como la autoevaluación y la coevaluación, el uso eficaz de herramientas digitales, la verbalización o la descripción del proceso y la selección entre diferentes modos de comprobación de soluciones o de estrategias para validarlas y evaluar su alcance."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "STEM1",
+        "STEM2",
+        "CD3",
+        "CPSAA4",
+        "CC3",
+        "CE3"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          545
+        ]
+      }
+    },
+    {
+      "id": "ce-3",
+      "codigoOficial": "3",
+      "enunciado": {
+        "es": "Formular o investigar conjeturas o problemas, utilizando el razonamiento, la argumentación, la creatividad y el uso de herramientas tecnológicas, para generar nuevo conocimiento matemático."
+      },
+      "descripcion": {
+        "es": [
+          "La formulación de conjeturas y la generación de problemas de contenido matemático son dos componentes importantes y significativos del currículo de Matemáticas y están consideradas una parte esencial del quehacer matemático. Probar o refutar conjeturas con contenido matemático sobre una situación planteada o sobre un problema ya resuelto implica plantear nuevas preguntas, así como la reformulación del problema durante el proceso de investigación.",
+          "Cuando el alumnado genera problemas o realiza preguntas, mejora el razonamiento y la reflexión al tiempo que construye su propio conocimiento, lo que se traduce en un alto nivel de compromiso y curiosidad, así como de entusiasmo hacia el proceso de aprendizaje de las matemáticas.",
+          "El desarrollo de esta competencia puede fomentar un pensamiento más diverso y flexible, mejorar la destreza para resolver problemas en distintos contextos y establecer puentes entre situaciones concretas y las abstracciones matemáticas"
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL1",
+        "STEM1",
+        "STEM2",
+        "CD1",
+        "CD2",
+        "CD3",
+        "CD5",
+        "CE3"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          545
+        ]
+      }
+    },
+    {
+      "id": "ce-4",
+      "codigoOficial": "4",
+      "enunciado": {
+        "es": "Utilizar el pensamiento computacional de forma eficaz, modificando, creando y generalizando algoritmos que resuelvan problemas mediante el uso de las matemáticas, para modelizar y resolver situaciones de la vida cotidiana y del ámbito de la ciencia y la tecnología."
+      },
+      "descripcion": {
+        "es": [
+          "El pensamiento computacional entronca directamente con la resolución de problemas y el planteamiento de procedimientos algorítmicos. Con el objetivo de llegar a una solución del problema que pueda ser ejecutada por un sistema informático, será necesario utilizar la abstracción para identificar los aspectos más relevantes y descomponer el problema en tareas más simples que se puedan codificar en un lenguaje apropiado. Asimismo, los procesos del pensamiento computacional pueden culminar con la generalización. Llevar el pensamiento computacional a la vida diaria y al ámbito de la ciencia y la tecnología supone relacionar las necesidades de modelado y simulación con las posibilidades de su tratamiento informatizado.",
+          "El desarrollo de esta competencia conlleva la creación de modelos abstractos de situaciones cotidianas y del ámbito de la ciencia y la tecnología, su automatización y la codificación en un lenguaje fácil de interpretar de forma automática."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "STEM1",
+        "STEM2",
+        "STEM3",
+        "CD2",
+        "CD3",
+        "CD5",
+        "CE3"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          545,
+          546
+        ]
+      }
+    },
+    {
+      "id": "ce-5",
+      "codigoOficial": "5",
+      "enunciado": {
+        "es": "Establecer, investigar y utilizar conexiones entre las diferentes ideas matemáticas estableciendo vínculos entre conceptos, procedimientos, argumentos y modelos para dar significado y estructurar el aprendizaje matemático."
+      },
+      "descripcion": {
+        "es": [
+          "Establecer conexiones entre las diferentes ideas matemáticas proporciona una comprensión más profunda de cómo varios enfoques de un mismo problema pueden producir resultados equivalentes. El alumnado puede utilizar ideas procedentes de un contexto para probar o refutar conjeturas generadas en otro contexto diferente, y, al conectar las ideas matemáticas, puede desarrollar una mayor comprensión de los conceptos, procedimientos y argumentos. Percibir las matemáticas como un todo implica estudiar sus conexiones internas y reflexionar sobre ellas, tanto las existentes entre los bloques de contenidos como entre las matemáticas de un mismo o distintos niveles, o las de diferentes etapas educativas.",
+          "El desarrollo de esta competencia conlleva enlazar las nuevas ideas matemáticas con ideas previas, reconocer y utilizar las conexiones entre ellas en la resolución de problemas y comprender cómo unas ideas se construyen sobre otras para formar un todo integrado."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "STEM1",
+        "STEM3",
+        "CD2",
+        "CD3",
+        "CCEC1"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          546
+        ]
+      }
+    },
+    {
+      "id": "ce-6",
+      "codigoOficial": "6",
+      "enunciado": {
+        "es": "Descubrir los vínculos de las Matemáticas con otras áreas de conocimiento y profundizar en sus conexiones, interrelacionando conceptos y procedimientos, para modelizar, resolver problemas y desarrollar la capacidad crítica, creativa e innovadora en situaciones diversas."
+      },
+      "descripcion": {
+        "es": [
+          "Observar relaciones y establecer conexiones matemáticas es un aspecto clave del quehacer matemático. La profundización en los conocimientos matemáticos y en la destreza para utilizar un amplio conjunto de representaciones, así como en el establecimiento de conexiones entre las matemáticas y otras áreas de conocimiento, especialmente con las ciencias y la tecnología confieren al alumnado un gran potencial para resolver problemas en situaciones diversas.",
+          "Estas conexiones también deberían ampliarse a las actitudes propias del quehacer matemático de forma que estas puedan ser transferidas a otras materias y contextos. En esta competencia juega un papel relevante la aplicación de las herramientas tecnológicas en el descubrimiento de nuevas conexiones.",
+          "El desarrollo de esta competencia conlleva el establecimiento de conexiones entre ideas, conceptos y procedimientos matemáticos, otras áreas de conocimiento y la vida real. Asimismo, implica el uso de herramientas tecnológicas y su aplicación en la resolución de problemas en situaciones diversas, valorando la contribución de las matemáticas a la resolución de los grandes retos y objetivos ecosociales, tanto a lo largo de la historia como en la actualidad."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "STEM1",
+        "STEM2",
+        "CD2",
+        "CPSAA5",
+        "CC4",
+        "CE2",
+        "CE3",
+        "CCEC1"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          546
+        ]
+      }
+    },
+    {
+      "id": "ce-7",
+      "codigoOficial": "7",
+      "enunciado": {
+        "es": "Representar conceptos, procedimientos e información matemáticos seleccionando diferentes tecnologías, para visualizar ideas y estructurar razonamientos matemáticos."
+      },
+      "descripcion": {
+        "es": [
+          "Las representaciones de conceptos, procedimientos e información matemática facilitan el razonamiento y la demostración, se utilizan para visualizar ideas matemáticas, examinar relaciones y contrastar la validez de las respuestas, y se encuentran en el centro de la comunicación matemática.",
+          "El desarrollo de esta competencia conlleva el aprendizaje de nuevas formas de representación matemática y la mejora del conocimiento sobre su utilización, recalcando las maneras en que representaciones distintas de los mismos objetos pueden transmitir diferentes informaciones y mostrando la importancia de seleccionar representaciones adecuadas a cada tarea."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL1",
+        "STEM3",
+        "CD1",
+        "CD2",
+        "CD5",
+        "CE3",
+        "CCEC4.1",
+        "CCEC4.2"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          547
+        ]
+      }
+    },
+    {
+      "id": "ce-8",
+      "codigoOficial": "8",
+      "enunciado": {
+        "es": "Comunicar las ideas matemáticas, de forma individual y colectiva, empleando el soporte, la terminología y el rigor apropiados, para organizar y consolidar el pensamiento matemático."
+      },
+      "descripcion": {
+        "es": [
+          "En la sociedad de la información se hace cada día más patente la necesidad de una comunicación clara y veraz, tanto oralmente como por escrito. Interactuar con otros ofrece la posibilidad de intercambiar ideas y reflexionar sobre ellas, colaborar, cooperar, generar y afianzar nuevos conocimientos convirtiendo la comunicación en un elemento indispensable en el aprendizaje de las matemáticas.",
+          "El desarrollo de esta competencia conlleva expresar públicamente hechos, ideas, conceptos y procedimientos complejos verbal, analítica y gráficamente, de forma veraz y precisa, utilizando la terminología matemática adecuada, con el fin de dar significado y permanencia a los aprendizajes"
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL1",
+        "CCL3",
+        "CP1",
+        "STEM2",
+        "STEM4",
+        "CD3",
+        "CCEC3.2"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          547
+        ]
+      }
+    },
+    {
+      "id": "ce-9",
+      "codigoOficial": "9",
+      "enunciado": {
+        "es": "Utilizar destrezas personales y sociales, identificando y gestionando las propias emociones, respetando las de los demás y organizando activamente el trabajo en equipos heterogéneos, aprendiendo del error como parte del proceso de aprendizaje y afrontando situaciones de incertidumbre, para perseverar en la consecución de objetivos en el aprendizaje de las matemáticas."
+      },
+      "descripcion": {
+        "es": [
+          "La resolución de problemas o de retos más globales en los que intervienen las matemáticas representa a menudo un desafío que involucra multitud de emociones que conviene gestionar correctamente. Las destrezas socioafectivas dentro del aprendizaje de las matemáticas fomentan el bienestar del alumnado, la regulación emocional y el interés por su estudio.",
+          "Por otro lado, trabajar los valores de respeto, igualdad o resolución pacífica de conflictos, al tiempo que se superan retos matemáticos de forma individual o en equipo, permite mejorar la autoconfianza y normalizar situaciones de convivencia en igualdad, creando relaciones y entornos de trabajo saludables. Asimismo, fomenta la ruptura de estereotipos e ideas preconcebidas sobre las matemáticas asociadas a cuestiones individuales, como por ejemplo las relacionadas con el género o con la existencia de una aptitud innata para las matemáticas.",
+          "El desarrollo de esta competencia conlleva identificar y gestionar las propias emociones en el proceso de aprendizaje de las matemáticas, reconocer las fuentes de estrés, ser perseverante en la consecución de los objetivos, pensar de forma crítica y creativa, crear resiliencia y mantener una actitud proactiva ante nuevos retos matemáticos. Asimismo, implica mostrar empatía por las y los demás, establecer y mantener relaciones positivas, ejercitar la escucha activa y la comunicación asertiva en el trabajo en equipo y tomar decisiones responsables."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CP3",
+        "STEM5",
+        "CPSAA1.1",
+        "CPSAA1.2",
+        "CPSAA3.1",
+        "CPSAA3.2",
+        "CC2",
+        "CC3",
+        "CE2"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          547,
+          548
+        ]
+      }
+    }
+  ],
+  "desarrollos": [
+    {
+      "curso": 1,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-1-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Manejar algunas estrategias y herramientas, incluidas las digitales, en la modelización y resolución de problemas de la vida cotidiana y de la ciencia y la tecnología, evaluando su eficiencia en cada caso."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL2",
+            "STEM1",
+            "STEM3",
+            "CD2",
+            "CPSAA4",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              548
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Obtener todas las posibles soluciones matemáticas de problemas de la vida cotidiana y de la ciencia y la tecnología, describiendo el procedimiento utilizado."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL2",
+            "STEM2",
+            "CPSAA4",
+            "CPSAA5",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              548
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Comprobar la validez matemática de las posibles soluciones de un problema utilizando el razonamiento y la argumentación."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM2",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              548
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-2",
+          "codigoOficial": "2.2",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Seleccionar la solución más adecuada de un problema en función del contexto (de sostenibilidad, de consumo responsable, equidad...) usando el razonamiento y la argumentación."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM2",
+            "CD3",
+            "CPSAA4",
+            "CC3",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              548
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Adquirir nuevo conocimiento matemático a partir de la formulación de conjeturas y problemas de forma guiada."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM1",
+            "STEM2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              548
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-2",
+          "codigoOficial": "3.2",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Emplear herramientas tecnológicas adecuadas en la formulación o investigación de conjeturas o problemas."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM2",
+            "CD1",
+            "CD2",
+            "CD3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              548
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-1",
+          "codigoOficial": "4.1",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Interpretar, modelizar y resolver situaciones problematizadas de la vida cotidiana y de la ciencia y la tecnología, utilizando el pensamiento computacional, modificando y creando algoritmos."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM2",
+            "CD2",
+            "CD3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              548
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-1",
+          "codigoOficial": "5.1",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Manifestar una visión matemática integrada, investigando y conectando las diferentes ideas matemáticas."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM3",
+            "CD2",
+            "CD3",
+            "CCEC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              548
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-2",
+          "codigoOficial": "5.2",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Resolver problemas en contextos matemáticos estableciendo y aplicando conexiones entre las diferentes ideas matemáticas."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM3",
+            "CD2",
+            "CD3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              548
+            ]
+          }
+        },
+        {
+          "id": "cri-1-6-1",
+          "codigoOficial": "6.1",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Resolver problemas en situaciones diversas, utilizando procesos matemáticos, estableciendo y aplicando conexiones entre el mundo real, otras áreas de conocimiento y las matemáticas."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM2",
+            "CD2",
+            "CPSAA5",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              548
+            ]
+          }
+        },
+        {
+          "id": "cri-1-6-2",
+          "codigoOficial": "6.2",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Analizar la aportación de las matemáticas al progreso de la humanidad, reflexionando sobre su contribución en la propuesta de soluciones a situaciones complejas y a los retos científicos y tecnológicos que se plantean en la sociedad."
+          },
+          "descriptoresOperativosRefs": [
+            "CC4",
+            "CE2",
+            "CCEC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              548
+            ]
+          }
+        },
+        {
+          "id": "cri-1-7-1",
+          "codigoOficial": "7.1",
+          "competenciaEspecificaRef": "ce-7",
+          "texto": {
+            "es": "Representar ideas matemáticas, estructurando diferentes razonamientos matemáticos y seleccionando las tecnologías más adecuadas."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM3",
+            "CD1",
+            "CD2",
+            "CD5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              549
+            ]
+          }
+        },
+        {
+          "id": "cri-1-7-2",
+          "codigoOficial": "7.2",
+          "competenciaEspecificaRef": "ce-7",
+          "texto": {
+            "es": "Seleccionar y utilizar diversas formas de representación, valorando su utilidad para compartir información."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM3",
+            "CD2",
+            "CD5",
+            "CE3",
+            "CCEC4.1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              549
+            ]
+          }
+        },
+        {
+          "id": "cri-1-8-1",
+          "codigoOficial": "8.1",
+          "competenciaEspecificaRef": "ce-8",
+          "texto": {
+            "es": "Mostrar organización al comunicar las ideas matemáticas empleando el soporte, la terminología y el rigor apropiados."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL3",
+            "CP1",
+            "STEM2",
+            "STEM4",
+            "CD3",
+            "CCEC3.2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              549
+            ]
+          }
+        },
+        {
+          "id": "cri-1-8-2",
+          "codigoOficial": "8.2",
+          "competenciaEspecificaRef": "ce-8",
+          "texto": {
+            "es": "Reconocer y emplear el lenguaje matemático en diferentes contextos, comunicando la información con precisión y rigor."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CP1",
+            "STEM2",
+            "STEM4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              549
+            ]
+          }
+        },
+        {
+          "id": "cri-1-9-1",
+          "codigoOficial": "9.1",
+          "competenciaEspecificaRef": "ce-9",
+          "texto": {
+            "es": "Afrontar las situaciones de incertidumbre, identificando y gestionando emociones y aceptando y aprendiendo del error como parte del proceso de aprendizaje de las matemáticas."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM5",
+            "CPSAA1.1",
+            "CPSAA1.2",
+            "CC2",
+            "CE2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              549
+            ]
+          }
+        },
+        {
+          "id": "cri-1-9-2",
+          "codigoOficial": "9.2",
+          "competenciaEspecificaRef": "ce-9",
+          "texto": {
+            "es": "Mostrar una actitud positiva y perseverante, aceptando y aprendiendo de la crítica razonada al hacer frente a las diferentes situaciones de aprendizaje de las matemáticas."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM5",
+            "CPSAA1.1",
+            "CPSAA1.2",
+            "CPSAA3.1",
+            "CE2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              549
+            ]
+          }
+        },
+        {
+          "id": "cri-1-9-3",
+          "codigoOficial": "9.3",
+          "competenciaEspecificaRef": "ce-9",
+          "texto": {
+            "es": "Participar en tareas matemáticas de forma activa en equipos heterogéneos, respetando las emociones y experiencias de los demás, escuchando su razonamiento, identificando las habilidades sociales más propicias y fomentando el bienestar grupal y las relaciones saludables."
+          },
+          "descriptoresOperativosRefs": [
+            "CP3",
+            "STEM5",
+            "CPSAA3.1",
+            "CPSAA3.2",
+            "CC2",
+            "CC3",
+            "CE2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              549
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "es": "Sentido numérico"
+          },
+          "apartados": [
+            {
+              "codigo": "1",
+              "nombre": {
+                "es": "Sentido de las operaciones"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.A.1.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Adición y producto escalar de vectores: propiedades y representaciones."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      549
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.A.1.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Estrategias para operar con números reales, complejos y vectores: cálculo mental o escrito en los casos sencillos y con herramientas tecnológicas en los casos más complicados."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      549
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.A.1.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Desarrollo de la comprensión de la combinatoria como técnica de conteo."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      549
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.A.1.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Logaritmos: comprensión y utilización para simplificar y resolver problemas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      549
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "2",
+              "nombre": {
+                "es": "Relaciones"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.A.2.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Los números complejos como soluciones de ecuaciones polinómicas que carecen de raíces reales."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      549
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.A.2.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Conjunto de vectores: estructura, comprensión y propiedades."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      549
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.A.2.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Historia de la incorporación de los diferentes conjuntos numéricos hasta llegar a los complejos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      549
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "es": "Sentido de la medida"
+          },
+          "apartados": [
+            {
+              "codigo": "1",
+              "nombre": {
+                "es": "Medición"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.B.1.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Trigonometría: Relación entre razones trigonométricas. Resolución de triángulos. Teoremas del seno, coseno."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      549
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.B.1.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Cálculo de longitudes y medidas angulares en el plano euclídeo."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      549
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.B.1.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "La probabilidad como medida de la incertidumbre asociada a fenómenos aleatorios."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "2",
+              "nombre": {
+                "es": "Cambio"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.B.2.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Límites: estimación y cálculo a partir de una tabla, un gráfico o una expresión algebraica."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.B.2.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Continuidad de funciones: aplicación de límites en el estudio de la continuidad."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.B.2.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Derivada de una función: definición a partir del estudio del cambio en diferentes contextos. Interpretación geométrica."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.B.2.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Cálculo de derivadas elementales."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.B.2.05",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Resolución de problemas de optimización en situaciones sencillas: aplicación de la derivada."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "codigo": "C",
+          "nombre": {
+            "es": "Sentido espacial"
+          },
+          "apartados": [
+            {
+              "codigo": "1",
+              "nombre": {
+                "es": "Formas geométricas de dos dimensiones"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.C.1.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Objetos geométricos de dos dimensiones (vectores, rectas, lugares geométricos): análisis de las propiedades y determinación de sus atributos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.C.1.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Resolución de problemas relativos a objetos geométricos en el plano representados con coordenadas cartesianas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "2",
+              "nombre": {
+                "es": "Localización y sistemas de representación"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.C.2.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Relaciones de objetos geométricos en el plano: representación y exploración con ayuda de herramientas digitales o manuales."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.C.2.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Expresiones algebraicas de objetos geométricos: selección de la más adecuada en función de la situación a resolver."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "3",
+              "nombre": {
+                "es": "Visualización, razonamiento y modelización geométrica"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.C.3.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Representación de objetos geométricos en el plano mediante herramientas digitales o manuales."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.C.3.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Modelos matemáticos (geométricos, algebraicos, grafos...) en la resolución de problemas en el plano. Conexiones con otras disciplinas y áreas de interés."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.C.3.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Conjeturas geométricas en el plano: validación por medio de la deducción y la demostración de teoremas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.C.3.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Modelización de la posición y el movimiento de un objeto en el plano mediante vectores."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "codigo": "D",
+          "nombre": {
+            "es": "Sentido algebraico"
+          },
+          "apartados": [
+            {
+              "codigo": "1",
+              "nombre": {
+                "es": "Patrones"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.D.1.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Generalización de patrones en situaciones sencillas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "2",
+              "nombre": {
+                "es": "Modelo matemático"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.D.2.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "- Relaciones cuantitativas en situaciones sencillas: estrategias de identificación y determinación de la clase o clases de funciones que pueden modelizarlas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.D.2.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Ecuaciones, inecuaciones y sistemas: modelización de situaciones en diversos contextos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "3",
+              "nombre": {
+                "es": "Igualdad y desigualdad"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.D.3.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Resolución de ecuaciones (incluyendo polinómicas, con radicales, racionales sencillas, exponenciales y logarítmicas), inecuaciones (polinómicas y racionales sencillas), sistemas de ecuaciones no lineales y sistemas de inecuaciones lineales en diferentes contextos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      550,
+                      551
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.D.3.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Resolución de sistemas de ecuaciones lineales con tres incógnitas mediante el método de Gauss."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      551
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "4",
+              "nombre": {
+                "es": "Relaciones y funciones"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.D.4.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Análisis, representación gráfica e interpretación de relaciones mediante herramientas tecnológicas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      551
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.D.4.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Propiedades de las distintas clases de funciones, incluyendo, polinómicas, exponenciales, racionales sencillas, irracionales sencillas, logarítmicas, trigonométricas y a trozos: comprensión y comparación."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      551
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.D.4.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Operaciones con funciones. Composición de funciones. Función inversa. Relación entre la gráfica de una función y la de su inversa."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      551
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.D.4.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Álgebra simbólica en la representación y explicación de relaciones matemáticas de la ciencia y la tecnología."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      551
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "5",
+              "nombre": {
+                "es": "Pensamiento computacional"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.D.5.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Formulación, resolución y análisis de problemas de la vida cotidiana y de la ciencia y la tecnología utilizando herramientas o programas adecuados."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      551
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.D.5.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Comparación de algoritmos alternativos para el mismo problema mediante el razonamiento lógico."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      551
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "codigo": "E",
+          "nombre": {
+            "es": "Sentido estocástico"
+          },
+          "apartados": [
+            {
+              "codigo": "1",
+              "nombre": {
+                "es": "Organización y análisis de datos"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.E.1.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Organización de los datos procedentes de variables bidimensionales: distribución conjunta y distribuciones marginales y condicionadas. Análisis de la dependencia estadística."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      551
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.E.1.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Estudio de la relación entre dos variables mediante la regresión lineal y cuadrática: valoración gráfica de la pertinencia del ajuste. Diferencia entre correlación y causalidad."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      551
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.E.1.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Coeficientes de correlación lineal y de determinación: cuantificación de la relación lineal, predicción y valoración de su fiabilidad en contextos científicos y tecnológicos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      551
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.E.1.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Calculadora, hoja de cálculo o software específico en el análisis de datos estadísticos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      551
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "2",
+              "nombre": {
+                "es": "Incertidumbre"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.E.2.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Estimación de la probabilidad a partir del concepto de frecuencia relativa."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      551
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.E.2.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Cálculo de probabilidades en experimentos simples: la regla de Laplace en situaciones de equiprobabilidad y en combinación con diferentes técnicas de recuento."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      551
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.E.2.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Probabilidad condicionada e independencia entre sucesos aleatorios. Diagramas de árbol y tablas de contingencia. Teorema de la probabilidad total."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      551
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "3",
+              "nombre": {
+                "es": "Inferencia"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.E.3.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Análisis de muestras unidimensionales y bidimensionales con herramientas tecnológicas y manuales con el fin de emitir juicios y tomar decisiones."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      551
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "codigo": "F",
+          "nombre": {
+            "es": "Sentido socioafectivo"
+          },
+          "apartados": [
+            {
+              "codigo": "1",
+              "nombre": {
+                "es": "Creencias, actitudes y emociones"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.F.1.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Destrezas de autoconciencia encaminadas a reconocer emociones propias, afrontando eventuales situaciones de estrés y ansiedad en el aprendizaje de las matemáticas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      552
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.F.1.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Tratamiento del error, individual y colectivo como elemento movilizador de saberes previos adquiridos y generador de oportunidades de aprendizaje en el aula de matemáticas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      552
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "2",
+              "nombre": {
+                "es": "Trabajo en equipo y toma de decisiones"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.F.2.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Reconocimiento y aceptación de diversos planteamientos en la resolución de problemas y tareas matemáticas, transformando los enfoques de los demás en nuevas y mejoradas estrategias propias, mostrando empatía y respeto en el proceso."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      552
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.F.2.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Técnicas y estrategias de trabajo en equipo para la resolución de problemas y tareas matemáticas, en equipos heterogéneos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      552
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "3",
+              "nombre": {
+                "es": "Inclusión, respeto y diversidad"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.1.F.3.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Destrezas para desarrollar una comunicación efectiva: la escucha activa, la formulación de preguntas o solicitud y prestación de ayuda cuando sea necesario."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      552
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.1.F.3.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Valoración de la contribución de las matemáticas y el papel de matemáticos y matemáticas a lo largo de la historia en el avance de la ciencia y la tecnología."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      552
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "curso": 2,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-2-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Manejar diferentes estrategias y herramientas, incluidas las digitales, que modelizan y resuelven problemas de la vida cotidiana y de la ciencia y la tecnología, seleccionando las más adecuadas según su eficiencia."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL2",
+            "STEM1",
+            "STEM3",
+            "CD2",
+            "CPSAA4",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              552
+            ]
+          }
+        },
+        {
+          "id": "cri-2-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Obtener todas las posibles soluciones matemáticas de problemas de la vida cotidiana y de la ciencia y la tecnología, describiendo y justificando el procedimiento utilizado."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL2",
+            "STEM2",
+            "CD5",
+            "CPSAA4",
+            "CPSAA5",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              552
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Demostrar la validez matemática de las posibles soluciones de un problema, utilizando el razonamiento y la argumentación."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM2",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              552
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-2",
+          "codigoOficial": "2.2",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Seleccionar y justificar la solución más adecuada de un problema en función del contexto (de sostenibilidad, de consumo responsable, equidad...) usando el razonamiento y la argumentación."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM2",
+            "CD3",
+            "CPSAA4",
+            "CC3",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              552
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Adquirir nuevo conocimiento matemático mediante la formulación, razonamiento y justificación de conjeturas y problemas de forma autónoma."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM1",
+            "STEM2",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              552
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-2",
+          "codigoOficial": "3.2",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Integrar el uso de herramientas tecnológicas en la formulación o investigación de conjeturas y problemas."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM2",
+            "CD1",
+            "CD2",
+            "CD3",
+            "CD5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              552
+            ]
+          }
+        },
+        {
+          "id": "cri-2-4-1",
+          "codigoOficial": "4.1",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Interpretar, modelizar y resolver situaciones problematizadas de la vida cotidiana y de la ciencia y la tecnología, utilizando el pensamiento computacional, modificando, creando y generalizando algoritmos."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM2",
+            "STEM3",
+            "CD2",
+            "CD3",
+            "CD5",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              553
+            ]
+          }
+        },
+        {
+          "id": "cri-2-5-1",
+          "codigoOficial": "5.1",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Demostrar una visión matemática integrada, investigando y conectando las diferentes ideas matemáticas."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM3",
+            "CD2",
+            "CD3",
+            "CCEC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              553
+            ]
+          }
+        },
+        {
+          "id": "cri-2-5-2",
+          "codigoOficial": "5.2",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Resolver problemas en contextos matemáticos estableciendo, aplicando y explicando conexiones entre las diferentes ideas matemáticas realizando los procesos necesarios."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM3",
+            "CD2",
+            "CD3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              553
+            ]
+          }
+        },
+        {
+          "id": "cri-2-6-1",
+          "codigoOficial": "6.1",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Resolver problemas en situaciones diversas, utilizando procesos matemáticos, reflexionando, estableciendo y aplicando conexiones entre el mundo real, otras áreas de conocimiento y las matemáticas."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM2",
+            "CD2",
+            "CPSAA5",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              553
+            ]
+          }
+        },
+        {
+          "id": "cri-2-6-2",
+          "codigoOficial": "6.2",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Analizar la aportación de las matemáticas al progreso de la humanidad valorando su contribución en la propuesta de soluciones a situaciones complejas y a los retos científicos y tecnológicos que se plantean en la sociedad."
+          },
+          "descriptoresOperativosRefs": [
+            "CC4",
+            "CE2",
+            "CCEC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              553
+            ]
+          }
+        },
+        {
+          "id": "cri-2-7-1",
+          "codigoOficial": "7.1",
+          "competenciaEspecificaRef": "ce-7",
+          "texto": {
+            "es": "Representar y visualizar ideas matemáticas, estructurando diferentes razonamientos matemáticos, seleccionando y valorando las tecnologías más adecuadas."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM3",
+            "CD1",
+            "CD2",
+            "CD5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              553
+            ]
+          }
+        },
+        {
+          "id": "cri-2-7-2",
+          "codigoOficial": "7.2",
+          "competenciaEspecificaRef": "ce-7",
+          "texto": {
+            "es": "Seleccionar y utilizar diversas formas de representación, valorando y justificando su utilidad para compartir información."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM3",
+            "CD2",
+            "CD5",
+            "CE3",
+            "CCEC4.1",
+            "CCEC4.2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              553
+            ]
+          }
+        },
+        {
+          "id": "cri-2-8-1",
+          "codigoOficial": "8.1",
+          "competenciaEspecificaRef": "ce-8",
+          "texto": {
+            "es": "Mostrar organización al comunicar las ideas y razonamientos matemáticos, empleando el soporte, la terminología y el rigor apropiados."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL3",
+            "CP1",
+            "STEM2",
+            "STEM4",
+            "CD3",
+            "CCEC3.2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              553
+            ]
+          }
+        },
+        {
+          "id": "cri-2-8-2",
+          "codigoOficial": "8.2",
+          "competenciaEspecificaRef": "ce-8",
+          "texto": {
+            "es": "Reconocer, emplear y dominar el lenguaje y notación matemática en diferentes contextos, comunicando la información con precisión y rigor."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CP1",
+            "STEM2",
+            "STEM4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              553
+            ]
+          }
+        },
+        {
+          "id": "cri-2-9-1",
+          "codigoOficial": "9.1",
+          "competenciaEspecificaRef": "ce-9",
+          "texto": {
+            "es": "Afrontar las situaciones de incertidumbre y tomar decisiones evaluando distintas opciones, identificando y gestionando emociones, y aceptando y aprendiendo del error como parte del proceso de aprendizaje de las matemáticas."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM5",
+            "CPSAA1.1",
+            "CPSAA1.2",
+            "CC2",
+            "CE2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              553
+            ]
+          }
+        },
+        {
+          "id": "cri-2-9-2",
+          "codigoOficial": "9.2",
+          "competenciaEspecificaRef": "ce-9",
+          "texto": {
+            "es": "Mostrar y transmitir una actitud positiva y perseverante, aceptando y aprendiendo de la crítica razonada al hacer frente a las diferentes situaciones de aprendizaje de las matemáticas."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM5",
+            "CPSAA1.1",
+            "CPSAA1.2",
+            "CPSAA3.1",
+            "CE2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              553
+            ]
+          }
+        },
+        {
+          "id": "cri-2-9-3",
+          "codigoOficial": "9.3",
+          "competenciaEspecificaRef": "ce-9",
+          "texto": {
+            "es": "Trabajar en tareas matemáticas de forma activa en equipos heterogéneos, respetando las emociones y experiencias de los demás. escuchando su razonamiento, aplicando las habilidades sociales más propicias y fomentando el bienestar grupal y las relaciones saludables."
+          },
+          "descriptoresOperativosRefs": [
+            "CP3",
+            "STEM5",
+            "CPSAA1.2",
+            "CPSAA3.1",
+            "CPSAA3.2",
+            "CC2",
+            "CC3",
+            "CE2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              553
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "es": "Sentido numérico"
+          },
+          "apartados": [
+            {
+              "codigo": "1",
+              "nombre": {
+                "es": "Sentido de las operaciones"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.2.A.1.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Adición y producto de vectores y matrices: interpretación, comprensión y uso adecuado de las propiedades."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      554
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.A.1.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Inversa de una matriz."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      554
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.A.1.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Cálculo de determinantes: interpretación, comprensión y uso adecuado de sus propiedades."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      554
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.A.1.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Estrategias para operar con números reales, vectores y matrices: cálculo mental o escrito en los casos sencillos (como máximo orden 4) y con herramientas tecnológicas en los casos más complicados."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      554
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "2",
+              "nombre": {
+                "es": "Relaciones"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.2.A.2.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Conjuntos de vectores y matrices: estructura, comprensión y propiedades."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      554
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "es": "Sentido de la medida"
+          },
+          "apartados": [
+            {
+              "codigo": "1",
+              "nombre": {
+                "es": "Medición"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.2.B.1.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Cálculo de longitudes y medidas angulares en coordenadas cartesianas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      554
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.B.1.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Resolución de problemas que impliquen medidas de longitud, superficie o volumen en un sistema de coordenadas cartesianas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      554
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.B.1.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Interpretación de la integral definida como el área bajo una curva."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      554
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.B.1.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Cálculo de áreas bajo una curva: técnicas elementales para el cálculo de primitivas. Integración por partes, cambio de variable en casos sencillos y racionales con raíces reales simples."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      554
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.B.1.05",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Técnicas para la aplicación del concepto de integral a la resolución de problemas que impliquen cálculo de superficies planas o volúmenes de revolución."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      554
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.B.1.06",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "La probabilidad como medida de la incertidumbre asociada a fenómenos aleatorios: interpretación subjetiva, clásica y frecuentista."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      554
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "2",
+              "nombre": {
+                "es": "Cambio"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.2.B.2.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Derivadas: interpretación y aplicación al cálculo de límites. Regla de L´Hôpital."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      554
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.B.2.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Aplicación de los conceptos de límite, continuidad y derivabilidad a la representación y al estudio de situaciones susceptibles de ser modelizadas mediante funciones. Teorema de Bolzano. Teorema de Rolle."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      554
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.B.2.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "La derivada como razón de cambio en la resolución de problemas de optimización en contextos diversos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      554
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.B.2.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Cálculo de la ecuación de la recta tangente y la recta normal."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      554
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "codigo": "C",
+          "nombre": {
+            "es": "Sentido espacial"
+          },
+          "apartados": [
+            {
+              "codigo": "1",
+              "nombre": {
+                "es": "Formas geométricas de dos y tres dimensiones"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.2.C.1.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Objetos geométricos de tres dimensiones (vectores, rectas, planos): análisis de las propiedades y determinación de sus atributos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      554
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.C.1.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Resolución de problemas relativos a objetos geométricos en el espacio representados con coordenadas cartesianas, incluyendo posiciones relativas, incidencia, paralelismo y perpendicularidad entre rectas y planos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      554
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "2",
+              "nombre": {
+                "es": "Localización y sistemas de representación"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.2.C.2.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Relaciones de objetos geométricos en el espacio: representación y exploración con ayuda de herramientas digitales."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.C.2.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Expresiones algebraicas de los objetos geométricos en el espacio: selección de la más adecuada en función de la situación a resolver."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "3",
+              "nombre": {
+                "es": "Visualización, razonamiento y modelización geométrica"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.2.C.3.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Representación de objetos geométricos en el espacio mediante herramientas digitales o físicas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.C.3.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Modelos matemáticos (geométricos, algebraicos, ...) para resolver problemas en el espacio. Conexiones con otras disciplinas y áreas de interés."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.C.3.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Conjeturas geométricas en el espacio: validación por medio de la deducción y la demostración de teoremas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.C.3.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Modelización de la posición y el movimiento de un objeto en el espacio utilizando vectores."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "codigo": "D",
+          "nombre": {
+            "es": "Sentido algebraico"
+          },
+          "apartados": [
+            {
+              "codigo": "1",
+              "nombre": {
+                "es": "Patrones"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.2.D.1.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Generalización de patrones en situaciones diversas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "2",
+              "nombre": {
+                "es": "Modelo matemático"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.2.D.2.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Relaciones cuantitativas en situaciones complejas: estrategias de identificación y determinación de la clase o clases de funciones que pueden modelizarlas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.D.2.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Sistemas de ecuaciones: modelización de situaciones en diversos contextos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.D.2.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Técnicas y uso de matrices para, al menos, modelizar situaciones en las que aparezcan sistemas de ecuaciones lineales o grafos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "3",
+              "nombre": {
+                "es": "Igualdad y desigualdad"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.2.D.3.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Formas equivalentes de expresiones algebraicas en la resolución de sistemas de ecuaciones e inecuaciones, mediante cálculo mental, algoritmos de lápiz y papel, y con herramientas digitales."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.D.3.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Estudio de la compatibilidad de los sistemas lineales (Teorema de Rouché-Fröbenius)."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.D.3.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Resolución de sistemas de ecuaciones lineales con tres incógnitas y un parámetro a lo sumo, en diferentes contextos y con métodos diversos (Cramer, Gauss)."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.D.3.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Resolución de ecuaciones y sistemas matriciales."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "4",
+              "nombre": {
+                "es": "Relaciones y funciones"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.2.D.4.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Representación análisis e interpretación de funciones con apoyo de herramientas digitales."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.D.4.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Propiedades de las distintas clases de funciones: identificación a partir de la gráfica, interpretación y comprensión."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.D.4.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Utilización de las herramientas del cálculo algebraico y diferencial en la determinación precisa de las propiedades funcionales."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.D.4.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Comparación de las propiedades de las distintas clases de funciones."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      555
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "5",
+              "nombre": {
+                "es": "Pensamiento computacional"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.2.D.5.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Formulación, resolución y análisis de problemas de la vida cotidiana y de la ciencia y la tecnología empleando las herramientas o los programas más adecuados."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      556
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.D.5.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Análisis algorítmico de las propiedades de las operaciones con matrices, los determinantes y la resolución de sistemas de ecuaciones lineales."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      556
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "codigo": "E",
+          "nombre": {
+            "es": "Sentido estocástico"
+          },
+          "apartados": [
+            {
+              "codigo": "1",
+              "nombre": {
+                "es": "Incertidumbre"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.2.E.1.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Cálculo de probabilidades en experimentos compuestos. Probabilidad condicionada e independencia de sucesos aleatorios. Diagramas de árbol y tablas de contingencia."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      556
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.E.1.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Teoremas de la probabilidad total y de Bayes: resolución de problemas e interpretación del teorema de Bayes para actualizar la probabilidad a partir de la observación y la experimentación y la toma de decisiones en condiciones de incertidumbre."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      556
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "2",
+              "nombre": {
+                "es": "Distribuciones de probabilidad"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.2.E.2.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Variables aleatorias discretas y continuas. Parámetros de la distribución."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      556
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.E.2.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Modelización de fenómenos estocásticos mediante las distribuciones de probabilidad binomial y normal. Cálculo de probabilidades asociadas mediante herramientas tecnológicas y manuales."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      556
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "codigo": "F",
+          "nombre": {
+            "es": "Sentido socioafectivo"
+          },
+          "apartados": [
+            {
+              "codigo": "1",
+              "nombre": {
+                "es": "Creencias, actitudes y emociones"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.2.F.1.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Destrezas de autogestión encaminadas a reconocer las emociones propias, afrontando eventuales situaciones de estrés y ansiedad en el aprendizaje de las matemáticas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      556
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.F.1.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Tratamiento y análisis del error, individual y colectivo como elemento movilizador de saberes previos adquiridos y generador de oportunidades de aprendizaje en el aula de matemáticas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      556
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "2",
+              "nombre": {
+                "es": "Toma de decisiones"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.2.F.2.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Destrezas para evaluar diferentes opciones y tomar decisiones en la resolución de problemas y tareas matemáticas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      556
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "3",
+              "nombre": {
+                "es": "Inclusión, respeto y diversidad"
+              },
+              "saberes": [
+                {
+                  "id": "MAT.2.F.3.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Destrezas sociales y de comunicación efectivas para el éxito en el aprendizaje de las matemáticas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      556
+                    ]
+                  }
+                },
+                {
+                  "id": "MAT.2.F.3.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Valoración de la contribución de las matemáticas y el papel de matemáticos y matemáticas a lo largo de la historia en el avance de la ciencia y la tecnología."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      556
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "estado": "revisado",
+    "fuenteComprobada": true,
+    "fechaUltimaRevision": "2026-12-04",
+    "metodo": "Extracción por coordenadas con PyMuPDF, cotejo íntegro independiente con Poppler, inspección visual y revisión humana final.",
+    "notas": [
+      "Las abreviaturas de materia y los identificadores individuales de contenidos son internos del proyecto. Se conserva la numeración oficial de los criterios, las letras y los títulos de bloques y la secuenciación publicada. Los contenidos sin código oficial individual tienen codigoOficial null.",
+      "Se conservan las competencias específicas comunes a la materia y los desarrollos diferenciados de cada curso. Los descriptores de Bachillerato mantienen todos sus niveles, incluidos CPSAA1.1, CPSAA3.1 y CCEC3.1.",
+      "La introducción conserva la presentación, las contribuciones, las explicaciones de los elementos curriculares y las orientaciones anteriores al currículo.",
+      "No se inventan vínculos directos entre criterios y contenidos: saberesBasicosRefs queda vacío porque la fuente no publica esas asociaciones.",
+      "Primero se implanta en 2022/2023 y segundo en 2023/2024. El carácter indicado corresponde a la clasificación principal; las materias de modalidad también pueden ofertarse como optativas en las condiciones de los artículos 15 a 19.",
+      "La corrección oficial del 5 de octubre de 2022 afecta a disposiciones transitorias y derogatorias; no altera los currículos del anexo III."
+    ]
+  }
+}

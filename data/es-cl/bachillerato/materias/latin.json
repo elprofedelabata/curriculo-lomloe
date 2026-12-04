@@ -1,0 +1,2860 @@
+{
+  "$schema": "../../../../schemas/materia.schema.json",
+  "schemaVersion": "0.10.0",
+  "id": "es-cl.bachillerato.latin",
+  "territorio": "es-cl",
+  "etapa": "bachillerato",
+  "materia": {
+    "codigo": "LAT",
+    "nombre": {
+      "es": "Latín"
+    },
+    "cursos": [
+      {
+        "curso": 1,
+        "caracter": "modalidad"
+      },
+      {
+        "curso": 2,
+        "caracter": "modalidad"
+      }
+    ]
+  },
+  "vigencia": {
+    "entradaEnVigor": "2022-10-01",
+    "aplicableDesdeCurso": "2022/2023",
+    "hasta": null,
+    "estado": "vigente"
+  },
+  "fuentes": [
+    {
+      "id": "es-cl-bachillerato-decreto-40-2022",
+      "tipo": "decreto",
+      "titulo": "Decreto 40/2022, de 29 de septiembre, por el que se establece la ordenación y el currículo del bachillerato en la Comunidad de Castilla y León.",
+      "publicacion": "Boletín Oficial de Castilla y León",
+      "numero": "190",
+      "fechaPublicacion": "2022-09-30",
+      "cve": "BOCYL-D-30092022-4",
+      "urlOficial": "https://bocyl.jcyl.es/boletines/2022/09/30/pdf/BOCYL-D-30092022-4.pdf",
+      "urlVerificacion": "https://bocyl.jcyl.es/boletines/2022/09/30/pdf/BOCYL-D-30092022-4.pdf",
+      "anexo": "III",
+      "paginasMateria": {
+        "desde": 460,
+        "hasta": 479
+      }
+    }
+  ],
+  "introduccion": {
+    "es": [
+      "La materia Latín implica un viaje a las raíces culturales y lingüísticas de Occidente para una mejor comprensión del mundo actual. Este viaje sitúa como centro de reflexión a las personas, y a su dignidad como valor fundamental, y las guía en la adquisición de las competencias para participar de forma efectiva y consciente en los procesos democráticos, en el diálogo entre culturas y en la vida social en general.",
+      "La materia posibilita un conocimiento riguroso del pasado, que permite una reflexión profunda sobre el presente y sobre el papel que las Humanidades pueden y deben desempeñar ante los retos y desafíos del siglo XXI concretados en los Objetivos de Desarrollo Sostenible de la Agenda 2030.",
+      "El principal propósito de la materia Latín es, pues, el desarrollo de una conciencia crítica y humanística desde la que poder comprender y analizar las aportaciones de la civilización latina a la identidad occidental. El punto de partida es el estudio de la lengua, los textos y su traducción como instrumento que hace posible conocer los principales aspectos de la Antigüedad latina, desde un punto de vista crítico, lo que, a su vez, permite estudiar y comprender el legado de la civilización latina en el mundo occidental.",
+      "Contribución de la materia al logro de los objetivos de etapa",
+      "La materia Latín permite desarrollar en el alumnado las capacidades necesarias para alcanzar todos y cada uno de los objetivos de la etapa de bachillerato, contribuyendo en mayor grado a algunos de ellos, en los siguientes términos:",
+      "El conocimiento de los sistemas de gobierno en el mundo antiguo y, en particular, del sistema republicano romano, prepara al alumnado para ejercer la ciudadanía democrática y contribuye al desarrollo del espíritu crítico y a la resolución pacífica de los conflictos.",
+      "Es también una materia decisiva en la consecución y fomento de la igualdad efectiva entre hombres y mujeres, a partir del conocimiento de la realidad de la mujer en el mundo antiguo, que permitirá al alumnado comprender el camino recorrido en la historia y el que falta por recorrer.",
+      "El estudio de la lengua y la literatura latinas, y las técnicas y estilos de trabajo que requieren, en que se integran necesariamente contenidos de distinta naturaleza, contribuye a afianzar los hábitos de lectura, estudio y disciplina en el aprendizaje y en la vida.",
+      "Del mismo modo, la práctica de la traducción de textos y las explicaciones sobre los mismos contribuyen al dominio, tanto oral como escrito, de la lengua castellana, así como a la mejora en el uso de lenguas extranjeras.",
+      "Ese viaje al pasado histórico en sus aspectos materiales e inmateriales que constituye la materia permite, por otra parte, comprender y valorar de forma crítica las realidades del presente tanto en el terreno político y social, como en la vida cotidiana.",
+      "Por otra parte, la literatura y el arte occidentales se inspiran en fuentes latinas. El acercamiento a estas fuentes contribuye al desarrollo de la sensibilidad artística y de unos criterios estéticos sólidos, aspectos ambos esenciales para la formación y enriquecimiento cultural de las personas.",
+      "Asimismo, la importancia que se le daba en el mundo romano a la actividad física y su estudio pueden estimular y afianzar la adquisición de hábitos físicos-higiénicos-deportivos que favorecen el bienestar de las personas y su desarrollo personal.",
+      "Contribución de la materia al desarrollo de las competencias clave",
+      "La materia Latín contribuye a la adquisición de las distintas competencias clave en el bachillerato en la siguiente medida:",
+      "Competencia en comunicación lingüística",
+      "El estudio del latín permite un conocimiento mayor de la propia lengua, lo que posibilita movilizar de manera más eficaz y precisa los mecanismos de comunicación e interpretación en múltiples contextos y propósitos",
+      "Competencia plurilingüe",
+      "El desarrollo de la competencia plurilingüe se hace evidente por cuanto utiliza constantemente como procedimiento la comparación entre lenguas y su origen común, lo que constituye un estímulo y facilita su aprendizaje.",
+      "Competencia matemática y competencia en ciencia, tecnología e ingeniería",
+      "De igual manera, el planteamiento del texto latino como problema contribuye a afianzar procesos deductivos e inductivos de una manera muy semejante a los que emplea el método científico, por lo que también desarrolla esta competencia.",
+      "Competencia digital",
+      "Estudiar Latín requiere de investigación en aspectos muy variados, por lo que inevitablemente es necesario el uso de fuentes de diverso tipo y muy especialmente de las digitales, colaborando así en el afianzamiento de la selección crítica de los resultados.",
+      "Competencia personal, social y aprender a aprender",
+      "Este planteamiento de los textos latinos como problemas no solo lingüísticos, sino que tienen que ver con la vida personal y social, exige reflexión, gestión adecuada del tiempo y manejo eficaz de la información; además, la aceptación y subsanación de los errores fomentan la resiliencia, que implica un aprendizaje constante y un inevitable aprender a aprender.",
+      "Competencia ciudadana",
+      "No menos contribuye Latín, –a través del viaje al pasado para un conocimiento profundo de las instituciones y valores que son el fundamento de la civilización latina– al desarrollo de la competencia ciudadana basada en la cultura democrática; los textos latinos abordan, por otra parte, muchas de las preocupaciones humanas esenciales del ayer y del hoy, por lo que invitan a la reflexión crítica sobre los grandes problemas éticos y retos de nuestra época.",
+      "Competencia emprendedora",
+      "La constante toma de decisiones creativas y esta reflexión ética posibilitan la práctica de un trabajo colaborativo basado en el intercambio de información y conocimientos con otras personas de manera empática y el desarrollo de habilidades de comunicación y de negociación, vitales para la adquisición de la competencia emprendedora.",
+      "Competencia en conciencia y expresión culturales",
+      "El acercamiento al mundo artístico en sus raíces clásicas hace posible comprender y respetar la forma en que cada cultura ha expresado y expresa ideas a través de sus manifestaciones artísticas y creativas. Este esfuerzo por desarrollar la comprensión y el respeto afianza en el individuo el sentido de pertenencia a una sociedad y enriquece la identidad personal a través de diálogo positivo y fructífero entre culturas.",
+      "Competencias específicas de la materia",
+      "Los descriptores operativos de las competencias clave son el marco de referencia a partir del cual se concretan las competencias específicas, convirtiéndose así éstas en un segundo nivel de concreción de las primeras, ahora sí, específicas para cada materia.",
+      "En el caso de Latín las competencias específicas se organizan en torno a cinco ejes fuertemente relacionados entre sí.",
+      "Las tres primeras son estrictamente lingüísticas y literarias. La primera competencia tiene que ver con la traducción y comprensión de textos latinos como plasmación del aprendizaje de la lengua. La segunda implica un enfoque plurilingüe mediante el conocimiento de los principales étimos latinos en castellano y otras lenguas basado en la práctica de mecanismos deductivos e inductivos que permitan el enriquecimiento léxico del alumnado. La tercera se refiere al trabajo sobre textos literarios de épocas y géneros diversos con el fin de identificar su pervivencia e influjo en la tradición literaria posterior. La cuarta aborda el estudio de la civilización latina en sus aspectos materiales e inmateriales y sus aportaciones al mundo actual, mediante la comparación entre aquella y este. La quinta, finalmente, trata del legado y patrimonio latino como fuente de inspiración, así como los mecanismos que garantizan su conservación y sostenibilidad.",
+      "Criterios de evaluación",
+      "La adquisición de las competencias específicas constituye la base para la evaluación competencial del alumnado.",
+      "El nivel de desarrollo de cada competencia específica vendrá determinado por el grado de consecución de los criterios de evaluación con los que se vincula, por lo que estos han de entenderse como herramientas de diagnóstico en relación con el desarrollo de las propias competencias específicas.",
+      "Estos criterios se han formulado vinculados a los descriptores de las competencias clave en la etapa, a través de las competencias específicas, de tal forma que no se produzca una evaluación de la materia independiente de las competencias clave.",
+      "Este enfoque competencial implica la necesidad de que los criterios de evaluación midan tanto los productos finales esperados (resultados) como los procesos y actitudes que acompañan su elaboración. Para ello, y dado que los aprendizajes propios de Latín se han desarrollado habitualmente a partir de situaciones de aprendizaje contextualizadas, bien reales o bien simuladas, los criterios de evaluación se deberán ahora comprobar mediante la puesta en práctica de técnicas y procedimientos también contextualizados a la realidad del alumnado.",
+      "Contenidos",
+      "Los contenidos se han formulado integrando conocimientos, destrezas y actitudes cuyo aprendizaje resulta necesario para la adquisición de las competencias específicas. Por ello, a la hora de su determinación se han tenido en cuenta los criterios de evaluación, puesto que estos últimos determinan los aprendizajes necesarios para adquirir cada una de las competencias específicas.",
+      "A pesar de ello, en el currículo establecido en este decreto no se presentan los contenidos vinculados directamente a cada criterio de evaluación, ya que las competencias específicas se evaluarán a través de la puesta en acción de diferentes contenidos. De esta manera se otorga al profesorado la flexibilidad suficiente para que pueda establecer en su programación docente las conexiones que demanden los criterios de evaluación en función de las situaciones de aprendizaje que al efecto diseñe.",
+      "Los contenidos se estructuran en cinco bloques. El primero, «El texto: comprensión y traducción», se centra en el aprendizaje de la lengua latina para la traducción de fragmentos y textos, y comprende dos subbloques: Unidades lingüísticas de la lengua latina y La traducción: técnicas, procesos y herramientas.",
+      "El segundo, «Plurilingüismo», incide en el estudio e identificación de los étimos latinos, como medio para ampliar el repertorio léxico del alumnado, y utilizar, así, de una manera consciente y precisa los términos más adecuados a las diferentes situaciones comunicativas.",
+      "El tercero, «Educación literaria», integra todos los contenidos implicados en la lectura, la comprensión e interpretación de textos literarios latinos, contribuyendo a la identificación y descripción de tópicos formales y temáticos inspirados en modelos literarios clásicos.",
+      "El cuarto, «La Antigua Roma», comprende los conocimientos necesarios para el desarrollo de un espíritu crítico y humanístico, mediante la reflexión sobre las semejanzas y diferencias entre pasado y presente.",
+      "El quinto, «Legado y patrimonio», recoge los contenidos que permiten la aproximación a la herencia material e inmaterial de la civilización latina, reconociéndolos como fuente de inspiración y fundamento de la cultura europea.",
+      "Orientaciones metodológicas",
+      "Estas orientaciones se concretan para la materia Latín a partir de los principios metodológicos de la etapa establecidos en el anexo II.A.",
+      "Considerando el contexto social y académico, así como los intereses y ritmos de aprendizaje del alumnado, se aconseja una metodología activa, variada y flexible.",
+      "Una metodología activa implica que el alumno sea el agente de su propio aprendizaje; el profesorado debe guiar este proceso, evitando exposiciones exclusivamente teóricas; por el contrario, el proceso de enseñanza se apoyará siempre en actividades y tareas concretas e inmediatas, con objetivos claros y precisos, que aseguren la asimilación de los contenidos seleccionados, y mediante las cuales puedan detectarse errores conceptuales o de procedimiento y ofrecer soluciones para su corrección, fomentando en el alumnado actitudes positivas tendentes al progreso constante.",
+      "Una metodología variada supone una diversidad de actividades y tareas que impliquen la integración de contenidos diversos, tanto lingüísticos (morfosintaxis, léxico, evolución fonética o comprensión de textos), como no lingüísticos (institucionales, artísticos o éticos). Para ello, se aconseja partir de un texto adecuado al nivel real del alumnado, sobre el que el profesorado propondrá tareas que constituyan retos o problemas para cuya resolución el alumno deberá poner en juego los contenidos adquiridos, demostrando creatividad, autonomía progresiva y capacidad para aprender de sus errores. El punto de partida puede no ser necesariamente un texto: una imagen, un documental o un fragmento de película pueden motivar, bajo la guía y contextualización del docente, la curiosidad y el estímulo que conduce a la investigación y al deseo de conocer.",
+      "Una metodología flexible puede y debe combinar métodos y materiales muy diversos, desde el método más tradicional basado en la gramática-traducción, si se considera conveniente, hasta el inductivo-contextual en los aspectos lingüísticos; y especialmente en los no lingüísticos, siempre que sea posible, otros métodos destinados al autoaprendizaje bajo supervisión docente, en los que el alumnado establezca, a partir de sus capacidades, sus prioridades de estudio en la materia, identificando sus carencias, sus fortalezas, sus inquietudes y sus expectativas; que organice de forma autónoma los distintos roles en los grupos de trabajo utilizando y creando todo tipo de materiales (visuales, audiovisuales y virtuales) cercanos a su mundo, a los que pueda dirigirse de forma recurrente en función de su propio ritmo de aprendizaje.",
+      "Dependiendo de las características del alumnado y de los espacios y tiempos disponibles, se aconseja combinar tareas individuales y de grupo para potenciar el aprendizaje cooperativo; igualmente es deseable alternar actividades en el aula con tareas realizadas a través de medios informáticos y otras realizadas fuera del centro.",
+      "Orientaciones para la evaluación",
+      "Las orientaciones para la evaluación de la etapa vienen definidas en el anexo II.B. A partir de estas, se concretan las siguientes orientaciones para la evaluación de los aprendizajes del alumnado en la materia Latín.",
+      "Los instrumentos de evaluación asociados serán variados y contextualizados, y estarán dirigidos al diagnóstico de avances o dificultades, y a la mejora progresiva en la adquisición de competencias.",
+      "El profesorado empleará, en primer lugar, instrumentos vinculados a técnicas de observación, tales como el registro anecdótico, la guía de observación o la escala de actitudes; en segundo lugar, instrumentos vinculados a técnicas de análisis del desempeño, como el Porfolio, el cuaderno del alumno o la elaboración de proyectos y trabajos de investigación; y, finalmente, instrumentos vinculados a las técnicas de rendimiento como pruebas orales, escritas o prácticas. Sin embargo, los instrumentos de evaluación que prevalecerán serán los vinculados a la observación y el desempeño. De esta manera se valorará fundamentalmente el proceso y no tanto el producto, pues el objetivo último es una evaluación competencial.",
+      "Situaciones de aprendizaje",
+      "La conceptualización de las situaciones de aprendizaje, junto a las orientaciones generales para su diseño y puesta en práctica, se recogen en el anexo II.C.",
+      "Se plantean aquí, a modo de ejemplo, cuatro propuestas para el desarrollo de situaciones de aprendizaje en escenarios reales, no solo en el ámbito educativo, sino también en el personal, social y profesional.",
+      "En el ámbito educativo, en el contexto de las actividades complementarias, pueden estudiarse las analogías y diferencias entre el mundo femenino de la Antigüedad y del presente. La celebración del Día de la Mujer, por ejemplo, suscitará el análisis sobre el mundo de la mujer en el pasado. En esta situación se integran contenidos lingüísticos-procedimentales (etimología de términos; lectura y comprensión de textos), materiales, visuales y conceptuales, siendo el objetivo último la reflexión sobre el papel de la mujer en el Mundo Clásico y en el actual, y la erradicación de toda forma de discriminación por motivos de género.",
+      "En el ámbito personal, en el contexto de los hábitos de vida saludable o del consumo responsable, pueden estudiarse las analogías y diferencias entre el cuidado del aspecto y la higiene en el mundo antiguo y en el actual. La celebración de una pasarela de moda internacional invita a la indagación sobre las costumbres romanas en el vestido, peinado, joyería, culto al cuerpo, higiene, a través de un ejercicio muy sugestivo de comparación entre el pasado y la actualidad. Se integrarán en este caso elementos visuales, textuales y etimológicos, comprobando la pervivencia de tales usos y costumbres, conectando de forma interdisciplinar estos contenidos con los de la materia Diseño, siendo la meta la reflexión sobre la importancia del cuidado del cuerpo y del aspecto físico en el Mundo Clásico y en el actual y la adquisición de hábitos de vida saludable.",
+      "En el ámbito social, en el contexto de costumbres y tradiciones, pueden estudiarse las analogías y diferencias entre las fiestas y las celebraciones de la Antigüedad y la actualidad. La celebración de una fiesta de tipo popular llevará a estudiar el desarrollo de las festividades en la Antigüedad y en la actualidad, integrando contenidos lingüísticos-procedimentales (etimología de términos; lectura y comprensión de textos), y conceptos, siendo el objetivo último la reflexión sobre la pervivencia de las formas de religiosidad en el mundo actual.",
+      "En el ámbito profesional, en el contexto del mundo formativo, pueden estudiarse las analogías y diferencias entre las ideas de trabajo y ocio de la Antigüedad y de la actualidad. El análisis de una oferta formativa publicada en prensa permitirá debatir sobre el estudio de las etapas de la educación en la Antigua Roma y del papel de los distintos tipos de maestros. Igualmente se puede reflexionar sobre los avances en materia educativa y laboral a lo largo de la historia integrando contenidos conceptuales (la consideración del magister en Roma), de comprensión y análisis de textos, y considerar las salidas profesionales que ofrece, por ejemplo, el estudio de Latín.",
+      "El fin último de tales situaciones debe ser el debate, el trabajo y la reflexión en grupo y la correcta comunicación e interpretación de ideas, que permitan al alumnado percibirse como agente de su propio aprendizaje.",
+      "Aprendizaje interdisciplinar desde la materia",
+      "La interdisciplinariedad puede entenderse como una estrategia pedagógica que implica la interacción de varias disciplinas. El aprendizaje interdisciplinar proporciona al alumnado oportunidades para utilizar conocimientos y destrezas relacionadas con dos o más materias. A su vez, le permite aplicar capacidades en un contexto significativo, desarrollando su habilidad para pensar, razonar y transferir conocimientos, procedimientos y actitudes de una materia a otra.",
+      "Latín favorece el aprendizaje interdisciplinar en primer término con todas las materias de lengua, y por supuesto con Griego. Del mismo modo por su carácter humanístico también tiene especial relación con materias como Filosofía o Historia. El estudio de su ámbito geográfico de influencia lo conecta con Geografía. Finalmente, el conocimiento de su legado y patrimonio nos permite interactuar con materias como Historia del Arte, Diseño, Educación Plástica, Música o Educación Física. El trasvase de información entre Latín y todas esas materias facilitarán un auténtico aprendizaje interdisciplinar al ofrecer al profesorado muchas y variadas posibilidades de actuación."
+    ]
+  },
+  "competenciasEspecificas": [
+    {
+      "id": "ce-1",
+      "codigoOficial": "1",
+      "enunciado": {
+        "es": "Traducir y comprender textos latinos de dificultad creciente y justificar la traducción, identificando y analizando los aspectos básicos de la lengua latina y sus unidades lingüísticas y reflexionando sobre ellas mediante la comparación con las lenguas de enseñanza y con otras lenguas del repertorio individual del alumnado, para realizar una lectura comprensiva, directa y eficaz, y una interpretación razonada de su contenido."
+      },
+      "descripcion": {
+        "es": [
+          "La traducción constituye el núcleo del proceso de aprendizaje de las lenguas clásicas. Con este fin, se propone una progresión en el aprendizaje para conducir al alumnado hacia el conocimiento esencial de la morfología, la sintaxis y el léxico de la lengua latina. A partir de los conocimientos adquiridos, el alumnado traduce, de manera progresivamente autónoma, textos de dificultad adecuada y gradual desde el latín a las lenguas de enseñanza con atención a la corrección ortográfica y estilística. La traducción favorece la reflexión sobre la lengua, el manejo de términos metalingüísticos y la ampliación del repertorio léxico del alumnado. Complementario a la traducción como medio de reflexión sobre la lengua es el proceso de traducción inversa o retroversión.",
+          "Dos son los enfoques propuestos para el desarrollo de esta competencia específica. En primer lugar, la traducción como proceso que contribuye a activar los contenidos de carácter lingüístico como herramienta y no como fin, reforzando las estrategias de análisis e identificación de unidades lingüísticas de la lengua latina, complementándolas con la comparación con lenguas conocidas cuando esta sea posible. En segundo lugar, la traducción como método que favorece el desarrollo de la constancia, la capacidad de reflexión y el interés por el propio trabajo y su revisión, apreciando su valor para la transmisión de conocimientos entre diferentes culturas y épocas. Es preciso, además, que el alumnado aprenda a desarrollar habilidades de justificación y argumentación de la traducción elaborada, atendiendo tanto a los mecanismos y estructuras lingüísticas de las lenguas de origen y destino como a referencias intratextuales e intertextuales que resulten esenciales para conocer el contexto y el sentido del texto. La mediación docente resulta aquí imprescindible, así como una guía para el uso de recursos y fuentes bibliográficas de utilidad. Todo ello con la finalidad última de promover el ejercicio de reflexión sobre la lengua que se halla en la base del arte y la técnica de la traducción.",
+          "Asimismo, con la práctica progresiva de la lectura directa, necesaria e inherente a los procesos de traducción, el alumnado desarrolla estrategias de asimilación y adquisición tanto de las estructuras gramaticales como del vocabulario latino de frecuencia y consigue mejorar la comprensión de los textos latinos, base de nuestra civilización."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL1",
+        "CCL2",
+        "CP2",
+        "STEM1",
+        "STEM2",
+        "CPSAA1.1",
+        "CPSAA5"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          465,
+          466
+        ]
+      }
+    },
+    {
+      "id": "ce-2",
+      "codigoOficial": "2",
+      "enunciado": {
+        "es": "Distinguir los formantes latinos y explicar los cambios que hayan tenido lugar a lo largo del tiempo, comparándolos con los de las lenguas de enseñanza y otras lenguas del repertorio individual del alumnado, para deducir el significado etimológico del léxico conocido y los significados de léxico nuevo o especializado."
+      },
+      "descripcion": {
+        "es": [
+          "La enseñanza de la lengua latina desde un enfoque plurilingüe permite al alumnado activar su repertorio lingüístico individual, relacionando las lenguas que lo componen e identificando en ellas raíces, prefijos y sufijos latinos, y reflexionando sobre los posibles cambios fonéticos, morfológicos o semánticos que hayan tenido lugar a lo largo del tiempo. El enfoque plurilingüe y comunicativo favorece el desarrollo de las destrezas necesarias para la mejora del aprendizaje de lenguas nuevas y permite tener en cuenta los distintos niveles de conocimientos lingüísticos del alumnado, así como sus diferentes repertorios léxicos individuales. Asimismo, favorece un aprendizaje interconectado de las lenguas, reconociendo el carácter del latín como lengua de origen de diferentes lenguas modernas con el objetivo de apreciar la variedad de perfiles lingüísticos, y contribuyendo a la identificación, valoración y respeto de la diversidad lingüística, dialectal y cultural para construir una cultura compartida. El estudio de la evolución de la lengua latina, partiendo tanto desde formas de latín culto como de latín vulgar, ayuda a mejorar la comprensión lectora y la expresión oral y escrita, así como a consolidar y a ampliar el repertorio léxico del alumnado en las lenguas que lo conforman, romances y no romances, ofreciendo la posibilidad de identificar y definir el significado etimológico de un término, y de inferir significados de términos nuevos o especializados."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL1",
+        "CP2",
+        "CP3",
+        "STEM1",
+        "CD1",
+        "CPSAA1.1",
+        "CPSAA5"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          466
+        ]
+      }
+    },
+    {
+      "id": "ce-3",
+      "codigoOficial": "3",
+      "enunciado": {
+        "es": "Leer, interpretar y comentar textos latinos de diferentes géneros y épocas, asumiendo el proceso creativo como complejo e inseparable del contexto histórico, social y político y de sus influencias artísticas, para identificar su genealogía y su aportación a la literatura europea."
+      },
+      "descripcion": {
+        "es": [
+          "La lectura, interpretación y comentario de textos latinos pertenecientes a diferentes géneros y épocas constituye uno de los pilares de la materia Latín en la etapa de bachillerato y es imprescindible para que el alumnado tome conciencia de la importancia del uso de las fuentes primarias en la obtención de información. La comprensión e interpretación de estos textos necesita de un contexto histórico, cívico, político, social, lingüístico y cultural que debe ser producto del aprendizaje. El trabajo con textos en edición bilingüe, completos o a través de fragmentos seleccionados, permite prestar atención a conceptos y términos básicos en latín que implican un conocimiento léxico y cultural, con el fin de contribuir a una lectura crítica y de determinar los factores que determinan su valor como clásicos. Además, el trabajo con textos bilingües favorece la integración de contenidos de carácter lingüístico y no lingüístico, ofreciendo la posibilidad de comparar diferentes traducciones y distintos enfoques interpretativos, discutiendo sus respectivas fortalezas y debilidades. La lectura de textos latinos supone generalmente acceder a textos que no están relacionados con la experiencia del alumnado, de ahí que sea necesaria la adquisición de herramientas de interpretación que favorezcan la autonomía progresiva con relación a la propia lectura y a la emisión de juicios críticos de valor. La interpretación de textos latinos conlleva la comprensión y el reconocimiento de su carácter fundacional de la civilización occidental, asumiendo la aproximación a los textos como un proceso dinámico que tiene en cuenta desde el conocimiento sobre el contexto y el tema hasta el desarrollo de estrategias de análisis, reflexión y creación para dar sentido a la propia experiencia, comprender el mundo y la condición humana y desarrollar la sensibilidad estética El conocimiento de las creaciones literarias y artísticas y de los hechos históricos y legendarios de la Antigüedad Clásica, así como la creación de textos con intencionalidad estética tomando estos como fuente de inspiración, a través de distintos soportes y con ayuda de otros lenguajes artísticos, audiovisuales o digitales, contribuye a hacer más inteligibles las obras, identificando y valorando su pervivencia en nuestro patrimonio cultural y sus procesos de adaptación a las diferentes culturas y movimientos literarios, culturales y artísticos que han tomado sus referencias de modelos antiguos. La mediación docente en el establecimiento de la genealogía de los textos a través de un enfoque intertextual permite constatar la presencia de universales formales y temáticos a lo largo de las épocas, a la vez que favorece la creación autónoma de itinerarios lectores que aumenten progresivamente su complejidad, calidad y diversidad a lo largo de la vida."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL1",
+        "CCL4",
+        "CP1",
+        "CC3",
+        "CCEC1",
+        "CCEC2"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          466,
+          467
+        ]
+      }
+    },
+    {
+      "id": "ce-4",
+      "codigoOficial": "4",
+      "enunciado": {
+        "es": "Analizar las características de la civilización latina en el ámbito personal, religioso y sociopolítico, adquiriendo conocimientos sobre el mundo romano y comparando críticamente el presente y el pasado, para valorar las aportaciones del Mundo Clásico latino a nuestro entorno como base de una ciudadanía democrática y comprometida."
+      },
+      "descripcion": {
+        "es": [
+          "El análisis de las características de la civilización latina y su aportación a la identidad europea supone recibir información a través de fuentes latinas y contrastarla, activando las estrategias adecuadas para poder reflexionar sobre el legado de esas características y su presencia en nuestra sociedad. Esta competencia específica se vertebra en torno a tres ámbitos: el personal, que incluye aspectos tales como los vínculos familiares y las características de las diferentes etapas de la vida de las personas en el mundo antiguo o el respeto a los mayores; el religioso, que comprende, entre otros, el concepto antiguo de lo sagrado y la relación del individuo con las divinidades y los ritos; y el sociopolítico, que atiende tanto a la relación del individuo con la ciudad y sus instituciones como a las diferentes formas de organización en función de las diferentes formas de gobierno. El análisis crítico de la relación entre pasado y presente requiere de la investigación y de la búsqueda de información guiada, en grupo o de manera individual, en fuentes tanto analógicas como digitales, con el objetivo de reflexionar, desde una perspectiva humanista, tanto sobre las constantes como sobre las variables culturales a lo largo del tiempo. Los procesos de análisis crítico requieren contextos de reflexión y comunicación dialógicos, respetuosos con la herencia de la Antigüedad Clásica y con las diferencias culturales que tienen su origen en ella y orientados a la consolidación de una ciudadanía democrática y comprometida con el mundo que lo rodea, por lo que supone una excelente oportunidad para poner en marcha técnicas y estrategias de debate y de exposición oral en el aula."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL3",
+        "CP3",
+        "CD1",
+        "CD2",
+        "CPSAA3.1",
+        "CC1",
+        "CC2",
+        "CC3",
+        "CCEC1"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          467,
+          468
+        ]
+      }
+    },
+    {
+      "id": "ce-5",
+      "codigoOficial": "5",
+      "enunciado": {
+        "es": "Valorar críticamente el patrimonio histórico, arqueológico, artístico y cultural heredado de la civilización latina, interesándose por su sostenibilidad y reconociéndolo como producto de la creación humana y como testimonio de la historia, para explicar el legado material e inmaterial latino como transmisor de conocimiento y fuente de inspiración de creaciones modernas y contemporáneas."
+      },
+      "descripcion": {
+        "es": [
+          "El patrimonio cultural, tal y como señala la UNESCO, es a la vez un producto y un proceso que suministra a las sociedades un caudal de recursos que se heredan del pasado, se crean en el presente y se transmiten a las generaciones futuras. Es, además, como sucede con la mitología clásica, fuente de inspiración para la creatividad y la innovación, y genera productos culturales contemporáneos y futuros, por lo que conocerlo e identificarlo favorece su comprensión y la de su evolución y su relación a lo largo del tiempo. El legado de la civilización latina, tanto material como inmaterial (restos arqueológicos, transmisión textual, organización y planificación de ciudades, mitos y leyendas, usos sociales, rituales, etc.), constituye una herencia excepcional cuya sostenibilidad implica encontrar el justo equilibrio entre sacar provecho del patrimonio cultural en el presente y preservar su riqueza para las generaciones futuras. En este sentido, la preservación del patrimonio cultural latino requiere el compromiso de una ciudadanía interesada en conservar su valor como memoria colectiva del pasado y en revisar y actualizar sus funciones sociales y culturales, para ser capaces de relacionarlos con los problemas actuales y mantener su sentido, su significado y su funcionamiento en el futuro. La investigación acerca de la pervivencia de la herencia del mundo romano, así como de los procesos de preservación, conservación y restauración, implica el uso de recursos, tanto analógicos como digitales, para acceder a espacios de documentación como bibliotecas, museos o excavaciones."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL3",
+        "CD1",
+        "CD2",
+        "CC1",
+        "CC4",
+        "CE1",
+        "CCEC1",
+        "CCEC2"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          468
+        ]
+      }
+    }
+  ],
+  "desarrollos": [
+    {
+      "curso": 1,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-1-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Realizar un análisis y comentario del contenido y estructura de textos clásicos originales en latín o traducidos a través de una lectura comprensiva."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL2",
+            "CP2",
+            "STEM1",
+            "STEM2",
+            "CPSAA1.1",
+            "CPSAA5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              468
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Realizar la lectura directa de textos latinos sencillos identificando y asimilando los aspectos fonológicos, morfosintácticos y léxicos más importantes de la lengua latina y detectando diferencias y semejanzas con el castellano y con otras lenguas estudiadas por el alumnado."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL2",
+            "CP2",
+            "STEM1",
+            "STEM2",
+            "CPSAA1.1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              468
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-3",
+          "codigoOficial": "1.3",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Realizar traducciones del latín al castellano de dificultad adecuada y progresiva de textos o fragmentos, originales o convenientemente adaptados o anotados, con coherencia, corrección ortográfica, de puntuación y expresiva, y seleccionando los equivalentes más convenientes en castellano."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL2",
+            "CP2",
+            "STEM1",
+            "STEM2",
+            "CPSAA1.1",
+            "CPSAA5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              468
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-4",
+          "codigoOficial": "1.4",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Utilizar la retroversión valorándola como herramienta clave para la fijación de las estructuras lingüísticas elementales."
+          },
+          "descriptoresOperativosRefs": [
+            "CP2",
+            "STEM1",
+            "CPSAA1.1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              468
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-5",
+          "codigoOficial": "1.5",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Seleccionar con progresiva autonomía y seguridad en la traducción de textos de dificultad creciente el significado más adecuado de palabras polisémicas, justificar la elección de acuerdo con la información cotextual o contextual, utilizando apropiadamente las herramientas de apoyo a la traducción en distintos soportes, tales como listas de vocabulario, glosarios, diccionarios, mapas o atlas, correctores ortográficos, gramáticas y libros de estilo."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL2",
+            "CP2",
+            "STEM1",
+            "STEM2",
+            "CPSAA1.1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              469
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-6",
+          "codigoOficial": "1.6",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Revisar, corregir y mejorar de forma autónoma las traducciones propias y las de los compañeros, y realizar propuestas razonables de mejora, argumentando los cambios sugeridos y empleando para ello terminología especializada a partir de la reflexión lingüística."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL2",
+            "STEM1",
+            "CPSAA1.1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              469
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-7",
+          "codigoOficial": "1.7",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Realizar un proceso de autoevaluación y coevaluación de los progresos y dificultades encontrados en el estudio de la lengua latina, mediante actividades de planificación del propio aprendizaje, recogidas en el Portfolio Europeo de las Lenguas (PEL) o en un diario de aprendizaje, para superar esas dificultades y consolidar su aprendizaje."
+          },
+          "descriptoresOperativosRefs": [
+            "CP2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              469
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Identificar y conocer vocabulario transparente y de uso habitual de la lengua latina, organizando glosarios y listas de vocabulario."
+          },
+          "descriptoresOperativosRefs": [
+            "CP2",
+            "CD1",
+            "CPSAA1.1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              469
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-2",
+          "codigoOficial": "2.2",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Conocer los lexemas más frecuentes y productivos de la lengua latina y sus principales sufijos y prefijos como fundamento de los procesos de derivación y composición en el castellano y otras lenguas utilizadas por el alumnado, e identificar los principales latinismos y expresiones latinas empleados en la lengua del alumno mediante su identificación en textos."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CP2",
+            "CP3",
+            "STEM1",
+            "CD1",
+            "CPSAA1.1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              469
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-3",
+          "codigoOficial": "2.3",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Deducir el significado etimológico de términos patrimoniales y cultismos del vocabulario habitual, e inferir el significado de términos de nueva aparición o procedentes de léxico especializado aplicando, de manera guiada, estrategias de reconocimiento de étimos y formantes latinos atendiendo a los cambios fonéticos, morfológicos o semánticos que hayan tenido lugar, y usando de manera adecuada las reglas de evolución fonética."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CP2",
+            "CP3",
+            "STEM1",
+            "CD1",
+            "CPSAA1.1",
+            "CPSAA5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              469
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-4",
+          "codigoOficial": "2.4",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Reconocer y explicar, de manera guiada, la influencia del latín en la conformación de las lenguas modernas, identificando, analizando y comparando en estas los elementos lingüísticos comunes de origen latino, a partir de los conocimientos de las lenguas y lenguajes que utiliza el alumnado."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CP2",
+            "CP3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              469
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-5",
+          "codigoOficial": "2.5",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Respetar y valorar de forma positiva, la diversidad lingüística y dialectal, a través de criterios dados, considerándola como parte fundamental de la riqueza y patrimonio culturales."
+          },
+          "descriptoresOperativosRefs": [
+            "CP3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              469
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Leer, comprender, interpretar y comentar de forma guiada textos y fragmentos de la literatura latina de géneros y temática diversos y de complejidad creciente, aplicando estrategias de análisis y reflexión que impliquen movilizar la propia experiencia, la comprensión del mundo y de la condición humana, y desarrollar la capacidad crítica, la sensibilidad estética y el hábito lector."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL4",
+            "CP1",
+            "CC3",
+            "CCEC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              469
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-2",
+          "codigoOficial": "3.2",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Detectar, analizar y explicar en obras o fragmentos de la literatura latina antigua las principales características formales de los géneros, sus temas y tópicos, y los valores éticos y estéticos que transmiten, comparándolos con obras o fragmentos literarios de épocas posteriores desde un enfoque intertextual guiado."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL4",
+            "CC3",
+            "CCEC1",
+            "CCEC2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              469
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-3",
+          "codigoOficial": "3.3",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Identificar términos latinos que aporten información fundamental para el estudio y comprensión de la civilización latina, en los que se combinan conocimientos léxicos y culturales, tales como imperium, natura, civis o paterfamilias, asimilando su significado y apreciando su relevancia."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL4",
+            "CC3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              470
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-4",
+          "codigoOficial": "3.4",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Crear, de manera individual o colectiva, textos originales con intención literaria y conciencia de estilo, utilizando distintos soportes y con ayuda de otros lenguajes artísticos y audiovisuales, inspirados en la lectura de obras o fragmentos significativos de la civilización y cultura romanas antiguas o que se refieran a ellas."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL4",
+            "CP1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              470
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-1",
+          "codigoOficial": "4.1",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Conocer, analizar y explicar, a partir de criterios dados, los hechos y procesos históricos y políticos del mundo romano encuadrándolos en su período correspondiente, así como las principales líneas de pensamiento, instituciones, modos de vida y costumbres más característicos de la sociedad romana, comparándolas con las actuales."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CD1",
+            "CD2",
+            "CC1",
+            "CC2",
+            "CC3",
+            "CCEC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              470
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-2",
+          "codigoOficial": "4.2",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Conocer los aspectos más relevantes de la religión y mitología romana identificando a los dioses y héroes más relevantes a través de sus mitos y reconociendo y valorando su pervivencia en nuestra literatura y cultura."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CD1",
+            "CD2",
+            "CC1",
+            "CC2",
+            "CC3",
+            "CCEC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              470
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-3",
+          "codigoOficial": "4.3",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Comparar, explicar y valorar de forma crítica semejanzas y diferencias entre el mundo latino antiguo y el actual, resaltando los cambios más destacados y diferenciadores con respecto a la sociedad actual derivados de la evolución de las sociedades y los derechos humanos, y favoreciendo el desarrollo de una cultura compartida y una ciudadanía comprometida con la memoria colectiva y los valores democráticos."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CD1",
+            "CD2",
+            "CC1",
+            "CC2",
+            "CC3",
+            "CCEC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              470
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-4",
+          "codigoOficial": "4.4",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Reflexionar acerca de la importancia de los diferentes aspectos del legado romano en nuestra sociedad, de su evolución y asimilación, y debatir sobre ellos, cuestionándolos si fuera preciso, utilizando estrategias retóricas y oratorias de manera guiada, mediando entre posturas cuando sea necesario, seleccionando y contrastando información y experiencias veraces y mostrando interés, respeto y empatía por otras opiniones y argumentaciones."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CP3",
+            "CPSAA3.1",
+            "CC1",
+            "CC2",
+            "CC3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              470
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-5",
+          "codigoOficial": "4.5",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Elaborar trabajos de investigación en diferentes soportes sobre aspectos del legado de la civilización latina en el ámbito personal, religioso y sociopolítico haciendo uso de diferentes fuentes, analizando su fiabilidad y pertinencia y respetando los principios de rigor y propiedad intelectual."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CD1",
+            "CD2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              470
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-1",
+          "codigoOficial": "5.1",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Describir las características fundamentales del arte romano, explicando su funcionalidad y señalando su presencia en las manifestaciones artísticas actuales, relacionándolas con sus modelos clásicos."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CD1",
+            "CE1",
+            "CCEC1",
+            "CCEC2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              470
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-2",
+          "codigoOficial": "5.2",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Planificar y llevar a cabo investigaciones guiadas sobre el patrimonio arqueológico, artístico y cultural heredado de la civilización latina, identificando y localizando los monumentos clásicos más importantes en Castilla y León, en el resto de España y en Europa, manifestando corrección, empatía, respeto e interés por los procesos de preservación y por aquellas actitudes cívicas que aseguran su sostenibilidad, y presentar los resultados a través de diferentes soportes."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CD1",
+            "CD2",
+            "CC1",
+            "CC4",
+            "CE1",
+            "CCEC1",
+            "CCEC2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              470
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-3",
+          "codigoOficial": "5.3",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Planificar y llevar a cabo, tareas de exploración de las huellas de la romanización y del legado romano en el entorno próximo del alumnado, a partir de criterios dados, en que se apliquen los conocimientos adquiridos, se reflexione sobre su relevancia y donde se muestren ejemplos de la pervivencia de la Antigüedad Clásica en su vida cotidiana, presentando los resultados a través de diferentes soportes."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CD1",
+            "CD2",
+            "CCEC1",
+            "CCEC2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              470,
+              471
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "es": "El texto: comprensión y traducción"
+          },
+          "apartados": [
+            {
+              "codigo": "5",
+              "nombre": {
+                "es": "Unidades lingüísticas de la lengua latina"
+              },
+              "saberes": [
+                {
+                  "id": "LAT.1.A.1.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "La conformación del abecedario latino: pronunciación; la pronunciación clásica y otras pronunciaciones. Cantidad vocálica y acentuación de la lengua latina."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      471
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.1.A.1.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Clases de palabras: palabras variables e invariables."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      471
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.1.A.1.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "La flexión y las lenguas flexivas: casos. La flexión nominal: declinación. La declinación de sustantivos, adjetivos y determinantes. El género gramatical. Particularidades de la flexión pronominal. Flexión verbal: conjugación y su reflejo en castellano y otras lenguas romances. Tema de presente y tema de perfecto."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      471
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.1.A.1.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Sintaxis oracional: Los elementos de la oración; distinción entre casos y funciones. Sistema casual latino. Usos regulares y más frecuentes de los casos latinos. El sintagma nominal. Los sintagmas preposicionales. Preposiciones de uso más frecuente."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      471
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.1.A.1.05",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Estructuras oracionales. Tipología oracional básica (transitiva, intransitiva, copulativa). Distinción entre oración simple y compuesta: coordinación, yuxtaposición y subordinación. La concordancia y el orden de palabras en oraciones simples y compuestas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      471
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.1.A.1.06",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Formas nominales del verbo: construcciones de infinitivo y participio."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      471
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "6",
+              "nombre": {
+                "es": "La traducción: técnicas, procesos y herramientas"
+              },
+              "saberes": [
+                {
+                  "id": "LAT.1.A.2.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "El análisis morfosintáctico como herramienta de traducción. Comparación de estructuras morfosintácticas latinas con las de la lengua propia y otras de uso por los alumnos: semejanzas y diferencias."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      471
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.1.A.2.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Estrategias de traducción: Identificación de la modalidad de texto (narrativo, dialógico); descripción de la estructura y género, y sus implicaciones y peculiaridades en el uso de las unidades lingüísticas (discurso directo/indirecto, uso de tiempos verbales, géneros verbales, pregunta retórica)."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      471
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.1.A.2.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Formulación de expectativas sintácticas y semánticas a partir del entorno textual (título, obra, si los hubiere), del propio texto (campos temáticos y semánticos y familias de palabras) y del contexto (conocimiento del tema). Errores frecuentes de traducción y técnicas para evitarlos (comprobar si la traducción está completa, control de acuerdo a criterios dados, delimitación de construcciones sintácticas)."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      471
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.1.A.2.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Herramientas de traducción: normas para el uso adecuado de glosarios, diccionarios, atlas o correctores ortográficos en soporte analógico o digital, etc."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      471
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.1.A.2.05",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Lectura comparada y comprensiva de diferentes traducciones y comentario de textos bilingües a partir de terminología metalingüística."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      471
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.1.A.2.06",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Recursos estilísticos frecuentes y su relación con el contenido del texto."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      471
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.1.A.2.07",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "La retroversión como herramienta para la comprensión y asimilación de estructuras lingüísticas básicas y recurrentes. Estrategias básicas de retroversión de textos breves."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      471
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.1.A.2.08",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "La traducción como instrumento que favorece el razonamiento lógico, la constancia, la memoria, la resolución de problemas y la capacidad de análisis y síntesis."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      471
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.1.A.2.09",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Aceptación del error como parte del proceso de aprendizaje y actitud positiva de superación."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      472
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.1.A.2.10",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Estrategias y herramientas, analógicas y digitales, individuales y cooperativas, para la autoevaluación, la coevaluación y la autocorrección."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      472
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "es": "Plurilingüismo"
+          },
+          "saberes": [
+            {
+              "id": "LAT.1.B.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Los orígenes de la escritura. Sistemas de escritura a lo largo de la historia."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  472
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.B.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Evolución del latín: las lenguas indoeuropeas, etapas de la lengua latina (latín arcaico, clásico y postclásico); latín vulgar y latín culto, lengua hablada y lengua escrita. El latín vulgar, origen de las lenguas romances. Las lenguas romances: nómina y extensión geográfica; las lenguas romances de España."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  472
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.B.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Influencia del latín en la conformación y evolución de las lenguas de enseñanza y del resto de lenguas que constituyen el repertorio lingüístico individual del alumnado."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  472
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.B.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Reglas fonéticas básicas en la evolución del latín al castellano. Cultismos y términos patrimoniales."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  472
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.B.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Léxico: lexemas, sufijos y prefijos de origen latino presentes en el léxico de uso común y en el específico de las ciencias y la técnica; significado y definición de palabras de uso común en la lengua de enseñanza a partir de sus étimos de origen latino; expresiones latinas integradas en las lenguas modernas y su empleo en diferentes tipos de textos (literarios, periodísticos, publicitarios). Latinismos más frecuentes."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  472
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.B.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Técnicas básicas para la creación y asimilación de un vocabulario latino elemental formado por palabras transparentes y semitransparentes y otras de gran rendimiento en el trabajo con textos latinos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  472
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.B.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Interés por conocer el significado etimológico de las palabras y la importancia del uso adecuado del vocabulario como instrumento básico en la comunicación."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  472
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.B.08",
+              "codigoOficial": null,
+              "texto": {
+                "es": "El latín como instrumento que permite un mejor conocimiento de las lenguas de estudio y un más fácil acercamiento a otras lenguas modernas, romances y no romances."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  472
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.B.09",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Respeto por todas las lenguas y aceptación de las diferencias culturales de las gentes que las hablan."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  472
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.B.10",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Herramientas analógicas y digitales para el aprendizaje, la comunicación y el desarrollo de proyectos con hablantes o estudiantes de latín a nivel transnacional."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  472
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.B.11",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Expresiones y léxico específico básico para reflexionar y compartir la reflexión sobre la comunicación, la lengua, el aprendizaje y las herramientas de comunicación y aprendizaje (metalenguaje)."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  472
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "C",
+          "nombre": {
+            "es": "Educación literaria"
+          },
+          "saberes": [
+            {
+              "id": "LAT.1.C.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "La lengua latina y su literatura como principales vías de transmisión del Mundo Clásico."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  472
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.C.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Etapas y vías de transmisión de la literatura latina: nociones generales."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  472
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.C.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Introducción a los principales géneros y autores de la literatura latina: sus orígenes griegos; tipología, cronología, características, temas, motivos, tradición, y principales autores. Analogías y diferencias básicas entre los géneros literarios latinos y los de la literatura actual."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  472
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.C.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Introducción a las técnicas básicas para el comentario y análisis lingüístico y literario de los textos literarios latinos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.C.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Recepción de la literatura latina: influencia en la literatura y en la producción cultural europea."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.C.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Nociones básicas de intertextualidad, imitatio, aemulatio."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.C.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Introducción a la crítica literaria: nociones generales."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.C.08",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Interés hacia la literatura como fuente de placer y de conocimiento del mundo."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.C.09",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Respeto por la propiedad intelectual y derechos de autor sobre las fuentes consultadas y contenidos utilizados: herramientas para el tratamiento de datos bibliográficos y recursos para evitar el plagio."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "D",
+          "nombre": {
+            "es": "La antigua Roma"
+          },
+          "saberes": [
+            {
+              "id": "LAT.1.D.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "El proceso de expansión territorial de Roma desde su nacimiento hasta la desaparición del Imperio Romano."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.D.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "La Antigua Roma, nombre y función de los sitios centrales de la ciudad (por ejemplo, Foro Romano, basílicas, Coliseo, Circo Máximo)."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.D.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Historia de la Antigua Roma: etapas de la historia de Roma (Monarquía, República, Imperio); hitos de la historia del mundo romano entre los siglos VIII a.C. y V d.C.; leyendas y principales episodios de la historia de Roma."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.D.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Personalidades históricas relevantes de la historia de Roma, su biografía en contexto y su importancia en la tradición cultural europea y occidental (Aníbal, Cicerón, César, Augusto, Séneca)."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.D.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Proceso de romanización de Hispania. Incorporación de la Península Ibérica al mundo romano: fases y personajes más significativos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.D.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Historia y organización política y social de Roma como parte esencial de la historia y cultura de la sociedad actual. El Cursus Honorum."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.D.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Instituciones, creencias y formas de vida de la civilización latina desde la perspectiva sociocultural actual: su reflejo y pervivencia en el mundo actual. Vida cotidiana: la educación, el mundo del trabajo y del ocio; el matrimonio, la familia y la posición de la mujer en la civilización romana."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.D.08",
+              "codigoOficial": null,
+              "texto": {
+                "es": "El marco espiritual: religión y mitología romanas. Las religiones mistéricas. El cristianismo."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.D.09",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Influencias de la cultura griega en la civilización latina: Graecia capta ferum victorem cepit."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.D.10",
+              "codigoOficial": null,
+              "texto": {
+                "es": "La aportación de Roma a la cultura y al pensamiento de la sociedad occidental."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.D.11",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Relación de Roma con culturas extranjeras. Roma ante Grecia. Diversidad lingüística, cultural y religiosa de los pueblos integrados en el mundo romano."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.D.12",
+              "codigoOficial": null,
+              "texto": {
+                "es": "El mar Mediterráneo como encrucijada de culturas ayer y hoy."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "E",
+          "nombre": {
+            "es": "Legado y patrimonio"
+          },
+          "saberes": [
+            {
+              "id": "LAT.1.E.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Legado, herencia y patrimonio."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.E.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "La transmisión textual latina como patrimonio cultural y fuente de conocimiento a través de diferentes culturas y épocas. Principales hitos en la transmisión textual con relación a los soportes de escritura. Tipos de soporte y su preservación."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.E.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "La mitología clásica en manifestaciones literarias y artísticas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  473
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.E.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "La Hispania romana: romanización y huellas de su pervivencia."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  474
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.E.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Obras públicas y urbanismo: construcción, conservación, preservación y restauración del patrimonio heredado del Mundo Clásico. Respeto, sensibilización y valoración positiva del legado clásico en sus aspectos materiales."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  474
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.E.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "El derecho romano y su importancia en el sistema jurídico actual."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  474
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.E.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Las instituciones políticas romanas y su influencia y pervivencia en el sistema político actual. Organización (senado, república, dictadura). La importancia del discurso público para la vida política y social."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  474
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.E.08",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Técnicas de debate y de exposición oral."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  474
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.E.09",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Principales obras artísticas de la Antigüedad romana: arquitectura, pintura, escultura, musivaria."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  474
+                ]
+              }
+            },
+            {
+              "id": "LAT.1.E.10",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Principales yacimientos arqueológicos, museos o festivales relacionados con la Antigüedad Clásica en Europa, España y Castilla y León. La Antigüedad Clásica fuera del espacio europeo."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  474
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "curso": 2,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-2-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Realizar traducciones de textos latinos más complejos, a partir de su lectura directa, con corrección ortográfica y expresiva, identificando las unidades lingüísticas más frecuentes de la lengua latina, especialmente las estructuras subordinadas, comparándolas con las de las lenguas del repertorio lingüístico propio y asimilando los aspectos fonológicos, morfológicos, sintácticos y léxicos del latín."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL2",
+            "CP2",
+            "STEM1",
+            "STEM2",
+            "CPSAA1.1",
+            "CPSAA5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              474
+            ]
+          }
+        },
+        {
+          "id": "cri-2-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Realizar traducciones inversas de textos o fragmentos de dificultad adecuada, considerando la retroversión como herramienta eficaz para fijar las estructuras lingüísticas de la lengua latina."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL2",
+            "CP2",
+            "STEM1",
+            "STEM2",
+            "CPSAA1.1",
+            "CPSAA5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              474
+            ]
+          }
+        },
+        {
+          "id": "cri-2-1-3",
+          "codigoOficial": "1.3",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Seleccionar el significado apropiado de palabras polisémicas y justificar la decisión, con atención a la información cotextual, contextual o temática, utilizando de manera consciente y eficaz herramientas de apoyo al proceso de traducción en distintos soportes, tales como listas de vocabulario, léxicos de frecuencia, glosarios, diccionarios, mapas o atlas, correctores ortográficos, gramáticas y libros de estilo."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL2",
+            "CP2",
+            "STEM1",
+            "STEM2",
+            "CPSAA1.1",
+            "CPSAA5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              474
+            ]
+          }
+        },
+        {
+          "id": "cri-2-1-4",
+          "codigoOficial": "1.4",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Revisar de manera crítica las propias traducciones y las de los compañeros y compañeras, realizando propuestas de corrección y mejora, argumentando y explicando los cambios propuestos mediante el empleo de terminología especializada a partir de la reflexión lingüística sobre los elementos textuales y de contenido."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL2",
+            "CP2",
+            "STEM1",
+            "STEM2",
+            "CPSAA1.1",
+            "CPSAA5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              474
+            ]
+          }
+        },
+        {
+          "id": "cri-2-1-5",
+          "codigoOficial": "1.5",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Registrar los progresos y dificultades de aprendizaje de la lengua latina, seleccionando las estrategias más adecuadas y eficaces para superar esas dificultades y consolidar su aprendizaje, realizando actividades de planificación del propio aprendizaje, autoevaluación y coevaluación, como las propuestas en el Portfolio Europeo de las Lenguas (PEL) o en un diario de aprendizaje, haciéndolos explícitos y compartiéndolos."
+          },
+          "descriptoresOperativosRefs": [
+            "CP2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              474
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Identificar y conocer vocabulario de uso habitual de la lengua latina mediante la elaboración de glosarios y listas de vocabulario atendiendo a criterios morfológicos, categoriales y semánticos."
+          },
+          "descriptoresOperativosRefs": [
+            "CP2",
+            "CPSAA1.1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              475
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-2",
+          "codigoOficial": "2.2",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Deducir el significado etimológico de un término de uso común e inferir el significado de términos de nueva aparición o procedentes de léxico especializado aplicando estrategias de reconocimiento de formantes latinos y atendiendo a los cambios fonéticos, morfológicos o semánticos que hayan tenido lugar."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CP2",
+            "CP3",
+            "STEM1",
+            "CD1",
+            "CPSAA1.1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              475
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-3",
+          "codigoOficial": "2.3",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Explicar cambios fonéticos, morfológicos o semánticos de complejidad creciente que se han producido tanto desde el latín culto como desde el latín vulgar hasta las lenguas de enseñanza, sirviéndose cuando sea posible de la comparación con otras lenguas de su repertorio."
+          },
+          "descriptoresOperativosRefs": [
+            "CP2",
+            "CP3",
+            "STEM1",
+            "CPSAA1.1",
+            "CPSAA5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              475
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-4",
+          "codigoOficial": "2.4",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Explicar la relación del latín con las lenguas modernas, analizando los elementos lingüísticos comunes de origen latino y utilizando con iniciativa estrategias y conocimientos de las lenguas y lenguajes que conforman el repertorio del alumnado."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CP2",
+            "CP3",
+            "STEM1",
+            "CPSAA1.1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              475
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-5",
+          "codigoOficial": "2.5",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Conocer los latinismos y aforismos de mayor uso en la lengua latina y su incorporación al castellano y a otras lenguas empleadas por el alumnado mediante el análisis de textos."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CP2",
+            "CP3",
+            "CD1",
+            "CPSAA1.1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              475
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-6",
+          "codigoOficial": "2.6",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Analizar críticamente prejuicios y estereotipos lingüísticos adoptando una actitud de respeto y valoración de la diversidad como riqueza cultural, lingüística y dialectal, a partir de criterios dados."
+          },
+          "descriptoresOperativosRefs": [
+            "CP2",
+            "CP3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              475
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Interpretar y comentar, de manera progresivamente autónoma, a partir de una lectura profunda, comprensiva y crítica, obras completas y fragmentos literarios latinos seleccionados de diversos géneros y temáticas, y de complejidad creciente, aplicando estrategias de análisis y reflexión que impliquen movilizar la propia experiencia, comprender el mundo y la condición humana, y que permitan desarrollar la sensibilidad estética y el hábito lector."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL4",
+            "CP1",
+            "CC3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              475
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-2",
+          "codigoOficial": "3.2",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Detectar, analizar y explicar los géneros, temas, tópicos y valores éticos o estéticos de las obras o fragmentos de la literatura latina comparándolos con obras o fragmentos literarios de épocas posteriores, desde un enfoque intertextual."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL4",
+            "CC3",
+            "CCEC1",
+            "CCEC2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              475
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-3",
+          "codigoOficial": "3.3",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Identificar y definir términos latinos que designan ideas fundamentales para el estudio y comprensión de la civilización latina y cuyo aprendizaje combina conocimientos léxicos y culturales, tales como imperium, natura, civis o paterfamilias, en textos de diferentes formatos, asimilando y apreciando su relevancia."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL4",
+            "CC3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              475
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-4",
+          "codigoOficial": "3.4",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Componer textos individuales o colectivos con intención literaria y conciencia de estilo, en distintos soportes y con otros lenguajes artísticos y audiovisuales, a partir de la lectura de obras o fragmentos significativos de cualquier época en los que se haya partido de la civilización y cultura romanas antiguas como fuente de inspiración, comentando y compartiendo las creaciones con el resto del alumnado."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL4",
+            "CP1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              475
+            ]
+          }
+        },
+        {
+          "id": "cri-2-4-1",
+          "codigoOficial": "4.1",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Conocer, analizar y explicar los hechos y procesos históricos y políticos del mundo romano a través de sus protagonistas, siguiendo criterios dados, encuadrándolos en su período correspondiente, así como las principales líneas de pensamiento, instituciones, modos de vida y costumbres más característicos de la sociedad romana, comparándolas con las actuales."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CD1",
+            "CD2",
+            "CC1",
+            "CC2",
+            "CC3",
+            "CCEC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              475,
+              476
+            ]
+          }
+        },
+        {
+          "id": "cri-2-4-2",
+          "codigoOficial": "4.2",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Conocer los aspectos más relevantes de la religión, tanto de la oficial como de la popular, y de la mitología grecorromana identificando a las principales divinidades y héroes legendarios más relevantes a través de sus mitos, y reconociendo y valorando su pervivencia en la literatura y la cultura occidentales."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CD1",
+            "CD2",
+            "CC1",
+            "CC2",
+            "CC3",
+            "CCEC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              476
+            ]
+          }
+        },
+        {
+          "id": "cri-2-4-3",
+          "codigoOficial": "4.3",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Establecer y comentar con profundidad semejanzas y diferencias entre el mundo latino antiguo y el actual, especialmente en los aspectos políticos e ideológicos, resaltando los cambios más destacados y diferenciadores con respecto a la sociedad actual derivados de la evolución de las sociedades y los derechos humanos, y favoreciendo el desarrollo de una cultura compartida y una ciudadanía comprometida con la memoria colectiva y los valores democráticos."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CD1",
+            "CD2",
+            "CC1",
+            "CC2",
+            "CC3",
+            "CCEC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              476
+            ]
+          }
+        },
+        {
+          "id": "cri-2-4-4",
+          "codigoOficial": "4.4",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Debatir acerca de la importancia, pervivencia, evolución, asimilación o cuestionamiento de diferentes aspectos del legado romano en nuestra sociedad, utilizando estrategias retóricas y oratorias de manera consciente y progresivamente autónoma, mediando entre posturas cuando sea necesario, seleccionando y contrastando información y experiencias fiables y veraces, y mostrando interés, respeto y empatía por otras opiniones y argumentaciones."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CP3",
+            "CPSAA3.1",
+            "CC1",
+            "CC2",
+            "CC3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              476
+            ]
+          }
+        },
+        {
+          "id": "cri-2-4-5",
+          "codigoOficial": "4.5",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Elaborar trabajos de investigación en diferentes soportes que profundicen sobre distintos aspectos del legado de la civilización romana en el ámbito personal, religioso, ideológico y sociopolítico, que incluyan elementos críticos (como notas a pie de página), localizando, seleccionando, contrastando y reelaborando información procedente de diferentes fuentes, valorando de forma crítica su fiabilidad y pertinencia, y respetando los principios de rigor y propiedad intelectual, mediante citas bibliográficas o webgráficas correctas."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CD1",
+            "CD2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              476
+            ]
+          }
+        },
+        {
+          "id": "cri-2-5-1",
+          "codigoOficial": "5.1",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Identificar y explicar el legado material e inmaterial de la civilización latina como fuente de inspiración, analizando producciones culturales y artísticas posteriores."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CD1",
+            "CCEC1",
+            "CCEC2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              476
+            ]
+          }
+        },
+        {
+          "id": "cri-2-5-2",
+          "codigoOficial": "5.2",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Planificar y llevar a cabo investigaciones sobre el patrimonio histórico, arqueológico, artístico y cultural heredado de la civilización latina, identificando y localizando los monumentos clásicos más importantes en Castilla y León, en el resto de España y en Europa, actuando de forma adecuada, empática y respetuosa e interesándose por los procesos de construcción, preservación, conservación y restauración y por aquellas actitudes cívicas que aseguran su sostenibilidad, y presentar los resultados a través de diferentes soportes."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CD1",
+            "CD2",
+            "CC1",
+            "CC4",
+            "CE1",
+            "CCEC1",
+            "CCEC2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              476
+            ]
+          }
+        },
+        {
+          "id": "cri-2-5-3",
+          "codigoOficial": "5.3",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Planificar y llevar a cabo tareas de exploración de las huellas de la romanización y del legado romano en el entorno del alumnado en que se apliquen los conocimientos adquiridos y se reflexione sobre las implicaciones de sus distintos usos, dando ejemplos de la pervivencia de la Antigüedad Clásica en su vida cotidiana presentando sus resultados a través de diferentes soportes."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CD1",
+            "CD2",
+            "CCEC1",
+            "CCEC2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              476
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "es": "Traducción"
+          },
+          "apartados": [
+            {
+              "codigo": "1",
+              "nombre": {
+                "es": "Unidades lingüísticas de la lengua latina"
+              },
+              "saberes": [
+                {
+                  "id": "LAT.2.A.1.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Clases de palabras: Revisión de las clases de palabras, con especial atención a los elementos de subordinación."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      477
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.2.A.1.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Lengua flexiva: flexión nominal y pronominal (sistema casual y declinaciones) y flexión verbal (el sistema de conjugaciones). Formas menos usuales e irregulares."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      477
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.2.A.1.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Sintaxis oracional: funciones y sintaxis de los casos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      477
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.2.A.1.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Estructuras oracionales. La concordancia y el orden de palabras en oraciones simples y oraciones compuestas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      477
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.2.A.1.05",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Formas nominales del verbo. Gerundio, gerundivo y supino."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      477
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "2",
+              "nombre": {
+                "es": "La traducción: técnicas, procesos y herramientas"
+              },
+              "saberes": [
+                {
+                  "id": "LAT.2.A.2.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "El análisis morfosintáctico como herramienta de traducción."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      477
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.2.A.2.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Estrategias de traducción: formulación de expectativas a partir del entorno textual (título, obra) y del propio texto (campos temáticos, familias de palabras, etc.), así como a partir del contexto; conocimiento del tema; descripción de la estructura y género; peculiaridades lingüísticas de los textos traducidos (discurso directo / indirecto, uso de tiempos verbales, géneros verbales, pregunta retórica, etc.); errores frecuentes de traducción y técnicas para evitarlos (comprobar si la traducción está completa, control de acuerdo a criterios dados, delimitación de construcciones sintácticas)."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      477
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.2.A.2.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Herramientas de traducción: glosarios, diccionarios, atlas o correctores ortográficos en soporte analógico o digital, etc."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      477
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.2.A.2.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Lectura comparada de diferentes traducciones y comentario de textos bilingües a partir de terminología metalingüística."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      477
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.2.A.2.05",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Recursos estilísticos frecuentes y su relación con el contenido del texto. Comentario y análisis histórico, lingüístico y literario de textos clásicos originales."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      477
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.2.A.2.06",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Estrategias de retroversión de textos breves."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      477
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.2.A.2.07",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "La traducción como instrumento que construye y potencia el razonamiento lógico, y afianza la constancia, la memoria, la resolución de problemas y la capacidad de análisis y síntesis."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      477
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.2.A.2.08",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Reconocimiento y aceptación del error como parte del proceso de aprendizaje y mejora y actitud positiva de superación."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      477
+                    ]
+                  }
+                },
+                {
+                  "id": "LAT.2.A.2.09",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Ampliación de las estrategias y herramientas, analógicas y digitales, individuales y cooperativas, para la autoevaluación, la coevaluación y la autocorrección."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      477
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "es": "Plurilingüismo"
+          },
+          "saberes": [
+            {
+              "id": "LAT.2.B.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Influencia y pervivencia del latín en la evolución de las lenguas de enseñanza y del resto de lenguas que conforman el repertorio lingüístico individual del alumnado."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  477
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.B.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Reglas fonéticas en la evolución del latín a las lenguas de enseñanza. Cultismos y términos patrimoniales."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  477
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.B.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Léxico: lexemas, sufijos y prefijos de origen latino presentes en el léxico de uso común y en el específico de las ciencias y la técnica; significado y definición de palabras de uso común en las lenguas de enseñanza a partir de sus étimos de origen latino; expresiones latinas integradas en las lenguas modernas y su empleo en diferentes tipos de textos (literarios, periodísticos, publicitarios). Latinismos y aforismos presentes en la lengua culta."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  477,
+                  478
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.B.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Interés por profundizar en el conocimiento del significado etimológico de las palabras. Importancia del uso adecuado y preciso del vocabulario como instrumento básico en la comunicación cotidiana, técnica y académica."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.B.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "El latín como fundamento del léxico de las ciencias, la técnica, las Humanidades y la lengua académica, y que favorece un más fácil acercamiento a otras lenguas modernas, romances y no romances."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.B.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Respeto por todas las lenguas y reconocimiento y aceptación de las diferencias culturales de las gentes que las hablan."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.B.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Profundización en el conocimiento y uso de herramientas analógicas y digitales para el aprendizaje, la comunicación y el desarrollo de proyectos con hablantes o estudiantes de latín a nivel transnacional."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.B.08",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Ampliación del repertorio de expresiones y léxico específico para reflexionar y compartir la reflexión sobre la comunicación, la lengua, el aprendizaje y las herramientas de comunicación y aprendizaje (metalenguaje)."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.B.09",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Creación y asimilación de un vocabulario latino avanzado y de gran rendimiento en el trabajo con textos latinos, del ámbito historiográfico, retórico y filosófico."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "C",
+          "nombre": {
+            "es": "Educación literaria"
+          },
+          "saberes": [
+            {
+              "id": "LAT.2.C.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "La lengua latina como principal vía de transmisión del Mundo Clásico."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.C.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Etapas y vías de transmisión de la literatura latina: profundización."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.C.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Principales géneros de la literatura latina: origen, tipología, cronología, temas, motivos, tradición, características y principales autores."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.C.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Técnicas para el comentario y análisis lingüístico y literario de los textos literarios latinos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.C.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Recepción de la literatura latina: influencia en la producción cultural europea, nociones básicas de intertextualidad, imitatio, aemulatio, interpretatio, allusio."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.C.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Analogías y diferencias entre los géneros literarios latinos y los de la literatura actual."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.C.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Introducción a la crítica literaria: profundización."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.C.08",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Interés hacia la literatura como fuente de placer y de conocimiento del mundo."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.C.09",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Respeto y valoración por la propiedad intelectual y derechos de autor sobre las fuentes consultadas y contenidos utilizados: herramientas para el tratamiento de datos bibliográficos y recursos para evitar el plagio."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "D",
+          "nombre": {
+            "es": "La antigua Roma"
+          },
+          "saberes": [
+            {
+              "id": "LAT.2.D.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Geografía del proceso de expansión de Roma desde su nacimiento hasta la desaparición del Imperio romano."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.D.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Topografía de la Antigua Roma, lugares relevantes en la historia legendaria e histórica de la ciudad y su reflejo en la estructura urbana actual."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.D.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Historia de la Antigua Roma: etapas de la historia de Roma (monarquía, república, imperio); hitos de la historia del mundo romano entre los siglos VIII a.C. y V d.C.; leyendas y principales episodios de la historia de Roma; estudio de los protagonistas históricos más relevantes de la historia de Roma en los textos latinos y griegos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  478,
+                  479
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.D.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Historia y organización política y social de Roma como parte esencial de la historia y cultura de la sociedad actual."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  479
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.D.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Instituciones, creencias y formas de vida de la civilización latina desde la perspectiva sociocultural actual."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  479
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.D.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Influencias de la cultura griega en la civilización latina: Graecia capta ferum victorem cepit. Grecia en los textos literarios latinos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  479
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.D.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "La aportación de Roma a la cultura y al pensamiento de la sociedad occidental. La antigua Roma en textos de épocas posteriores."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  479
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.D.08",
+              "codigoOficial": null,
+              "texto": {
+                "es": "El mar Mediterráneo como encrucijada de culturas y vehículo de transmisión cultural entre occidente y oriente. Relación de Roma con las culturas extranjeras."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  479
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "E",
+          "nombre": {
+            "es": "Legado y patrimonio"
+          },
+          "saberes": [
+            {
+              "id": "LAT.2.E.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Legado, herencia y patrimonio culturales: profundización."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  479
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.E.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "La transmisión textual latina como patrimonio cultural y fuente de conocimiento a través de diferentes culturas y épocas. Soportes de escritura: tipos y preservación."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  479
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.E.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Proceso de sincretismo entre la mitología griega y romana. La mitología clásica en manifestaciones literarias y artísticas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  479
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.E.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "La romanización de Hispania: causas y consecuencias. Las huellas de su pervivencia."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  479
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.E.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Obras públicas y urbanismo: construcción, conservación, preservación y restauración."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  479
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.E.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "El derecho romano, su transmisión y documentos actuales. Su importancia en el sistema jurídico actual."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  479
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.E.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Evolución de las instituciones políticas romanas a lo largo de su historia. Su influencia y pervivencia en el sistema político actual. La importancia del discurso público para la vida política y social."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  479
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.E.08",
+              "codigoOficial": null,
+              "texto": {
+                "es": "La oratoria en Roma. Técnicas de debate y de exposición oral. Oratoria en la Antigüedad y en mundo moderno."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  479
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.E.09",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Principales obras artísticas de la Antigüedad romana."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  479
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.E.10",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Principales yacimientos arqueológicos, museos o festivales relacionados con la Antigüedad Clásica en Castilla y León y en el resto de España."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  479
+                ]
+              }
+            },
+            {
+              "id": "LAT.2.E.11",
+              "codigoOficial": null,
+              "texto": {
+                "es": "La filosofía en Roma y su influencia en el pensamiento occidental actual."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  479
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "estado": "revisado",
+    "fuenteComprobada": true,
+    "fechaUltimaRevision": "2026-12-04",
+    "metodo": "Extracción por coordenadas con PyMuPDF, cotejo íntegro independiente con Poppler, inspección visual y revisión humana final.",
+    "notas": [
+      "Las abreviaturas de materia y los identificadores individuales de contenidos son internos del proyecto. Se conserva la numeración oficial de los criterios, las letras y los títulos de bloques y la secuenciación publicada. Los contenidos sin código oficial individual tienen codigoOficial null.",
+      "Se conservan las competencias específicas comunes a la materia y los desarrollos diferenciados de cada curso. Los descriptores de Bachillerato mantienen todos sus niveles, incluidos CPSAA1.1, CPSAA3.1 y CCEC3.1.",
+      "La introducción conserva la presentación, las contribuciones, las explicaciones de los elementos curriculares y las orientaciones anteriores al currículo.",
+      "No se inventan vínculos directos entre criterios y contenidos: saberesBasicosRefs queda vacío porque la fuente no publica esas asociaciones.",
+      "Primero se implanta en 2022/2023 y segundo en 2023/2024. El carácter indicado corresponde a la clasificación principal; las materias de modalidad también pueden ofertarse como optativas en las condiciones de los artículos 15 a 19.",
+      "La corrección oficial del 5 de octubre de 2022 afecta a disposiciones transitorias y derogatorias; no altera los currículos del anexo III."
+    ]
+  }
+}

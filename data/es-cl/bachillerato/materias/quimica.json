@@ -1,0 +1,1338 @@
+{
+  "$schema": "../../../../schemas/materia.schema.json",
+  "schemaVersion": "0.10.0",
+  "id": "es-cl.bachillerato.quimica",
+  "territorio": "es-cl",
+  "etapa": "bachillerato",
+  "materia": {
+    "codigo": "QUI",
+    "nombre": {
+      "es": "Química"
+    },
+    "cursos": [
+      {
+        "curso": 2,
+        "caracter": "modalidad"
+      }
+    ]
+  },
+  "vigencia": {
+    "entradaEnVigor": "2022-10-01",
+    "aplicableDesdeCurso": "2023/2024",
+    "hasta": null,
+    "estado": "vigente"
+  },
+  "fuentes": [
+    {
+      "id": "es-cl-bachillerato-decreto-40-2022",
+      "tipo": "decreto",
+      "titulo": "Decreto 40/2022, de 29 de septiembre, por el que se establece la ordenación y el currículo del bachillerato en la Comunidad de Castilla y León.",
+      "publicacion": "Boletín Oficial de Castilla y León",
+      "numero": "190",
+      "fechaPublicacion": "2022-09-30",
+      "cve": "BOCYL-D-30092022-4",
+      "urlOficial": "https://bocyl.jcyl.es/boletines/2022/09/30/pdf/BOCYL-D-30092022-4.pdf",
+      "urlVerificacion": "https://bocyl.jcyl.es/boletines/2022/09/30/pdf/BOCYL-D-30092022-4.pdf",
+      "anexo": "III",
+      "paginasMateria": {
+        "desde": 654,
+        "hasta": 665
+      }
+    }
+  ],
+  "introduccion": {
+    "es": [
+      "En la naturaleza existen infinidad de procesos y fenómenos que la ciencia trata de explicar a través de sus diferentes leyes y teorías. El aprendizaje de disciplinas científicas formales como la química fomenta en los estudiantes el interés por comprender la realidad y valorar la relevancia de esta ciencia tan completa y versátil a partir del conocimiento de las aplicaciones que tiene en distintos contextos. Mediante el estudio de la química se consigue que el alumnado desarrolle competencias para comprender y describir cómo es la composición y la naturaleza de la materia y cómo se transforma con el fin de alcanzar los objetivos de desarrollo sostenible que figuran en la agenda 2030.",
+      "A lo largo de la educación secundaria obligatoria y el primer curso de bachillerato, el alumnado se ha iniciado en el conocimiento de la química y, mediante una primera aproximación, ha aprendido los principios básicos de esta ciencia, y cómo estos se aplican a la descripción de los fenómenos químicos más sencillos. A partir de aquí, el propósito principal de esta materia es profundizar sobre estos conocimientos para aportar al alumnado una visión más amplia de esta ciencia, y otorgarle una base de conocimientos y las habilidades experimentales necesarias, para que pueda juzgar y comprender de forma crítica el mundo que le rodea y pueda continuar sus estudios, si así lo desea, en áreas relacionadas con la química.",
+      "Contribución de la materia al logro de los objetivos de etapa",
+      "La materia Química permite desarrollar en el alumnado las capacidades necesarias para alcanzar todos y cada uno de los objetivos de la etapa de bachillerato, contribuyendo en mayor grado a algunos de ellos, en los siguientes términos:",
+      "A través de esta materia se capacita al alumnado para que pueda analizar la relación de dependencia entre nuestras formas de vida y el entorno, demostrando un compromiso ético y ecosocialmente responsable y contribuyendo de este modo al ejercicio de una ciudadanía responsable. De especial interés es lo que esta materia puede aportar con relación al cambio climático y la defensa del desarrollo sostenible, afianzando la sensibilidad y el respeto por el medio ambiente y reconociendo el reto que supone la utilización creciente de nuevas fuentes de energía alternativas. Todo ello evita que se produzca una separación entre la ciencia que se explica en el aula y el mundo que nos rodea.",
+      "Desde un punto de vista científico, facilita la comprensión de los elementos y procedimientos fundamentales de la investigación y de los métodos científicos a través de los proyectos de investigación que se plantean a lo largo del curso y, permite, además, utilizar con solvencia y responsabilidad las tecnologías de la información y la comunicación, a través de búsquedas en internet, aplicando criterios de validez, calidad, actualidad y fiabilidad, así como utilizar distintos dispositivos, herramientas, aplicaciones y servicios en línea para comunicarse y trabajar colaborativamente o elaborar contenidos.",
+      "Además de lo anterior, a través del conocimiento de los logros de científicas y científicos, es posible inculcar que es necesario aprovechar el talento científico de hombres y mujeres para aportar ideas que hagan de la ciencia el motor para un adecuado desarrollo social y económico y valorar críticamente las desigualdades existentes.",
+      "Contribución de la materia al desarrollo de las competencias clave",
+      "La materia Química contribuye a la adquisición de las distintas competencias clave en el bachillerato en la siguiente medida:",
+      "Competencia en comunicación lingüística",
+      "Explicación de los fenómenos químicos y expresión de observaciones de forma oral y escrita con fluidez; comprensión, interpretación y valoración, con actitud crítica de textos orales con coherencia, corrección y adecuación a los diferentes contextos sociales y académicos en los que se desenvuelva; y, participación en interacciones comunicativas con respeto y actitud cooperativa.",
+      "Competencia plurilingüe",
+      "Respuesta eficaz a sus necesidades comunicativas en investigación y ciencia puesto que muchas de las publicaciones que tiene que consultar se encuentran en lengua inglesa.",
+      "Competencia matemática y competencia en ciencia, tecnología e ingeniería",
+      "Comprensión del mundo utilizando los métodos científicos e indagando en las causas que motivan dicho comportamiento con el objeto de transformar el entorno de forma comprometida, responsable y sostenible.",
+      "Competencia digital",
+      "Uso seguro, saludable, sostenible, crítico y responsable de las tecnologías digitales para el aprendizaje que será necesario que utilicen en el tratamiento y selección de datos y a la hora de comunicarse e interpretar y producir materiales en diferentes formatos.",
+      "Competencia personal, social y aprender a aprender",
+      "Emisión de juicios éticos y críticos sobre los hechos científicos y tecnológicos relacionados con la química e incorporación a su aprendizaje de las experiencias de los demás, potenciando sus inquietudes y realizando autoevaluaciones sobre su proceso de aprendizaje y el uso de recursos variados, conociendo los riesgos que puedan tener para la salud.",
+      "Competencia ciudadana",
+      "Manejo con respeto de las reglas y normativa de la química y adopción de una actitud dialogante, respetuosa y argumentada en el trabajo colaborativo, valorando la importancia de los avances científicos de hombres y mujeres, sus límites, las cuestiones éticas que se puedan generar y el desarrollo de un estilo de vida acorde con los objetivos de Desarrollo Sostenible planteados en la agenda 2030.",
+      "Competencia emprendedora",
+      "Fomento de la transformación de ideas en actos, el pensamiento crítico, las capacidades de planificación, trabajo en equipo y actitudes de autonomía, interés y esfuerzo en la planificación y realización de experimentos químicos.",
+      "Competencias específicas de la materia",
+      "La adquisición de las competencias específicas constituye la base para la evaluación competencial del alumnado.",
+      "El nivel de desarrollo de cada competencia específica vendrá determinado por el grado de consecución de los criterios de evaluación con los que se vincula, por lo que estos han de entenderse como herramientas de diagnóstico en relación con el desarrollo de las propias competencias específicas.",
+      "Estos criterios se han formulado vinculados a los descriptores de las competencias clave en la etapa, a través de las competencias específicas, de tal forma que no se produzca una evaluación de la materia independiente de las competencias clave.",
+      "Este enfoque competencial implica la necesidad de que los criterios de evaluación midan tanto los productos finales esperados (resultados) como los procesos y actitudes que acompañan su elaboración. Para ello, y dado que los aprendizajes propios de Química se han desarrollado habitualmente a partir de situaciones de aprendizaje contextualizadas, bien reales o bien simuladas, los criterios de evaluación se deberán ahora comprobar mediante la puesta en práctica de técnicas y procedimientos también contextualizados a la realidad del alumnado.",
+      "Criterios de evaluación",
+      "La adquisición de las competencias específicas constituye la base para la evaluación competencial del alumnado.",
+      "El nivel de desarrollo de cada competencia específica vendrá determinado por el grado de consecución de los criterios de evaluación con los que se vincula, por lo que estos han de entenderse como herramientas de diagnóstico en relación con el desarrollo de las propias competencias específicas.",
+      "Estos criterios se han formulado vinculados a los descriptores de las competencias clave en la etapa, a través de las competencias específicas, de tal forma que no se produzca una evaluación de la materia independiente de las competencias clave.",
+      "Este enfoque competencial implica la necesidad de que los criterios de evaluación midan tanto los productos finales esperados (resultados) como los procesos y actitudes que acompañan su elaboración. Para ello, y dado que los aprendizajes propios de Química se han desarrollado habitualmente a partir de situaciones de aprendizaje contextualizadas, bien reales o bien simuladas, los criterios de evaluación se deberán ahora comprobar mediante la puesta en práctica de técnicas y procedimientos también contextualizados a la realidad del alumnado.",
+      "Contenidos",
+      "Los contenidos se han formulado integrando conocimientos, destrezas y actitudes cuyo aprendizaje resulta necesario para la adquisición de las competencias específicas. Por ello, a la hora de su determinación se han tenido en cuenta los criterios de evaluación, puesto que estos últimos determinan los aprendizajes necesarios para adquirir cada una de las competencias específicas.",
+      "A pesar de ello, en el currículo establecido en este decreto no se presentan los contenidos vinculados directamente a cada criterio de evaluación, ya que las competencias específicas se evaluarán a través de la puesta en acción de diferentes contenidos. De esta manera se otorga al profesorado la flexibilidad suficiente para que pueda establecer en su programación docente las conexiones que demanden los criterios de evaluación en función de las situaciones de aprendizaje que al efecto diseñe.",
+      "Los contenidos de la materia Química se estructuran en tres bloques, a saber: enlace químico y estructura de la materia, reacciones químicas y química orgánica. Aunque se presenten en un orden prefijado la distribución a lo largo de un curso escolar permite una flexibilidad en temporalización y metodología.",
+      "En el primer bloque se profundiza sobre la estructura de la materia y el enlace químico, haciendo uso de principios fundamentales de la mecánica cuántica para la descripción de los átomos, su estructura nuclear y su corteza electrónica, y para el estudio de la formación y las propiedades de elementos y compuestos a través de los distintos tipos de enlaces químicos y de fuerzas intermoleculares.",
+      "El segundo, introduce al alumnado en los aspectos más avanzados de las reacciones químicas añadiendo, a los cálculos estequiométricos de cursos anteriores, el estudio de sus fundamentos termodinámicos y cinéticos. A continuación, se aborda el estado de equilibrio químico resaltando la importancia de las reacciones que se producen en la formación de precipitados, entre ácidos y bases y entre pares redox conjugados.",
+      "Por último, el tercer bloque abarca el amplio campo de la Química orgánica en el que se describen a fondo la estructura y la reactividad de los compuestos orgánicos.",
+      "Orientaciones metodológicas",
+      "Estas orientaciones se concretan para la materia Química a partir de los principios metodológicos de la etapa establecidos en el anexo II.A.",
+      "La metodología es un elemento del currículo que incluye los grandes principios de intervención educativa y cómo actuar para el logro de los objetivos de la etapa de bachillerato. Esta metodología deberá estar fundamentada en principios básicos del aprendizaje por competencias. Los procesos de enseñanza aprendizaje deberán facilitar la construcción de aprendizajes significativos y funcionales ajustándose al nivel competencial inicial del alumnado.",
+      "El desarrollo del currículo requiere un enfoque globalizador e interdisciplinar que en la medida de lo posible tome como punto de partida centros de interés del alumnado, con una perspectiva inclusiva que tenga en cuenta la diversidad del mismo. Según este enfoque se debe reservar para el alumnado un papel activo y autónomo consciente de ser el responsable de su aprendizaje para lo que se desarrollarán actividades y tareas que fomenten esa motivación, sea en el laboratorio o en el aula. El profesorado será el motor y guía que fomentará el interés como paso inicial para conseguir una motivación plena, utilizando metodologías activas y contextualizadas, es decir, aquellas que facilitan la participación e implicación del alumnado y la adquisición y uso de conocimientos en situaciones reales. También el profesorado potenciará la realización de tareas cuya resolución suponga un reto y desafío intelectual para el alumnado que permitan movilizar su potencial cognitivo, incrementar su autonomía, su autoconcepto académico y la consideración positiva frente al esfuerzo.",
+      "La selección y uso de recursos y materiales didácticos constituye un aspecto esencial del diseño de la práctica docente, para lo cual debemos tener presente además de la relación con el objetivo de aprendizaje que se persigue, aspectos tales como su adecuación al contexto de aprendizaje, la flexibilidad durante el proceso de enseñanza, el grado de adaptabilidad a la diversidad y al ritmo de trabajo del alumnado, la facilidad de uso y disponibilidad, y su capacidad para generar motivación en los estudiantes. El uso de recursos y materiales didácticos pueden ser diversos, tales como materiales impresos, materiales audiovisuales, destacando el uso de las Tecnologías de la Información y la Comunicación, como recurso metodológico indispensable en las aulas.",
+      "El trabajo cooperativo y en equipo, adecuadamente planificado, constituye un recurso de primer nivel para la adquisición de ciertos aprendizajes, además de incidir de manera natural en los factores de clave motivacional y de ajuste emocional. Incorporar actividades y tareas de naturaleza diferente, tanto en su presentación, como desarrollo, ejecución y formato, contribuye a fomentar las relaciones entre aprendizajes, facilita oportunidades de logro a todo el alumnado y mejora la motivación de los mismos. La organización grupal será flexible, así como la distribución de espacios, favoreciendo la movilidad en las aulas o en el laboratorio y permitiendo un flujo de comunicación real entre alumnado y profesorado.",
+      "Orientaciones para la evaluación",
+      "Las orientaciones para la evaluación de la etapa vienen definidas en el anexo II.B. A partir de estas, se concretan las siguientes orientaciones para la evaluación de los aprendizajes del alumnado en la materia Química.",
+      "Los instrumentos de evaluación asociados serán variados y dotados de capacidad diagnóstica y de mejora. Prevalecerán los instrumentos que pertenezcan a técnicas de observación y a técnicas de análisis del desempeño del alumnado, por encima de aquellos instrumentos vinculados a técnicas de rendimiento.",
+      "En concreto, dentro de las técnicas de observación se utilizarán guías de observación y escalas de actitudes para registrar las aportaciones y el trabajo diario del alumnado; dentro de las técnicas de análisis del desempeño se evaluarán ejercicios, trabajos, proyectos o trabajos de investigación y, en cuanto a las técnicas de rendimiento, sería apropiada la utilización de instrumentos que permitan pruebas orales, escritas o prácticas.",
+      "Situaciones de aprendizaje",
+      "La conceptualización de las situaciones de aprendizaje, junto a las orientaciones generales para su diseño y puesta en práctica, se recogen en el anexo II.C.",
+      "Se plantean aquí, a modo de ejemplo, cuatro propuestas para el desarrollo de situaciones de aprendizaje en escenarios reales, no solo en el ámbito educativo, sino también en el personal, social y profesional.",
+      "Entre las propuestas ligadas al ámbito educativo, en el contexto de actividades complementarias y extraescolares se puede plantear una visita a un centro de investigación cercano al centro educativo u organizar alguna charla o ponencia de carácter científico, bien presencial u online que les muestre el trabajo diario de los científicos y científicas o algún tema de interés o de actualidad relacionado con la materia.",
+      "Entre las propuestas ligadas al ámbito personal, en el contexto de los hábitos de vida saludable y gestión de las emociones, se puede plantear un trabajo en el que se analice la importancia de la salud física y mental en los adolescentes. Para ello, estudiar la relación de los compuestos químicos presentes en nuestro organismo con nuestro bienestar y estado de ánimo, y cómo influyen en éstos los hábitos de vida saludables; así como una reflexión sobre los beneficios que ha aportado la química a este campo y el de salud en general.",
+      "Entre las propuestas ligadas al ámbito social, en el contexto del bienestar, plantear una situación-problema relacionada con la comprensión de las reacciones químicas que regulan los procesos biológicos que afectan a nuestra salud investigando sobre nuevos fármacos, más selectivos y eficientes.",
+      "Entre las propuestas ligadas al ámbito profesional, en el contexto de las profesiones, proponer un trabajo y valoración de las distintas salidas laborales directamente relacionadas con el ámbito de la química.",
+      "Aprendizaje interdisciplinar desde la materia",
+      "La interdisciplinariedad puede entenderse como una estrategia pedagógica que implica la interacción de varias disciplinas. El aprendizaje interdisciplinar proporciona al alumnado oportunidades para utilizar conocimientos y destrezas relacionadas con dos o más materias. A su vez, le permite aplicar capacidades en un contexto significativo, desarrollando su habilidad para pensar, razonar y transferir conocimientos, procedimientos y actitudes de una materia a otra.",
+      "El desarrollo de la ciencia y la tecnología requiere del trabajo colaborativo desde diferentes disciplinas científicas, es por ello que el enfoque interdisciplinar cobra especial importancia. La materia Química está vinculada con las materias de Biología, y Matemáticas, que proporciona las herramientas necesarias para la resolución de problemas, así como con el uso de las tecnologías de la información y la comunicación (relacionado con el área científico-tecnológica). La realización de actividades en las que se trabaje de forma interdisciplinar ayuda a desarrollar conocimientos desde un punto de vista holístico y potencia que el alumnado adquiera una visión global de los distintos contenidos que va adquiriendo en su proceso de enseñanza aprendizaje."
+    ]
+  },
+  "competenciasEspecificas": [
+    {
+      "id": "ce-1",
+      "codigoOficial": "1",
+      "enunciado": {
+        "es": "Comprender, describir y aplicar los fundamentos de los procesos químicos más importantes, atendiendo a su base experimental y a los fenómenos que describen, para reconocer el papel relevante de la química en el desarrollo de la sociedad."
+      },
+      "descripcion": {
+        "es": [
+          "La química, como disciplina de las ciencias naturales, trata de descubrir a través de los procedimientos científicos cuáles son los porqués últimos de los fenómenos que ocurren en la naturaleza y de darles una explicación plausible a partir de las leyes científicas que los rigen. Además, esta disciplina tiene una importante base experimental que la convierte en una ciencia versátil y de especial relevancia para la formación clave del alumnado que vaya a optar por continuar su formación en itinerarios científicos, tecnológicos o sanitarios.",
+          "Con el desarrollo de esta competencia específica se pretende que el alumnado comprenda también que la química es una ciencia viva, cuyas repercusiones no solo han sido importantes en el pasado, sino que también suponen una importante contribución en la mejora de la sociedad presente y futura. A través de las distintas ramas de la química, el alumnado será capaz de descubrir cuáles son sus aportaciones más relevantes en la tecnología, la economía, la sociedad y el medioambiente."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CP1",
+        "STEM1",
+        "STEM2",
+        "STEM3",
+        "STEM4",
+        "CE1"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          659
+        ]
+      }
+    },
+    {
+      "id": "ce-2",
+      "codigoOficial": "2",
+      "enunciado": {
+        "es": "Adoptar los modelos y leyes de la química aceptados como base de estudio de las propiedades de los sistemas materiales, para inferir soluciones generales a los problemas cotidianos relacionados con las aplicaciones prácticas de la química y sus repercusiones en el medioambiente."
+      },
+      "descripcion": {
+        "es": [
+          "La ciencia química constituye un cuerpo de conocimiento racional, coherente y completo cuyas leyes y teorías se fundamentan en principios básicos y observaciones experimentales. Sería insuficiente, sin embargo, que el alumnado aprendiese química solo en este aspecto. Es necesario demostrar que el modelo coherente de la naturaleza que se presenta en esta ciencia es válido a través del contacto con situaciones cotidianas y con las preguntas que surgen de la observación de la realidad. Así, el alumnado que estudie esta disciplina debe ser capaz de identificar los principios básicos de la química que justifican que los sistemas materiales tengan determinadas propiedades y aplicaciones de acuerdo con su composición y que existe una base fundamental de carácter químico en el fondo de cada una de las cuestiones medioambientales actuales y, sobre todo, en las ideas y métodos para solucionar los problemas relacionados con ellas.",
+          "Solo desde este conocimiento profundo de la base química de la naturaleza de la materia y de los cambios que le afectan se podrán encontrar respuestas y soluciones efectivas a cuestiones reales y prácticas, tal y como se presentan a través de nuestra percepción o se formulan en los medios de comunicación."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL1",
+        "CCL2",
+        "STEM2",
+        "STEM5",
+        "CD5",
+        "CE1"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          659
+        ]
+      }
+    },
+    {
+      "id": "ce-3",
+      "codigoOficial": "3",
+      "enunciado": {
+        "es": "Utilizar con corrección los códigos del lenguaje químico (nomenclatura química, unidades, ecuaciones, etc.), aplicando sus reglas específicas, para emplearlos como base de una comunicación adecuada entre diferentes comunidades científicas y como herramienta fundamental en la investigación de esta ciencia."
+      },
+      "descripcion": {
+        "es": [
+          "La química utiliza lenguajes cuyos códigos son muy específicos y que es necesario conocer para trabajar en esta disciplina y establecer relaciones de comunicación efectiva entre los miembros de la comunidad científica. En un sentido amplio, esta competencia no se enfoca exclusivamente en utilizar de forma correcta las normas de la IUPAC para nombrar y formular, sino que también hace alusión a todas las herramientas que una situación relacionada con la química pueda requerir, como las herramientas matemáticas que se refieren a ecuaciones y operaciones, o los sistemas de unidades y las conversiones adecuadas dentro de ellos, por ejemplo.",
+          "El correcto manejo de datos e información relacionados con la química, sea cual sea el formato en que sean proporcionados, es fundamental para la interpretación y resolución de problemas, la elaboración correcta de informes científicos e investigaciones, la ejecución de prácticas de laboratorio, o la resolución de ejercicios, por ejemplo. Debido a ello, esta competencia específica supone un apoyo muy importante para la ciencia en general, y para la química en particular."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL1",
+        "CCL5",
+        "STEM4",
+        "CPSAA4",
+        "CE3"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          659,
+          660
+        ]
+      }
+    },
+    {
+      "id": "ce-4",
+      "codigoOficial": "4",
+      "enunciado": {
+        "es": "Reconocer la importancia del uso responsable de los productos y procesos químicos, elaborando argumentos informados sobre la influencia positiva que la química tiene sobre la sociedad actual, para contribuir a superar las connotaciones negativas que en multitud de ocasiones se atribuyen al término «químico»."
+      },
+      "descripcion": {
+        "es": [
+          "Existe la idea generalizada en la sociedad, quizás influida por los medios de comunicación, especialmente en los relacionados con la publicidad de ciertos productos, de que los productos químicos, y la química en general, son perjudiciales para la salud y el medioambiente. Esta creencia se sustenta, en la mayoría de las ocasiones, en la falta de información y de alfabetización científica de la población. El alumnado que estudia Química debe ser consciente de que los principios fundamentales que explican el funcionamiento del universo tienen una base científica, así como ser capaz de explicar que las sustancias y procesos naturales se pueden describir y justificar a partir de los conceptos de esta ciencia.",
+          "Además de esto, las ideas aprendidas y practicadas en esta etapa les deben capacitar para argumentar y explicar los beneficios que el progreso de la química ha tenido sobre el bienestar de la sociedad y que los problemas que a veces conllevan estos avances son causados por el empleo negligente, desinformado, interesado o irresponsable de los productos y procesos que ha generado el desarrollo de la ciencia y la tecnología."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL1",
+        "STEM1",
+        "STEM2",
+        "STEM5",
+        "CPSAA4",
+        "CPSAA5",
+        "CC4",
+        "CE2"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          660
+        ]
+      }
+    },
+    {
+      "id": "ce-5",
+      "codigoOficial": "5",
+      "enunciado": {
+        "es": "Aplicar técnicas de trabajo propias de las ciencias experimentales y el razonamiento lógico-matemático en la resolución de problemas de química y en la interpretación de situaciones relacionadas, valorando la importancia de la cooperación, para poner en valor el papel de la química en una sociedad basada en valores éticos y sostenibles."
+      },
+      "descripcion": {
+        "es": [
+          "En toda actividad científica la colaboración entre diferentes individuos y entidades es fundamental para conseguir el progreso científico. Trabajar en equipo, utilizar con solvencia herramientas digitales y recursos variados y compartir los resultados de los estudios, respetando siempre la atribución de los mismos, repercute en un crecimiento notable de la investigación científica, pues el avance es cooperativo. Que haya una apuesta firme por la mejora de la investigación científica, con hombres y mujeres que deseen dedicarse a ella por vocación, es muy importante para nuestra sociedad actual pues implica la mejora de la calidad de vida, la tecnología y la salud, entre otras.",
+          "El desarrollo de esta competencia específica persigue que el alumnado se habitúe desde esta etapa a trabajar de acuerdo a los principios básicos que se ponen en práctica en las ciencias experimentales y desarrolle una afinidad por la ciencia, por las personas que se dedican a ella y por las entidades que la llevan a cabo y que trabajan por vencer las desigualdades de género, orientación, creencia, etc. A su vez, adquirir destrezas en el uso del razonamiento científico les da la capacidad de interpretar y resolver situaciones problemáticas en diferentes contextos de la investigación, el mundo laboral y su realidad cotidiana."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CP1",
+        "STEM1",
+        "STEM2",
+        "STEM3",
+        "CD1",
+        "CD2",
+        "CD3",
+        "CD5"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          660,
+          661
+        ]
+      }
+    },
+    {
+      "id": "ce-6",
+      "codigoOficial": "6",
+      "enunciado": {
+        "es": "Reconocer y analizar la química como un área de conocimiento multidisciplinar y versátil, poniendo de manifiesto las relaciones con otras ciencias y campos de conocimiento, para realizar a través de ella una aproximación holística al conocimiento científico y global."
+      },
+      "descripcion": {
+        "es": [
+          "No es posible comprender profundamente los conceptos fundamentales de la química sin conocer las leyes y teorías de otros campos de la ciencia relacionados con ella. De la misma forma, es necesario aplicar las ideas básicas de la química para entender los fundamentos de otras disciplinas científicas. Al igual que la sociedad está profundamente interconectada, la química no es una disciplina científica aislada, y las contribuciones de la química al desarrollo de otras ciencias y campos de conocimiento (y viceversa) son imprescindibles para el progreso global de la ciencia, la tecnología y la sociedad.",
+          "Para que el alumnado llegue a ser competente desarrollará su aprendizaje a través del estudio experimental y la observación de situaciones en las que se ponga de manifiesto esta relación interdisciplinar; la aplicación de herramientas tecnológicas en la indagación y la experimentación; y el empleo de herramientas matemáticas y el razonamiento lógico en la resolución de problemas propios de la química. Esta base de carácter interdisciplinar y holístico que es inherente a la química proporciona a los alumnos que la estudian unos cimientos adecuados para que puedan continuar estudios en diferentes ramas de conocimiento, y a través de diferentes itinerarios formativos, lo que contribuye de forma eficiente a la formación de personas competentes."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "STEM4",
+        "CPSAA3.2",
+        "CC4"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          661
+        ]
+      }
+    }
+  ],
+  "desarrollos": [
+    {
+      "curso": 2,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-2-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Reconocer la importancia de la química y sus conexiones con otras áreas en el desarrollo de la sociedad, el progreso de la ciencia, la tecnología, la economía y el desarrollo sostenible respetuoso con el medioambiente, identificando los avances en el campo de la química que han sido fundamentales en estos aspectos."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM2",
+            "CE1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              661
+            ]
+          }
+        },
+        {
+          "id": "cri-2-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Describir los principales procesos químicos que suceden en el entorno y las propiedades de los sistemas materiales a partir de los conocimientos, destrezas y actitudes propios de las distintas ramas de la química."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM2",
+            "STEM4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              661
+            ]
+          }
+        },
+        {
+          "id": "cri-2-1-3",
+          "codigoOficial": "1.3",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Reconocer la naturaleza experimental e interdisciplinar de la química y su influencia en la investigación científica y en los ámbitos económico y laboral actuales, considerando los hechos empíricos y sus aplicaciones en otros campos del conocimiento y la actividad humana."
+          },
+          "descriptoresOperativosRefs": [
+            "CP1",
+            "STEM2",
+            "STEM3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              661
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Relacionar los principios de la química con los principales problemas de la actualidad asociados al desarrollo de la ciencia y la tecnología, analizando cómo se comunican a través de los medios de comunicación o son observados en la experiencia cotidiana."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL2",
+            "STEM2",
+            "CD5",
+            "CE1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              662
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-2",
+          "codigoOficial": "2.2",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Reconocer y comunicar que las bases de la química constituyen un cuerpo de conocimiento imprescindible en un marco contextual de estudio y discusión de cuestiones significativas en los ámbitos social, económico, político y ético identificando la presencia e influencia de estas bases en dichos ámbitos."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL2",
+            "STEM2",
+            "STEM5",
+            "CE1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              662
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-3",
+          "codigoOficial": "2.3",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Aplicar de manera informada, coherente y razonada los modelos y leyes de la química, explicando y prediciendo las consecuencias de experimentos, fenómenos naturales, procesos industriales y descubrimientos científicos."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM2",
+            "CD5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              662
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Utilizar correctamente las normas de nomenclatura de la IUPAC como base de un lenguaje universal para la química que permita una comunicación efectiva en toda la comunidad científica, aplicando dichas normas al reconocimiento y escritura de fórmulas y nombres de diferentes especies químicas."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              662
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-2",
+          "codigoOficial": "3.2",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Emplear con rigor herramientas matemáticas para apoyar el desarrollo del pensamiento científico que se alcanza con el estudio de la química, aplicando estas herramientas en la resolución de problemas usando ecuaciones, unidades, operaciones, etc."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM4",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              662
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-3",
+          "codigoOficial": "3.3",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Practicar y hacer respetar las normas de seguridad relacionadas con la manipulación de sustancias químicas en el laboratorio y en otros entornos, así como los procedimientos para la correcta gestión y eliminación de los residuos, utilizando correctamente los códigos de comunicación característicos de la química."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM4",
+            "CPSAA4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              662
+            ]
+          }
+        },
+        {
+          "id": "cri-2-4-1",
+          "codigoOficial": "4.1",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Analizar la composición química de los sistemas materiales que se encuentran en el entorno más próximo, en el medio natural y en el entorno industrial y tecnológico, demostrando que sus propiedades, aplicaciones y beneficios están basados en los principios de la química."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              662
+            ]
+          }
+        },
+        {
+          "id": "cri-2-4-2",
+          "codigoOficial": "4.2",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Argumentar de manera informada, aplicando las teorías y leyes de la química, que los efectos negativos de determinadas sustancias en el ambiente y en la salud se deben al mal uso que se hace de esos productos o negligencia, y no a la ciencia química en sí."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM1",
+            "STEM2",
+            "STEM5",
+            "CPSAA5",
+            "CC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              662
+            ]
+          }
+        },
+        {
+          "id": "cri-2-4-3",
+          "codigoOficial": "4.3",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Explicar, empleando los conocimientos científicos adecuados, cuáles son los beneficios de los numerosos productos de la tecnología química y cómo su empleo y aplicación han contribuido al progreso de la sociedad."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM2",
+            "STEM5",
+            "CPSAA4",
+            "CPSAA5",
+            "CC4",
+            "CE2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              662
+            ]
+          }
+        },
+        {
+          "id": "cri-2-5-1",
+          "codigoOficial": "5.1",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Reconocer la importante contribución en la química del trabajo colaborativo entre especialistas de diferentes disciplinas científicas poniendo de relieve las conexiones entre las leyes y teorías propias de cada una de ellas."
+          },
+          "descriptoresOperativosRefs": [
+            "CP1",
+            "STEM2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              662
+            ]
+          }
+        },
+        {
+          "id": "cri-2-5-2",
+          "codigoOficial": "5.2",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Reconocer la aportación de la química al desarrollo del pensamiento científico y a la autonomía de pensamiento crítico a través de la puesta en práctica de las metodologías de trabajo propias de las disciplinas científicas."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM2",
+            "CD1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              662
+            ]
+          }
+        },
+        {
+          "id": "cri-2-5-3",
+          "codigoOficial": "5.3",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Resolver problemas relacionados con la química y estudiar situaciones relacionadas con esta ciencia, reconociendo la importancia de la contribución particular de cada miembro del equipo y la diversidad de pensamiento y consolidando habilidades sociales positivas en el seno de equipos de trabajo."
+          },
+          "descriptoresOperativosRefs": [
+            "CP1",
+            "STEM1",
+            "STEM2",
+            "CD5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              662,
+              663
+            ]
+          }
+        },
+        {
+          "id": "cri-2-5-4",
+          "codigoOficial": "5.4",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Representar y visualizar de forma eficiente los conceptos de química que presenten mayores dificultades, utilizando herramientas digitales y recursos variados, incluyendo experiencias de laboratorio real y virtual."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM3",
+            "CD1",
+            "CD2",
+            "CD3",
+            "CD5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              663
+            ]
+          }
+        },
+        {
+          "id": "cri-2-6-1",
+          "codigoOficial": "6.1",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Explicar y razonar los conceptos fundamentales que se encuentran en la base de la química aplicando los conceptos, leyes y teorías de otras disciplinas científicas (especialmente de la física) a través de la experimentación y la indagación."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM4",
+            "CPSAA3.2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              663
+            ]
+          }
+        },
+        {
+          "id": "cri-2-6-2",
+          "codigoOficial": "6.2",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Deducir las ideas fundamentales de otras disciplinas científicas (por ejemplo, la biología o la tecnología) por medio de la relación entre sus contenidos básicos y las leyes y teorías que son propias de la química."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              663
+            ]
+          }
+        },
+        {
+          "id": "cri-2-6-3",
+          "codigoOficial": "6.3",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Solucionar problemas y cuestiones que son característicos de la química utilizando las herramientas provistas por las matemáticas y la tecnología, reconociendo así la relación entre los fenómenos experimentales y naturales y los conceptos propios de esta disciplina."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM4",
+            "CC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              663
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "es": "Enlace químico y estructura de la materia"
+          },
+          "apartados": [
+            {
+              "codigo": "1",
+              "nombre": {
+                "es": "Espectros atómicos"
+              },
+              "saberes": [
+                {
+                  "id": "QUI.2.A.1.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Los espectros atómicos como responsables de la necesidad de la revisión del modelo atómico. Relevancia de este fenómeno en el contexto del desarrollo histórico del modelo atómico."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      663
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.A.1.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Interpretación de los espectros de emisión y absorción de los elementos. Relación con la estructura electrónica del átomo."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      663
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "2",
+              "nombre": {
+                "es": "Principios cuánticos de la estructura atómica"
+              },
+              "saberes": [
+                {
+                  "id": "QUI.2.A.2.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Relación entre el fenómeno de los espectros atómicos y la cuantización de la energía, introducción a la teoría de Planck. Del modelo de Bohr a los modelos mecano-cuánticos: necesidad de una estructura electrónica en diferentes niveles."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      663
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.A.2.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Principio de incertidumbre de Heisenberg y doble naturaleza onda-corpúsculo del electrón. Naturaleza probabilística del concepto de orbital."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      663
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.A.2.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Números cuánticos y principio de exclusión de Pauli, principio de mínima energía y de máxima multiplicidad. Estructura electrónica del átomo. Utilización del diagrama de Moeller para escribir la configuración electrónica de los elementos químicos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      663
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "3",
+              "nombre": {
+                "es": "Tabla periódica y propiedades de los átomos"
+              },
+              "saberes": [
+                {
+                  "id": "QUI.2.A.3.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Naturaleza experimental del origen de la tabla periódica en cuanto al agrupamiento de los elementos según sus propiedades. La teoría atómica actual y su relación con las leyes experimentales observadas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      663
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.A.3.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Posición de un elemento en la tabla periódica a partir de su configuración electrónica."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      663
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.A.3.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Tendencias periódicas. Aplicación a la predicción de los valores de las propiedades de los elementos de la tabla a partir de su posición en la misma."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      663
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.A.3.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Enlace químico y fuerzas intermoleculares."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      663
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.A.3.05",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Tipos de enlace a partir de las características de los elementos individuales que lo forman. Energía implicada en la formación de moléculas, de cristales y de estructuras macroscópicas. Propiedades de las sustancias químicas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      664
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.A.3.06",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Describir las características básicas del enlace covalente empleando los Modelos de Lewis, RPECV e hibridación de orbitales. Configuración geométrica de compuestos moleculares y las características de los sólidos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      664
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.A.3.07",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Ciclo de Born-Haber. Energía intercambiada en la formación de cristales iónicos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      664
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.A.3.08",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Modelos de la nube electrónica y la teoría de bandas para explicar las propiedades características de los cristales metálicos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      664
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.A.3.09",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Fuerzas intermoleculares a partir de las características del enlace químico y la geometría de las moléculas. Propiedades macroscópicas de compuestos moleculares."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      664
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "es": "Reacciones químicas"
+          },
+          "apartados": [
+            {
+              "codigo": "1",
+              "nombre": {
+                "es": "Termodinámica química"
+              },
+              "saberes": [
+                {
+                  "id": "QUI.2.B.1.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Primer principio de la termodinámica: intercambios de energía entre sistemas a través del calor y del trabajo."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      664
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.B.1.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Ecuaciones termoquímicas. Concepto de entalpía de reacción. Procesos endotérmicos y exotérmicos y sus diagramas entálpicos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      664
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.B.1.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Balance energético entre productos y reactivos mediante la ley de Hess, a través de la entalpía de formación estándar o de las energías de enlace, para obtener la entalpía de una reacción."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      664
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.B.1.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Introducción del Segundo principio de la termodinámica para determinar el sentido de la evolución de los sistemas. La entropía como magnitud que afecta a la espontaneidad e irreversibilidad de los procesos químicos. Realización de análisis cualitativos y cálculos de entropía en sistemas químicos utilizando tablas termodinámicas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      664
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.B.1.05",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Cálculo de la energía de Gibbs de las reacciones químicas y espontaneidad de las mismas en función de la temperatura del sistema."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      664
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "2",
+              "nombre": {
+                "es": "Cinética química"
+              },
+              "saberes": [
+                {
+                  "id": "QUI.2.B.2.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Teoría de las colisiones como modelo a escala microscópica de las reacciones químicas. Conceptos de velocidad de reacción y energía de activación."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      664
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.B.2.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Influencia de las condiciones de reacción sobre la velocidad de la misma."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      664
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.B.2.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Ley diferencial de la velocidad de una reacción química y cálculo de los órdenes de reacción a partir de datos experimentales de velocidad de reacción, ecuación de velocidad. Mecanismo de reacción."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      664
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "3",
+              "nombre": {
+                "es": "Equilibrio químico"
+              },
+              "saberes": [
+                {
+                  "id": "QUI.2.B.3.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "El equilibrio químico como proceso dinámico: ecuaciones de velocidad y aspectos termodinámicos. Expresión de la constante de equilibrio mediante la ley de acción de masas en función de la concentración y de las presiones parciales."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      664
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.B.3.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "La constante de equilibrio de reacciones en las que los reactivos se encuentren en diferente estado físico. Relación entre KC y KP y producto de solubilidad en equilibrios heterogéneos."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      664
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.B.3.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Aplicar el Principio de Le Châtelier y el cociente de reacción para predecir la evolución de sistemas en equilibrio a partir de la variación de las condiciones de concentración, presión o temperatura del sistema."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      664
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "4",
+              "nombre": {
+                "es": "Reacciones ácido-base"
+              },
+              "saberes": [
+                {
+                  "id": "QUI.2.B.4.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Naturaleza ácida o básica de una sustancia a partir de las teorías de Arrhenius y de Brønsted y Lowry."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      665
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.B.4.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Ácidos y bases fuertes y débiles. Grado de disociación en disolución acuosa."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      665
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.B.4.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "pH de disoluciones ácidas y básicas. Expresión de las constantes Ka y Kb."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      665
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.B.4.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Concepto de pares ácido y base conjugados. Predicción del carácter ácido o básico de disoluciones en las que se produce la hidrólisis de una sal."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      665
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.B.4.05",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Reacciones entre ácidos y bases. Concepto de neutralización. Volumetrías ácido-base."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      665
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.B.4.06",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Ácidos y bases relevantes a nivel industrial y de consumo, con especial incidencia en el proceso de la conservación del medioambiente."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      665
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "5",
+              "nombre": {
+                "es": "Reacciones redox"
+              },
+              "saberes": [
+                {
+                  "id": "QUI.2.B.5.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Estado de oxidación. Especies que se reducen u oxidan en una reacción a partir de la variación de su número de oxidación."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      665
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.B.5.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Método del ion-electrón para ajustar ecuaciones químicas de oxidación-reducción. Cálculos estequiométricos y volumetrías redox."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      665
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.B.5.03",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Potencial estándar de un par redox. Espontaneidad de procesos químicos y electroquímicos que impliquen a dos pares redox."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      665
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.B.5.04",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Leyes de Faraday: cantidad de carga eléctrica y las cantidades de sustancia en un proceso electroquímico. Cálculos estequiométricos en cubas electrolíticas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      665
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.B.5.05",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Reacciones de oxidación y reducción en la fabricación y funcionamiento de baterías eléctricas, celdas electrolíticas y pilas de combustible, así como en la prevención de la corrosión de metales."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      665
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "codigo": "C",
+          "nombre": {
+            "es": "Química orgánica"
+          },
+          "apartados": [
+            {
+              "codigo": "6",
+              "nombre": {
+                "es": "Isomería"
+              },
+              "saberes": [
+                {
+                  "id": "QUI.2.C.1.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Fórmulas moleculares y desarrolladas de compuestos orgánicos. Diferentes tipos de isomería estructural."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      665
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.C.1.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Modelos moleculares o técnicas de representación 3D de moléculas. Isómeros espaciales de un compuesto y sus propiedades."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      665
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "7",
+              "nombre": {
+                "es": "Reactividad orgánica"
+              },
+              "saberes": [
+                {
+                  "id": "QUI.2.C.2.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Principales propiedades químicas de las distintas funciones orgánicas. Comportamiento en disolución o en reacciones químicas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      665
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.C.2.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Principales tipos de reacciones orgánicas. Productos de la reacción entre compuestos orgánicos y las correspondientes ecuaciones químicas."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      665
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "codigo": "8",
+              "nombre": {
+                "es": "Polímeros"
+              },
+              "saberes": [
+                {
+                  "id": "QUI.2.C.3.01",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Proceso de formación de los polímeros a partir de sus correspondientes monómeros. Estructura y propiedades."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      665
+                    ]
+                  }
+                },
+                {
+                  "id": "QUI.2.C.3.02",
+                  "codigoOficial": null,
+                  "texto": {
+                    "es": "Clasificación de los polímeros según su naturaleza, estructura y composición. Aplicaciones, propiedades y riesgos medioambientales asociados."
+                  },
+                  "procedencia": {
+                    "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                    "paginas": [
+                      665
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "estado": "revisado",
+    "fuenteComprobada": true,
+    "fechaUltimaRevision": "2026-12-04",
+    "metodo": "Extracción por coordenadas con PyMuPDF, cotejo íntegro independiente con Poppler, inspección visual y revisión humana final.",
+    "notas": [
+      "Las abreviaturas de materia y los identificadores individuales de contenidos son internos del proyecto. Se conserva la numeración oficial de los criterios, las letras y los títulos de bloques y la secuenciación publicada. Los contenidos sin código oficial individual tienen codigoOficial null.",
+      "Se conservan las competencias específicas comunes a la materia y los desarrollos diferenciados de cada curso. Los descriptores de Bachillerato mantienen todos sus niveles, incluidos CPSAA1.1, CPSAA3.1 y CCEC3.1.",
+      "La introducción conserva la presentación, las contribuciones, las explicaciones de los elementos curriculares y las orientaciones anteriores al currículo.",
+      "No se inventan vínculos directos entre criterios y contenidos: saberesBasicosRefs queda vacío porque la fuente no publica esas asociaciones.",
+      "Primero se implanta en 2022/2023 y segundo en 2023/2024. El carácter indicado corresponde a la clasificación principal; las materias de modalidad también pueden ofertarse como optativas en las condiciones de los artículos 15 a 19.",
+      "La corrección oficial del 5 de octubre de 2022 afecta a disposiciones transitorias y derogatorias; no altera los currículos del anexo III."
+    ]
+  }
+}

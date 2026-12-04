@@ -1,6 +1,6 @@
 {
   "territorio": "es-cl",
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "estado": "extraccion-iniciada",
   "criterioAgrupacion": "Inventario de capítulos curriculares de las fuentes. El estado de cada entrada distingue los capítulos localizados, extraídos y revisados; los JSON indican por separado su estado de revisión. Agrupa las materias I y II cuando el decreto las publica en un mismo capítulo; el número de entradas no anticipa necesariamente el de JSON finales. Incluye los tres ámbitos de Diversificación publicados y los dos ámbitos comunes de CFGB. Los localizadores son posiciones del PDF completo, empezando en 1, e incluyen las introducciones y orientaciones de cada capítulo. Las páginas se comparten cuando en la misma termina un capítulo y comienza el siguiente. Incluye además la ficha de Lengua y Cultura Gallega, cuyo currículo determina cada centro según la Orden EDU/418/2023; esta referencia no equivale a un JSON curricular cerrado.",
   "curriculos": [
@@ -979,7 +979,7 @@
     {
       "etapa": "bachillerato",
       "nombre": "Análisis Musical",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -987,12 +987,17 @@
           "paginaInicio": 63,
           "paginaFin": 75
         }
-      ]
+      ],
+      "cursos": [
+        1,
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/analisis-musical.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Anatomía Aplicada",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1000,12 +1005,16 @@
           "paginaInicio": 76,
           "paginaFin": 90
         }
-      ]
+      ],
+      "cursos": [
+        1
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/anatomia-aplicada.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Artes Escénicas",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1013,12 +1022,17 @@
           "paginaInicio": 91,
           "paginaFin": 103
         }
-      ]
+      ],
+      "cursos": [
+        1,
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/artes-escenicas.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Biología",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1026,12 +1040,16 @@
           "paginaInicio": 104,
           "paginaFin": 116
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/biologia.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Biología, Geología y Ciencias Ambientales",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1039,12 +1057,16 @@
           "paginaInicio": 117,
           "paginaFin": 130
         }
-      ]
+      ],
+      "cursos": [
+        1
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/biologia-geologia-y-ciencias-ambientales.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Ciencias Generales",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1052,12 +1074,16 @@
           "paginaInicio": 131,
           "paginaFin": 141
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/ciencias-generales.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Coro y Técnica Vocal",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1065,12 +1091,17 @@
           "paginaInicio": 142,
           "paginaFin": 154
         }
-      ]
+      ],
+      "cursos": [
+        1,
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/coro-y-tecnica-vocal.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Cultura Audiovisual",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1078,12 +1109,16 @@
           "paginaInicio": 155,
           "paginaFin": 166
         }
-      ]
+      ],
+      "cursos": [
+        1
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/cultura-audiovisual.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Cultura Científica",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1091,12 +1126,16 @@
           "paginaInicio": 167,
           "paginaFin": 177
         }
-      ]
+      ],
+      "cursos": [
+        1
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/cultura-cientifica.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Dibujo Artístico",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1104,12 +1143,17 @@
           "paginaInicio": 178,
           "paginaFin": 196
         }
-      ]
+      ],
+      "cursos": [
+        1,
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/dibujo-artistico.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Dibujo Técnico",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1117,12 +1161,17 @@
           "paginaInicio": 196,
           "paginaFin": 209
         }
-      ]
+      ],
+      "cursos": [
+        1,
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/dibujo-tecnico.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1130,12 +1179,17 @@
           "paginaInicio": 210,
           "paginaFin": 223
         }
-      ]
+      ],
+      "cursos": [
+        1,
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/dibujo-tecnico-aplicado-a-las-artes-plasticas-y-al-diseno.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Diseño",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1143,12 +1197,16 @@
           "paginaInicio": 224,
           "paginaFin": 236
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/diseno.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Economía",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1156,12 +1214,16 @@
           "paginaInicio": 237,
           "paginaFin": 247
         }
-      ]
+      ],
+      "cursos": [
+        1
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/economia.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Economía, Emprendimiento y Actividad Empresarial",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1169,12 +1231,16 @@
           "paginaInicio": 248,
           "paginaFin": 258
         }
-      ]
+      ],
+      "cursos": [
+        1
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/economia-emprendimiento-y-actividad-empresarial.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Educación Física",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1182,12 +1248,16 @@
           "paginaInicio": 259,
           "paginaFin": 272
         }
-      ]
+      ],
+      "cursos": [
+        1
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/educacion-fisica.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Empresa y Diseño de Modelos de Negocio",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1195,12 +1265,16 @@
           "paginaInicio": 273,
           "paginaFin": 284
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/empresa-y-diseno-de-modelos-de-negocio.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Filosofía",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1208,12 +1282,16 @@
           "paginaInicio": 285,
           "paginaFin": 298
         }
-      ]
+      ],
+      "cursos": [
+        1
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/filosofia.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Física",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1221,12 +1299,16 @@
           "paginaInicio": 299,
           "paginaFin": 309
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/fisica.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Física y Química",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1234,12 +1316,16 @@
           "paginaInicio": 310,
           "paginaFin": 321
         }
-      ]
+      ],
+      "cursos": [
+        1
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/fisica-y-quimica.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Fundamentos Artísticos",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1247,12 +1333,16 @@
           "paginaInicio": 322,
           "paginaFin": 333
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/fundamentos-artisticos.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Fundamentos de Administración y Gestión",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1260,12 +1350,16 @@
           "paginaInicio": 334,
           "paginaFin": 343
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/fundamentos-de-administracion-y-gestion.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Geografía",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1273,12 +1367,16 @@
           "paginaInicio": 344,
           "paginaFin": 354
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/geografia.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Geología y Ciencias Ambientales",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1286,12 +1384,16 @@
           "paginaInicio": 355,
           "paginaFin": 369
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/geologia-y-ciencias-ambientales.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Griego",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1299,12 +1401,17 @@
           "paginaInicio": 369,
           "paginaFin": 388
         }
-      ]
+      ],
+      "cursos": [
+        1,
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/griego.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Historia de España",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1312,12 +1419,16 @@
           "paginaInicio": 389,
           "paginaFin": 405
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/historia-de-espana.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Historia de la Filosofía",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1325,12 +1436,16 @@
           "paginaInicio": 406,
           "paginaFin": 416
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/historia-de-la-filosofia.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Historia de la Música y de la Danza",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1338,12 +1453,16 @@
           "paginaInicio": 417,
           "paginaFin": 427
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/historia-de-la-musica-y-de-la-danza.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Historia del Arte",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1351,12 +1470,16 @@
           "paginaInicio": 428,
           "paginaFin": 443
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/historia-del-arte.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Historia del Mundo Contemporáneo",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1364,12 +1487,16 @@
           "paginaInicio": 444,
           "paginaFin": 459
         }
-      ]
+      ],
+      "cursos": [
+        1
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/historia-del-mundo-contemporaneo.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Latín",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1377,12 +1504,17 @@
           "paginaInicio": 460,
           "paginaFin": 479
         }
-      ]
+      ],
+      "cursos": [
+        1,
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/latin.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Lengua Castellana y Literatura",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1390,12 +1522,17 @@
           "paginaInicio": 480,
           "paginaFin": 504
         }
-      ]
+      ],
+      "cursos": [
+        1,
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/lengua-castellana-y-literatura.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Lenguaje y Práctica Musical",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1403,12 +1540,16 @@
           "paginaInicio": 505,
           "paginaFin": 515
         }
-      ]
+      ],
+      "cursos": [
+        1
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/lenguaje-y-practica-musical.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Literatura Dramática",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1416,12 +1557,16 @@
           "paginaInicio": 516,
           "paginaFin": 526
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/literatura-dramatica.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Literatura Universal",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1429,12 +1574,16 @@
           "paginaInicio": 527,
           "paginaFin": 538
         }
-      ]
+      ],
+      "cursos": [
+        1
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/literatura-universal.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Matemáticas",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1442,12 +1591,17 @@
           "paginaInicio": 539,
           "paginaFin": 556
         }
-      ]
+      ],
+      "cursos": [
+        1,
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/matematicas.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Matemáticas Aplicadas a las Ciencias Sociales",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1455,12 +1609,17 @@
           "paginaInicio": 557,
           "paginaFin": 573
         }
-      ]
+      ],
+      "cursos": [
+        1,
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/matematicas-aplicadas-a-las-ciencias-sociales.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Matemáticas Generales",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1468,12 +1627,16 @@
           "paginaInicio": 574,
           "paginaFin": 586
         }
-      ]
+      ],
+      "cursos": [
+        1
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/matematicas-generales.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Movimientos Culturales y Artísticos",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1481,12 +1644,16 @@
           "paginaInicio": 587,
           "paginaFin": 596
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/movimientos-culturales-y-artisticos.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Lengua Extranjera",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1494,12 +1661,17 @@
           "paginaInicio": 597,
           "paginaFin": 633
         }
-      ]
+      ],
+      "cursos": [
+        1,
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/lengua-extranjera.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Proyectos Artísticos",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1507,12 +1679,16 @@
           "paginaInicio": 634,
           "paginaFin": 642
         }
-      ]
+      ],
+      "cursos": [
+        1
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/proyectos-artisticos.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Psicología",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1520,12 +1696,16 @@
           "paginaInicio": 643,
           "paginaFin": 653
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/psicologia.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Química",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1533,12 +1713,16 @@
           "paginaInicio": 654,
           "paginaFin": 665
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/quimica.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Segunda Lengua Extranjera",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1546,12 +1730,17 @@
           "paginaInicio": 666,
           "paginaFin": 705
         }
-      ]
+      ],
+      "cursos": [
+        1,
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/segunda-lengua-extranjera.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Técnicas de Expresión Gráfico-Plástica",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1559,12 +1748,16 @@
           "paginaInicio": 706,
           "paginaFin": 718
         }
-      ]
+      ],
+      "cursos": [
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/tecnicas-de-expresion-grafico-plastica.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Tecnologías de la Información y la Comunicación",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1572,12 +1765,17 @@
           "paginaInicio": 719,
           "paginaFin": 729
         }
-      ]
+      ],
+      "cursos": [
+        1,
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/tecnologias-de-la-informacion-y-la-comunicacion.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Tecnología e Ingeniería",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1585,12 +1783,17 @@
           "paginaInicio": 730,
           "paginaFin": 745
         }
-      ]
+      ],
+      "cursos": [
+        1,
+        2
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/tecnologia-e-ingenieria.json"
     },
     {
       "etapa": "bachillerato",
       "nombre": "Volumen",
-      "estado": "localizado",
+      "estado": "revisado",
       "localizadores": [
         {
           "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
@@ -1598,7 +1801,11 @@
           "paginaInicio": 746,
           "paginaFin": 756
         }
-      ]
+      ],
+      "cursos": [
+        1
+      ],
+      "jsonPath": "data/es-cl/bachillerato/materias/volumen.json"
     },
     {
       "etapa": "cfgb",

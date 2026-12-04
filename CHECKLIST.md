@@ -13,7 +13,8 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 
 ## Progreso global
 
-- **Currículos terminados en total:** 754.
+- **Currículos terminados en total:** 802.
+- **Extraídos pendientes de revisión:** 0.
 - **Referencias documentadas de Andalucía, Aragón, Asturias e Illes Balears:** 401 (398 currículos con desarrollo cerrado y 3 optativas de desarrollo abierto)
 - **Currículos terminados en esas cuatro comunidades:** 398 de 398
 - **Currículos pendientes entre los inventariados en esas cuatro comunidades:** 0
@@ -26,7 +27,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 - **Cantabria:** 102 de 102 JSON revisados de las cinco etapas, con 109 decisiones confirmadas y dos fichas de Diversificación por remisión.
 - **Castilla-La Mancha:** tres áreas de Infantil, siete de Primaria, 31 currículos de ESO, 50 de Bachillerato y los dos ámbitos comunes de CFGB revisados, con 65 decisiones confirmadas. Las fuentes de las cinco etapas están archivadas.
 
-- **Castilla y León:** fuentes oficiales de las cinco etapas archivadas y 103 referencias inventariadas, incluida la ficha de Lengua y Cultura Gallega. Las tres áreas de Infantil están extraídas, cotejadas y revisadas, con 19 decisiones confirmadas y aplicadas. Las diez áreas de Primaria están extraídas, cotejadas y revisadas, con 26 decisiones confirmadas y aplicadas. Los 39 currículos de ESO y Diversificación están extraídos, cotejados y revisados, con 73 decisiones confirmadas y aplicadas. Bachillerato y CFGB mantienen sus fuentes recopiladas, pendientes de extracción.
+- **Castilla y León:** fuentes oficiales de las cinco etapas archivadas y 103 referencias inventariadas, incluida la ficha de Lengua y Cultura Gallega. Las tres áreas de Infantil, las diez de Primaria, los 39 currículos de ESO y Diversificación y los 48 capítulos de Bachillerato están extraídos, cotejados y revisados: 100 JSON y 228 decisiones confirmadas y aplicadas. CFGB mantiene sus fuentes recopiladas, pendientes de extracción.
 
 ## Andalucía
 
@@ -1199,56 +1200,56 @@ Diez JSON extraídos, cotejados y revisados: 62 competencias, 51 desarrollos por
 
 ### Bachillerato — materias
 
-Las materias I y II se agrupan cuando comparten capítulo en el decreto. El recuento refleja capítulos localizados, pendiente de la estructura final de los JSON.
+Las materias I y II se agrupan cuando comparten capítulo en el decreto. Los 48 JSON están extraídos, cotejados y revisados: 292 competencias, 63 desarrollos, 1.109 criterios y 2.339 contenidos. Sus 110 decisiones están confirmadas y aplicadas, incluidas las [56 de la última tanda](incidencias/es-cl.md#bachillerato--última-tanda-revisada), aprobadas el 4 de diciembre de 2026. [Informe de Bachillerato](sources/es-cl/REVISION-BACHILLERATO.md).
 
-- [ ] Análisis Musical — [PDF, anexo III, pp. 63–75](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=63)
-- [ ] Anatomía Aplicada — [PDF, anexo III, pp. 76–90](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=76)
-- [ ] Artes Escénicas — [PDF, anexo III, pp. 91–103](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=91)
-- [ ] Biología — [PDF, anexo III, pp. 104–116](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=104)
-- [ ] Biología, Geología y Ciencias Ambientales — [PDF, anexo III, pp. 117–130](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=117)
-- [ ] Ciencias Generales — [PDF, anexo III, pp. 131–141](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=131)
-- [ ] Coro y Técnica Vocal — [PDF, anexo III, pp. 142–154](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=142)
-- [ ] Cultura Audiovisual — [PDF, anexo III, pp. 155–166](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=155)
-- [ ] Cultura Científica — [PDF, anexo III, pp. 167–177](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=167)
-- [ ] Dibujo Artístico — [PDF, anexo III, pp. 178–196](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=178)
-- [ ] Dibujo Técnico — [PDF, anexo III, pp. 196–209](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=196)
-- [ ] Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño — [PDF, anexo III, pp. 210–223](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=210)
-- [ ] Diseño — [PDF, anexo III, pp. 224–236](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=224)
-- [ ] Economía — [PDF, anexo III, pp. 237–247](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=237)
-- [ ] Economía, Emprendimiento y Actividad Empresarial — [PDF, anexo III, pp. 248–258](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=248)
-- [ ] Educación Física — [PDF, anexo III, pp. 259–272](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=259)
-- [ ] Empresa y Diseño de Modelos de Negocio — [PDF, anexo III, pp. 273–284](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=273)
-- [ ] Filosofía — [PDF, anexo III, pp. 285–298](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=285)
-- [ ] Física — [PDF, anexo III, pp. 299–309](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=299)
-- [ ] Física y Química — [PDF, anexo III, pp. 310–321](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=310)
-- [ ] Fundamentos Artísticos — [PDF, anexo III, pp. 322–333](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=322)
-- [ ] Fundamentos de Administración y Gestión — [PDF, anexo III, pp. 334–343](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=334)
-- [ ] Geografía — [PDF, anexo III, pp. 344–354](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=344)
-- [ ] Geología y Ciencias Ambientales — [PDF, anexo III, pp. 355–369](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=355)
-- [ ] Griego — [PDF, anexo III, pp. 369–388](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=369)
-- [ ] Historia de España — [PDF, anexo III, pp. 389–405](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=389)
-- [ ] Historia de la Filosofía — [PDF, anexo III, pp. 406–416](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=406)
-- [ ] Historia de la Música y de la Danza — [PDF, anexo III, pp. 417–427](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=417)
-- [ ] Historia del Arte — [PDF, anexo III, pp. 428–443](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=428)
-- [ ] Historia del Mundo Contemporáneo — [PDF, anexo III, pp. 444–459](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=444)
-- [ ] Latín — [PDF, anexo III, pp. 460–479](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=460)
-- [ ] Lengua Castellana y Literatura — [PDF, anexo III, pp. 480–504](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=480)
-- [ ] Lenguaje y Práctica Musical — [PDF, anexo III, pp. 505–515](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=505)
-- [ ] Literatura Dramática — [PDF, anexo III, pp. 516–526](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=516)
-- [ ] Literatura Universal — [PDF, anexo III, pp. 527–538](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=527)
-- [ ] Matemáticas — [PDF, anexo III, pp. 539–556](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=539)
-- [ ] Matemáticas Aplicadas a las Ciencias Sociales — [PDF, anexo III, pp. 557–573](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=557)
-- [ ] Matemáticas Generales — [PDF, anexo III, pp. 574–586](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=574)
-- [ ] Movimientos Culturales y Artísticos — [PDF, anexo III, pp. 587–596](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=587)
-- [ ] Lengua Extranjera — [PDF, anexo III, pp. 597–633](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=597)
-- [ ] Proyectos Artísticos — [PDF, anexo III, pp. 634–642](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=634)
-- [ ] Psicología — [PDF, anexo III, pp. 643–653](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=643)
-- [ ] Química — [PDF, anexo III, pp. 654–665](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=654)
-- [ ] Segunda Lengua Extranjera — [PDF, anexo III, pp. 666–705](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=666)
-- [ ] Técnicas de Expresión Gráfico-Plástica — [PDF, anexo III, pp. 706–718](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=706)
-- [ ] Tecnologías de la Información y la Comunicación — [PDF, anexo III, pp. 719–729](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=719)
-- [ ] Tecnología e Ingeniería — [PDF, anexo III, pp. 730–745](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=730)
-- [ ] Volumen — [PDF, anexo III, pp. 746–756](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=746)
+- [x] Análisis Musical — [JSON revisado](data/es-cl/bachillerato/materias/analisis-musical.json) — [PDF, anexo III, pp. 63–75](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=63)
+- [x] Anatomía Aplicada — [JSON revisado](data/es-cl/bachillerato/materias/anatomia-aplicada.json) — [PDF, anexo III, pp. 76–90](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=76)
+- [x] Artes Escénicas — [JSON revisado](data/es-cl/bachillerato/materias/artes-escenicas.json) — [PDF, anexo III, pp. 91–103](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=91)
+- [x] Biología — [JSON revisado](data/es-cl/bachillerato/materias/biologia.json) — [PDF, anexo III, pp. 104–116](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=104)
+- [x] Biología, Geología y Ciencias Ambientales — [JSON revisado](data/es-cl/bachillerato/materias/biologia-geologia-y-ciencias-ambientales.json) — [PDF, anexo III, pp. 117–130](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=117)
+- [x] Ciencias Generales — [JSON revisado](data/es-cl/bachillerato/materias/ciencias-generales.json) — [PDF, anexo III, pp. 131–141](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=131)
+- [x] Coro y Técnica Vocal — [JSON revisado](data/es-cl/bachillerato/materias/coro-y-tecnica-vocal.json) — [PDF, anexo III, pp. 142–154](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=142)
+- [x] Cultura Audiovisual — [JSON revisado](data/es-cl/bachillerato/materias/cultura-audiovisual.json) — [PDF, anexo III, pp. 155–166](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=155)
+- [x] Cultura Científica — [JSON revisado](data/es-cl/bachillerato/materias/cultura-cientifica.json) — [PDF, anexo III, pp. 167–177](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=167)
+- [x] Dibujo Artístico — [JSON revisado](data/es-cl/bachillerato/materias/dibujo-artistico.json) — [PDF, anexo III, pp. 178–196](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=178)
+- [x] Dibujo Técnico — [JSON revisado](data/es-cl/bachillerato/materias/dibujo-tecnico.json) — [PDF, anexo III, pp. 196–209](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=196)
+- [x] Dibujo Técnico Aplicado a las Artes Plásticas y al Diseño — [JSON revisado](data/es-cl/bachillerato/materias/dibujo-tecnico-aplicado-a-las-artes-plasticas-y-al-diseno.json) — [PDF, anexo III, pp. 210–223](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=210)
+- [x] Diseño — [JSON revisado](data/es-cl/bachillerato/materias/diseno.json) — [PDF, anexo III, pp. 224–236](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=224)
+- [x] Economía — [JSON revisado](data/es-cl/bachillerato/materias/economia.json) — [PDF, anexo III, pp. 237–247](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=237)
+- [x] Economía, Emprendimiento y Actividad Empresarial — [JSON revisado](data/es-cl/bachillerato/materias/economia-emprendimiento-y-actividad-empresarial.json) — [PDF, anexo III, pp. 248–258](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=248)
+- [x] Educación Física — [JSON revisado](data/es-cl/bachillerato/materias/educacion-fisica.json) — [PDF, anexo III, pp. 259–272](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=259)
+- [x] Empresa y Diseño de Modelos de Negocio — [JSON revisado](data/es-cl/bachillerato/materias/empresa-y-diseno-de-modelos-de-negocio.json) — [PDF, anexo III, pp. 273–284](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=273)
+- [x] Filosofía — [JSON revisado](data/es-cl/bachillerato/materias/filosofia.json) — [PDF, anexo III, pp. 285–298](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=285)
+- [x] Física — [JSON revisado](data/es-cl/bachillerato/materias/fisica.json) — [PDF, anexo III, pp. 299–309](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=299)
+- [x] Física y Química — [JSON revisado](data/es-cl/bachillerato/materias/fisica-y-quimica.json) — [PDF, anexo III, pp. 310–321](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=310)
+- [x] Fundamentos Artísticos — [JSON revisado](data/es-cl/bachillerato/materias/fundamentos-artisticos.json) — [PDF, anexo III, pp. 322–333](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=322)
+- [x] Fundamentos de Administración y Gestión — [JSON revisado](data/es-cl/bachillerato/materias/fundamentos-de-administracion-y-gestion.json) — [PDF, anexo III, pp. 334–343](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=334)
+- [x] Geografía — [JSON revisado](data/es-cl/bachillerato/materias/geografia.json) — [PDF, anexo III, pp. 344–354](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=344)
+- [x] Geología y Ciencias Ambientales — [JSON revisado](data/es-cl/bachillerato/materias/geologia-y-ciencias-ambientales.json) — [PDF, anexo III, pp. 355–369](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=355)
+- [x] Griego — [JSON revisado](data/es-cl/bachillerato/materias/griego.json) — [PDF, anexo III, pp. 369–388](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=369)
+- [x] Historia de España — [JSON revisado](data/es-cl/bachillerato/materias/historia-de-espana.json) — [PDF, anexo III, pp. 389–405](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=389)
+- [x] Historia de la Filosofía — [JSON revisado](data/es-cl/bachillerato/materias/historia-de-la-filosofia.json) — [PDF, anexo III, pp. 406–416](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=406)
+- [x] Historia de la Música y de la Danza — [JSON revisado](data/es-cl/bachillerato/materias/historia-de-la-musica-y-de-la-danza.json) — [PDF, anexo III, pp. 417–427](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=417)
+- [x] Historia del Arte — [JSON revisado](data/es-cl/bachillerato/materias/historia-del-arte.json) — [PDF, anexo III, pp. 428–443](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=428)
+- [x] Historia del Mundo Contemporáneo — [JSON revisado](data/es-cl/bachillerato/materias/historia-del-mundo-contemporaneo.json) — [PDF, anexo III, pp. 444–459](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=444)
+- [x] Latín — [JSON revisado](data/es-cl/bachillerato/materias/latin.json) — [PDF, anexo III, pp. 460–479](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=460)
+- [x] Lengua Castellana y Literatura — [JSON revisado](data/es-cl/bachillerato/materias/lengua-castellana-y-literatura.json) — [PDF, anexo III, pp. 480–504](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=480)
+- [x] Lenguaje y Práctica Musical — [JSON revisado](data/es-cl/bachillerato/materias/lenguaje-y-practica-musical.json) — [PDF, anexo III, pp. 505–515](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=505)
+- [x] Literatura Dramática — [JSON revisado](data/es-cl/bachillerato/materias/literatura-dramatica.json) — [PDF, anexo III, pp. 516–526](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=516)
+- [x] Literatura Universal — [JSON revisado](data/es-cl/bachillerato/materias/literatura-universal.json) — [PDF, anexo III, pp. 527–538](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=527)
+- [x] Matemáticas — [JSON revisado](data/es-cl/bachillerato/materias/matematicas.json) — [PDF, anexo III, pp. 539–556](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=539)
+- [x] Matemáticas Aplicadas a las Ciencias Sociales — [JSON revisado](data/es-cl/bachillerato/materias/matematicas-aplicadas-a-las-ciencias-sociales.json) — [PDF, anexo III, pp. 557–573](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=557)
+- [x] Matemáticas Generales — [JSON revisado](data/es-cl/bachillerato/materias/matematicas-generales.json) — [PDF, anexo III, pp. 574–586](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=574)
+- [x] Movimientos Culturales y Artísticos — [JSON revisado](data/es-cl/bachillerato/materias/movimientos-culturales-y-artisticos.json) — [PDF, anexo III, pp. 587–596](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=587)
+- [x] Lengua Extranjera — [JSON revisado](data/es-cl/bachillerato/materias/lengua-extranjera.json) — [PDF, anexo III, pp. 597–633](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=597)
+- [x] Proyectos Artísticos — [JSON revisado](data/es-cl/bachillerato/materias/proyectos-artisticos.json) — [PDF, anexo III, pp. 634–642](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=634)
+- [x] Psicología — [JSON revisado](data/es-cl/bachillerato/materias/psicologia.json) — [PDF, anexo III, pp. 643–653](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=643)
+- [x] Química — [JSON revisado](data/es-cl/bachillerato/materias/quimica.json) — [PDF, anexo III, pp. 654–665](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=654)
+- [x] Segunda Lengua Extranjera — [JSON revisado](data/es-cl/bachillerato/materias/segunda-lengua-extranjera.json) — [PDF, anexo III, pp. 666–705](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=666)
+- [x] Técnicas de Expresión Gráfico-Plástica — [JSON revisado](data/es-cl/bachillerato/materias/tecnicas-de-expresion-grafico-plastica.json) — [PDF, anexo III, pp. 706–718](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=706)
+- [x] Tecnologías de la Información y la Comunicación — [JSON revisado](data/es-cl/bachillerato/materias/tecnologias-de-la-informacion-y-la-comunicacion.json) — [PDF, anexo III, pp. 719–729](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=719)
+- [x] Tecnología e Ingeniería — [JSON revisado](data/es-cl/bachillerato/materias/tecnologia-e-ingenieria.json) — [PDF, anexo III, pp. 730–745](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=730)
+- [x] Volumen — [JSON revisado](data/es-cl/bachillerato/materias/volumen.json) — [PDF, anexo III, pp. 746–756](sources/es-cl/normativa/bachillerato/2022-09-29-decreto-40-2022-curriculo-bachillerato.pdf#page=746)
 
 ### CFGB — ámbitos comunes
 

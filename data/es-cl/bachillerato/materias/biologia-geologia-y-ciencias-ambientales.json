@@ -1,0 +1,1529 @@
+{
+  "$schema": "../../../../schemas/materia.schema.json",
+  "schemaVersion": "0.10.0",
+  "id": "es-cl.bachillerato.biologia-geologia-y-ciencias-ambientales",
+  "territorio": "es-cl",
+  "etapa": "bachillerato",
+  "materia": {
+    "codigo": "BGCA",
+    "nombre": {
+      "es": "Biología, Geología y Ciencias Ambientales"
+    },
+    "cursos": [
+      {
+        "curso": 1,
+        "caracter": "modalidad"
+      }
+    ]
+  },
+  "vigencia": {
+    "entradaEnVigor": "2022-10-01",
+    "aplicableDesdeCurso": "2022/2023",
+    "hasta": null,
+    "estado": "vigente"
+  },
+  "fuentes": [
+    {
+      "id": "es-cl-bachillerato-decreto-40-2022",
+      "tipo": "decreto",
+      "titulo": "Decreto 40/2022, de 29 de septiembre, por el que se establece la ordenación y el currículo del bachillerato en la Comunidad de Castilla y León.",
+      "publicacion": "Boletín Oficial de Castilla y León",
+      "numero": "190",
+      "fechaPublicacion": "2022-09-30",
+      "cve": "BOCYL-D-30092022-4",
+      "urlOficial": "https://bocyl.jcyl.es/boletines/2022/09/30/pdf/BOCYL-D-30092022-4.pdf",
+      "urlVerificacion": "https://bocyl.jcyl.es/boletines/2022/09/30/pdf/BOCYL-D-30092022-4.pdf",
+      "anexo": "III",
+      "paginasMateria": {
+        "desde": 117,
+        "hasta": 130
+      }
+    }
+  ],
+  "introduccion": {
+    "es": [
+      "La materia Biología, Geología y Ciencias Ambientales profundiza en los contenidos relacionados con estas disciplinas, fortaleciendo las destrezas y el pensamiento científico y reforzando el compromiso por un modelo de desarrollo acorde a los Objetivos de Desarrollo Sostenible de la Agenda 2030. Su objetivo es mejorar la formación científica y la comprensión del mundo natural por parte del alumnado y así fomentar su compromiso por el bien común. El desarrollo de esta materia muestra los usos aplicados de las ciencias y sus intervenciones sociales y tecnológicas valorando, desde un punto de vista individual y colectivo, las implicaciones éticas de la investigación y de los avances científicos. La aproximación a los fenómenos naturales mediante modelos explicativos y a las causas y desarrollo de algunos de los grandes problemas que acucian a la sociedad contemporánea, como son las cuestiones derivadas de la degradación medioambiental y el desarrollo tecnológico, la investigación genética o la adquisición de hábitos de vida saludable, permitirán la consecución de una serie de valores que faciliten el desarrollo académico y personal del alumnado.",
+      "Contribución de la materia al logro de los objetivos de etapa",
+      "La materia Biología, Geología y Ciencias Ambientales permite desarrollar en el alumnado las capacidades necesarias para alcanzar todos y cada uno de los objetivos de la etapa de bachillerato, contribuyendo en mayor grado a algunos de ellos, en los siguientes términos:",
+      "Esta materia contribuye a la integración del alumnado en una sociedad democrática, responsable y tolerante, fomentando la construcción de una sociedad más justa y ecuánime. Asimismo, la propia etapa y el desarrollo de la materia modelan ciudadanos con una importante madurez personal que les facilitará la resolución de conflictos de una forma respetuosa.",
+      "El trabajo sobre aspectos de la realidad social y tecnológica presenta al estudiante diferentes situaciones que le harán desarrollar su espíritu crítico, emprendedor, colaborativo y creativo, valorando las diferencias y posicionándose a favor de la igualdad efectiva de derechos.",
+      "El propio desarrollo de la materia afianza hábitos de lectura y estudio, potenciando el dominio de la expresión oral y escrita de la lengua. De igual forma y dado el carácter integrador de la materia, el alumnado aprende a utilizar de una forma efectiva y segura las tecnologías de la información y la comunicación, herramientas esenciales dentro del estudio de la materia, así como el método científico y los procedimientos de investigación. Con ello se busca fomentar una actitud responsable y comprometida en la lucha contra el cambio climático y en la defensa del desarrollo sostenible.",
+      "Contribución de la materia al desarrollo de las competencias clave",
+      "La materia Biología, Geología y Ciencias Ambientales contribuye a la adquisición de las distintas competencias clave en el bachillerato en la siguiente medida:",
+      "Competencia en comunicación lingüística",
+      "La materia contribuye al desarrollo de la competencia claveCCL puesto que el alumnado domina la terminología científica adecuada y transmite ideas, tanto oralmente como por escrito, sobre el medio natural y sus elementos de una forma eficaz. De igual manera desarrolla conocimientos y destrezas para comprender la información en diferentes formatos.",
+      "Competencia plurilingüe",
+      "Al tratarse de una disciplina científica, juega un papel importante en ella la comunicación oral y escrita en castellano y en otras lenguas, especialmente en inglés, lengua vehicular de la gran mayoría de artículos científicos, fomentando el desarrollo de la competencia clave CP.",
+      "Competencia matemática y competencia en ciencia, tecnología e ingeniería",
+      "La comprensión de los fenómenos biológicos y geológicos utilizando métodos científicos, representaciones matemáticas y conocimientos técnicos influye en el alcance de la competencia clave STEM.",
+      "Competencia digital",
+      "Se potencia además el uso crítico y seguro de herramientas digitales en la elaboración de proyectos de investigación y en el desarrollo de la propia materia en general, favoreciendo la alfabetización digital del alumnado y el trabajo dentro de la competencia clave CD.",
+      "Competencia personal, social y aprender a aprender",
+      "La incorporación gradual de contenidos supone un proceso en el que el alumnado debe ser agente dinámico de su propio proceso de aprendizaje, fomentando de esta forma la competencia clave CPSAA.",
+      "Competencia ciudadana",
+      "Además, esta materia favorece el compromiso responsable del alumnado con la sociedad a nivel global al promover los esfuerzos contra el cambio climático y potenciar hábitos saludables y sostenibles, para lograr un modelo de desarrollo sostenible. Esta preocupación por el entorno social y natural implica también el trabajo de la competencia clave CC.",
+      "Competencia emprendedora",
+      "La competencia clave CE se desarrolla convirtiendo al estudiante en un agente proactivo capaz de detectar necesidades, elaborando soluciones sostenibles y empáticas, combinando los contenidos de la materia con los Objetivos de Desarrollo Sostenible planteados en la Agenda 2030.",
+      "Competencia en conciencia y expresión culturales",
+      "La capacidad de valorar y preservar el entorno natural biológico y geológico del alumnado que se pretende alcanzar con esta materia, influye positivamente en la consecución de la competencia clave CCEC.",
+      "Competencias específicas de la materia",
+      "Los descriptores operativos de las competencias clave son el marco de referencia a partir del cual se concretan las competencias específicas, convirtiéndose así éstas en un segundo nivel de concreción de las primeras, ahora sí, específicas para cada materia.",
+      "La materia Biología, Geología y Ciencias Ambientales presenta seis competencias específicas. El eje central de todas ellas es el desarrollo de un pensamiento crítico que permita filtrar e interpretar información científica veraz y de rigor, para así resolver problemas relacionados con la materia y fomentar en el alumnado unos hábitos de vida saludables y sostenibles.",
+      "La primera y segunda hacen referencia al desarrollo de las destrezas de tratamiento de información científica relacionadas con las herramientas digitales.",
+      "La tercera y cuarta se centran en fomentar el trabajo en grupo a la hora de desarrollar proyectos científicos o dar respuesta a problemas concretos, evaluando críticamente las conclusiones obtenidas.",
+      "Y finalmente, la quinta y sexta buscan aplicar los contenidos de la materia para desarrollar una actitud crítica, responsable y comprometida promoviendo iniciativas relacionadas con la salud, la sostenibilidad y el análisis del registro geológico, contribuyendo al logro de los Objetivos de Desarrollo Sostenible.",
+      "Criterios de evaluación",
+      "La adquisición de las competencias específicas constituye la base para la evaluación competencial del alumnado.",
+      "El nivel de desarrollo de cada competencia específica vendrá determinado por el grado de consecución de los criterios de evaluación con los que se vincula, por lo que estos han de entenderse como herramientas de diagnóstico en relación con el desarrollo de las propias competencias específicas.",
+      "Estos criterios se han formulado vinculados a los descriptores de las competencias clave en la etapa, a través de las competencias específicas, de tal forma que no se produzca una evaluación de la materia independiente de las competencias clave.",
+      "Este enfoque competencial implica la necesidad de que los criterios de evaluación midan tanto los productos finales esperados (resultados) como los procesos y actitudes que acompañan su elaboración. Para ello, y dado que los aprendizajes propios de Biología, Geología y Ciencias Ambientales se han desarrollado habitualmente a partir de situaciones de aprendizaje contextualizadas, bien reales o bien simuladas, los criterios de evaluación se deberán ahora comprobar mediante la puesta en práctica de técnicas y procedimientos también contextualizados a la realidad del alumnado.",
+      "Contenidos",
+      "Los contenidos se han formulado integrando conocimientos, destrezas y actitudes cuyo aprendizaje resulta necesario para la adquisición de las competencias específicas. Por ello, a la hora de su determinación se han tenido en cuenta los criterios de evaluación, puesto que estos últimos determinan los aprendizajes necesarios para adquirir cada una de las competencias específicas.",
+      "A pesar de ello, en el currículo establecido en este decreto no se presentan los contenidos vinculados directamente a cada criterio de evaluación, ya que las competencias específicas se evaluarán a través de la puesta en acción de diferentes contenidos. De esta manera se otorga al profesorado la flexibilidad suficiente para que pueda establecer en su programación docente las conexiones que demanden los criterios de evaluación en función de las situaciones de aprendizaje que al efecto diseñe.",
+      "Esta materia organiza los contenidos en siete bloques.",
+      "El bloque A “Proyecto científico” se centra en el desarrollo práctico de las destrezas y el pensamiento propios de la ciencia, conociendo la evolución histórica y el papel actual de las disciplinas científicas.",
+      "El bloque B “Ecología y sostenibilidad” es el bloque en el que se estudia el funcionamiento de un ecosistema y los problemas ambientales asociados a un deficiente control de las actividades humanas, así como los mecanismos políticos y sociales de recuperación.",
+      "El bloque C “Historia de la Tierra y la vida” está dedicado al estudio del desarrollo de la Tierra y los seres vivos desde su origen y la magnitud del tiempo geológico.",
+      "El bloque D “La dinámica y composición terrestres” hace un repaso de los procesos geológicos internos y externos, la estructura de la Tierra y los riesgos naturales, abordando también el estudio de las rocas y los minerales.",
+      "El bloque E “Fisiología e histología animal” analiza la fisiología de los aparatos implicados en las funciones de nutrición y reproducción, así como el funcionamiento de los receptores sensoriales, de los sistemas de coordinación y de los órganos efectores.",
+      "El bloque F “Fisiología e histología vegetal” introduce al alumnado en el estudio de las funciones vitales de los vegetales, sus adaptaciones a las condiciones ambientales en las que se desarrollan y el balance general e importancia biológica de la fotosíntesis.",
+      "Por último, el bloque G “Los microorganismos y formas acelulares” se centra en algunas de las especies microbianas más relevantes, su diversidad metabólica, su relevancia ecológica, y las características y mecanismos de infección de las formas orgánicas acelulares (virus, viroides y priones).",
+      "Orientaciones metodológicas",
+      "Estas orientaciones se concretan para la materia Biología, Geología y Ciencias Ambientales a partir de los principios metodológicos de la etapa establecidos en el anexo II.A.",
+      "El alumnado de la materia Biología, Geología y Ciencias Ambientales en la etapa del bachillerato debe ser un agente activo en su aprendizaje, así que el estilo de enseñanza más adecuado será integrador y participativo.",
+      "Parte esencial de la metodología es el trabajo experimental basado en la aplicación práctica del método científico. Las estrategias metodológicas fomentarán, siempre que sea posible, la aplicación práctica mediante la experimentación, las actividades en el medio natural y salidas al exterior, que suponen un recurso didáctico importante, así como los proyectos competenciales mediante la investigación, que aseguren el uso de las tecnologías de la información y la comunicación.",
+      "Con relación a los recursos y materiales de desarrollo curricular a utilizar, el docente seleccionará aquellos que proporcionen información actualizada sobre los contenidos de la materia, desarrollen la motivación y el interés y guíen el aprendizaje del alumnado. Teniendo en cuenta el uso diario que, desde la sociedad se hace, en referencia a las tecnologías de la información y la comunicación, éstas forman parte inherente de la ciencia y de la transmisión de información, por ello suponen una amplia variedad de recursos a utilizar de forma adecuada en la materia, como puede ser la búsqueda actualizada y contrastada de información científica. Estos recursos se deberían elegir de forma coordinada entre los docentes y facilitarán la integración y motivación de los aprendizajes.",
+      "De igual forma se combinarán diferentes tipos de agrupamientos, potenciando el trabajo individual y cooperativo siempre desde una perspectiva de colaboración y respeto hacia las diferentes opiniones y realidades. Se sugiere, como principal criterio, la formación de grupos con una ratio no muy elevada de estudiantes. La alternancia de técnicas con distinta tipología a lo largo de las sesiones asegura un ritmo de aprendizaje acorde al diferente desarrollo del alumnado potenciando el aprendizaje significativo deseado.",
+      "Orientaciones para la evaluación",
+      "Las orientaciones para la evaluación de la etapa vienen definidas en el anexo II.B. A partir de estas, se concretan las siguientes orientaciones para la evaluación de los aprendizajes del alumnado en la materia Biología, Geología y Ciencias Ambientales.",
+      "La evaluación del proceso de aprendizaje del alumnado en la etapa de bachillerato será continua y diferenciada. En este sentido, la evaluación conlleva una recogida y análisis de información a lo largo de todo el proceso de enseñanza-aprendizaje, priorizando en la mejora de adquisición de conocimientos y destrezas y en los diferentes niveles de logro de las competencias.",
+      "Con el fin de potenciar el carácter formativo de la evaluación, el docente debe asegurar canales adecuados de retroalimentación que no solo sirvan para corregir al alumnado, sino que le ayuden a entender las causas del error, haciendo de este un elemento de aprendizaje que le permita comprender, mejorar y superar dificultades.",
+      "Los criterios de evaluación y sus indicadores de logro serán el punto de partida para el diseño de las situaciones de aprendizaje asociado a las competencias definidas en el grado de adquisición de las competencias clave previsto al finalizar la etapa y serán conocidos previamente por el alumnado.",
+      "En cuanto a las técnicas y procedimientos de evaluación se asegurará el uso de herramientas variadas, realistas, útiles y contextualizadas, que reflejen las condiciones en las que el alumnado debe aplicar sus conocimientos, habilidades, capacidades y actitudes en la vida real. Se combinarán técnicas de observación, de análisis del desempeño y del rendimiento, estableciéndose por lo tanto diferentes instrumentos de evaluación como observaciones, rúbricas, portfolio, preguntas, prácticas y/o exámenes.",
+      "Situaciones de aprendizaje",
+      "La conceptualización de las situaciones de aprendizaje, junto a las orientaciones generales para su diseño y puesta en práctica, se recogen en el anexo II.C.",
+      "Se plantean aquí, a modo de ejemplo, cuatro propuestas para el desarrollo de situaciones de aprendizaje en escenarios reales, no solo en el ámbito educativo, sino también en el personal, social y profesional.",
+      "Dentro del ámbito personal, el desarrollo de la propia materia dirige la creación de actividades que potencien la autonomía y motivación del estudiante, así como la aplicación de hábitos de vida saludable y el respeto y cuidado del entorno natural. En este contexto se propone la elaboración de claves dicotómicas sencillas para clasificar minerales y rocas de su entorno cercano, favoreciendo el trabajo autónomo junto con la búsqueda de información.",
+      "Respecto al ámbito social, los contenidos relacionados con las ciencias ambientales fomentan el desarrollo de una conciencia global, valorando la diversidad y la convivencia social y democrática de acuerdo con los Objetivos de Desarrollo Sostenible recogidos en la Agenda 2030. En este contexto se propone realizar una ecoauditoría del centro educativo analizando la producción de residuos plásticos, con el objetivo de reducir la cantidad de envases producidos en el centro y el fomento de su reciclaje, permitiendo que el alumnado mejore su relación con el entorno y trabaje la conciencia global sobre el cuidado del medio ambiente.",
+      "En lo que al ámbito educativo se refiere, se favorecerá la colaboración y el trabajo en equipo, enlazando los contenidos teóricos de la materia con las aplicaciones prácticas de la misma. En la medida de lo posible, se fomentará el trabajo en el laboratorio al finalizar cada unidad didáctica, para así otorgar una validez práctica al contenido teórico estudiado en clase. En este contexto se puede diseñar una situación en la que se estudien los diferentes tipos de microorganismos que habitan en las aulas, especialmente en las manos de los estudiantes y en los utensilios más empleados en los centros educativos, analizando noticias y artículos científicos que traten sobre estos organismos y realizando prácticas de laboratorio de cultivo y análisis de bacterias y, finalmente, documentando el proceso guiado. Con ello se busca comprender conceptos relacionados con la microbiología de una forma práctica.",
+      "Con respecto al ámbito profesional, es recomendable fomentar el desarrollo del liderazgo femenino en el ámbito de las ciencias. En este contexto se propone realizar un trabajo de investigación sobre las mujeres en la ciencia a lo largo de los últimos siglos, enlazando los contenidos tratados en las diferentes unidades didácticas de Biología, Geología y Ciencias Ambientales, mostrando un valor y reconocimiento al trabajo de dichas científicas.",
+      "Aprendizaje interdisciplinar desde la materia",
+      "La interdisciplinariedad puede entenderse como una estrategia pedagógica que implica la interacción de varias disciplinas. El aprendizaje interdisciplinar proporciona al alumnado oportunidades para utilizar conocimientos y destrezas relacionadas con dos o más materias. A su vez, le permite aplicar capacidades en un contexto significativo, desarrollando su habilidad para pensar, razonar y transferir conocimientos, procedimientos y actitudes de una materia a otra.",
+      "Fundamentalmente las materias de Física y Química, junto con Matemáticas van a permitir que el estudiante comprenda los contenidos científicos en su totalidad, utilizando fórmulas químicas y conceptos matemáticos a la hora de resolver problemas de Biología, Geología y Ciencias Ambientales. Además, desde esta materia se promueve la búsqueda de contenidos científicos validados que generalmente aparecen en lengua inglesa, y la correcta utilización del lenguaje oral y escrito para exponer dichos contenidos, utilizando aspectos de las materias de Lengua Castellana y Literatura y Lengua Extranjera y Segunda Lengua Extranjera.",
+      "En conclusión, la Biología, Geología y Ciencias Ambientales de primero de bachillerato contribuye a través de sus competencias específicas, contenidos y su relación con otras materias, a un mayor grado de desarrollo de las competencias clave. El objetivo es mejorar el compromiso del alumnado por el bien común, adquirir destrezas para adaptarse a un mundo cada vez más inestable y cambiante y, en definitiva, incrementar su calidad de vida presente y futura para conseguir, a través del sistema educativo, una sociedad más justa y ecuánime."
+    ]
+  },
+  "competenciasEspecificas": [
+    {
+      "id": "ce-1",
+      "codigoOficial": "1",
+      "enunciado": {
+        "es": "Interpretar y transmitir información y datos científicos, y argumentar sobre estos con precisión, empleando de forma correcta la terminología científica y utilizando diferentes formatos para analizar procesos, métodos, experimentos o resultados de las ciencias biológicas, geológicas y medioambientales."
+      },
+      "descripcion": {
+        "es": [
+          "La comunicación es un aspecto esencial del progreso científico, pues los avances y descubrimientos rara vez son el producto del trabajo de individuos aislados, sino de equipos colaborativos, con frecuencia de carácter interdisciplinar. Además, la creación de conocimiento solo se produce cuando los hallazgos son publicados permitiéndose su revisión y ampliación por parte de la comunidad científica y su utilización en la mejora de la sociedad.",
+          "Dada la naturaleza científica de Biología, Geología y Ciencias Ambientales, esta materia contribuye a que el alumnado desarrolle las destrezas necesarias para extraer las ideas más relevantes de una información de carácter científico (en forma de fragmentos de artículos, diagramas, tablas, gráficos, etc.) y comunicarlas de manera sencilla, veraz y no dogmática, utilizando formatos variados (exposición oral, plataformas virtuales, presentación de diapositivas y póster, entre otros), tanto de forma analógica como a través de medios digitales.",
+          "Del mismo modo, esta competencia específica busca potenciar la argumentación, esencial para el desarrollo social y profesional del alumnado. La argumentación en debates, foros u otras vías da la oportunidad de defender, de manera lógica y fundamentada, las propias posturas, pero también de comprender y asimilar las ideas de otras personas, siendo consciente de sus limitaciones. La argumentación es una forma de pensamiento colectivo que enriquece a quienes participan en ella, permitiéndoles desarrollar la resiliencia frente a retos, así como la flexibilidad para dar un giro a las propias ideas ante argumentos ajenos. Asimismo, la argumentación, realizada de forma correcta, fomenta la tolerancia y el respeto de la diversidad entre individuos."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL1",
+        "CCL2",
+        "CCL3",
+        "CCL5",
+        "CP1",
+        "STEM1",
+        "STEM2",
+        "STEM4",
+        "CD2",
+        "CD3",
+        "CPSAA4",
+        "CC3",
+        "CCEC3.2"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          122,
+          123
+        ]
+      }
+    },
+    {
+      "id": "ce-2",
+      "codigoOficial": "2",
+      "enunciado": {
+        "es": "Localizar y utilizar fuentes fiables, con el fin de identificar, seleccionar y organizar la información, evaluándola críticamente y contrastando su veracidad, para resolver preguntas planteadas de forma autónoma relacionadas con las ciencias biológicas, geológicas y medioambientales."
+      },
+      "descripcion": {
+        "es": [
+          "Obtener información relevante con el fin de resolver dudas, adquirir nuevos conocimientos o comprobar la veracidad de afirmaciones o noticias, es una destreza esencial para los ciudadanos del siglo XXI. Asimismo, toda investigación científica, comienza con la cuidadosa recopilación de publicaciones relevantes del área de estudio. La mayor parte de las fuentes de información fiables son accesibles a través de Internet por lo que se promoverá, a través de esta competencia, el uso de diferentes plataformas digitales de búsqueda y comunicación. Sin embargo, la información veraz convive con bulos, teorías conspiratorias e informaciones incompletas o pseudocientíficas. Por ello, es de vital importancia que el alumnado desarrolle un espíritu crítico, contraste y evalúe la información obtenida. Esto le permitirá desarrollar juicios propios y contribuirá al desarrollo de su madurez y personalidad.",
+          "La información veraz debe ser también seleccionada según su relevancia y organizada para poder responder de forma clara a las cuestiones formuladas. Además, dada la madurez intelectual del alumnado de esta etapa educativa, se fomentará que plantee estas cuestiones por propia curiosidad e iniciativa."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL2",
+        "CCL3",
+        "CCL5",
+        "CP1",
+        "CP2",
+        "STEM2",
+        "STEM4",
+        "CD1",
+        "CD2",
+        "CD3",
+        "CD4",
+        "CPSAA4",
+        "CPSAA5",
+        "CC1",
+        "CC3"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          123
+        ]
+      }
+    },
+    {
+      "id": "ce-3",
+      "codigoOficial": "3",
+      "enunciado": {
+        "es": "Idear, diseñar, planear y desarrollar proyectos de investigación siguiendo los pasos del método científico, teniendo en cuenta los recursos disponibles de forma realista y buscando vías de colaboración, para indagar en aspectos relacionados con las ciencias biológicas, geológicas y medioambientales."
+      },
+      "descripcion": {
+        "es": [
+          "El conocimiento científico se construye a partir de evidencias obtenidas de la observación objetiva y la experimentación, y su finalidad es explicar el funcionamiento del mundo que nos rodea y aportar soluciones a problemas de nuestro tiempo.",
+          "La metodología científica se basa en la formulación de preguntas sobre el entorno natural o social, el diseño adecuado de técnicas para poder responderlas, la ejecución adecuada y precisa de dichas técnicas, la interpretación y análisis de los resultados, la obtención de conclusiones y la comunicación. Con frecuencia la ejecución de estas acciones descritas requiere de la colaboración entre organizaciones e individuos.",
+          "Plantear situaciones en las que el alumnado tenga la oportunidad de aplicar los pasos del método científico contribuye a desarrollar en él la curiosidad, el sentido crítico, el espíritu emprendedor y las destrezas para el trabajo colaborativo. Además, permite comprender en profundidad la diferencia entre una impresión u opinión y una evidencia, afrontando con mente abierta y perspicaz diferentes informaciones, aceptando y respondiendo adecuadamente ante la incertidumbre.",
+          "En definitiva, estas destrezas, no solo son esenciales para el desarrollo de una carrera científica, sino también la resiliencia ante diferentes retos, y contribuyen a formar ciudadanos plenamente integrados a nivel profesional, social o personal."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL1",
+        "CCL5",
+        "CP1",
+        "STEM1",
+        "STEM2",
+        "STEM3",
+        "STEM4",
+        "CD1",
+        "CD2",
+        "CD3",
+        "CD4",
+        "CPSAA3.1",
+        "CPSAA3.2",
+        "CE1",
+        "CE3"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          123,
+          124
+        ]
+      }
+    },
+    {
+      "id": "ce-4",
+      "codigoOficial": "4",
+      "enunciado": {
+        "es": "Buscar y utilizar estrategias en la resolución de problemas analizando críticamente las soluciones y respuestas halladas, y reformulando el procedimiento, si fuera necesario, para dar explicación a fenómenos relacionados con las ciencias biológicas, geológicas y medioambientales."
+      },
+      "descripcion": {
+        "es": [
+          "La resolución de problemas es una parte inherente de la ciencia básica y aplicada. Las ciencias empíricas se construyen contrastando razonamientos (hipótesis) mediante la experimentación u observación. El avance científico está, por tanto, limitado por la destreza en el ejercicio intelectual de crear hipótesis y la capacidad técnica y humana de probarlas experimentalmente. Además, el camino hacia los hallazgos y avances es rara vez rectilíneo y se ve, con frecuencia, rezagado por situaciones inesperadas y problemas de diferente naturaleza. Es por ello imprescindible que, al enfrentarse a dificultades, las personas dedicadas a la ciencia muestren creatividad, destrezas para la búsqueda de nuevas estrategias o utilización de herramientas variadas y la resiliencia para continuar a pesar de la falta de éxito inmediato, pues tanto las experiencias de éxito como de fracaso en el campo de la investigación contribuyen a progresar en la búsqueda de conocimiento.",
+          "Asimismo, el objetivo de las ciencias básicas es buscar explicaciones a los elementos y procesos del entorno y para ello es necesario utilizar el razonamiento con el fin de plantear hipótesis, diseñar experimentos que permitan contrastarlas, interpretar sus resultados y establecer conclusiones fundamentadas procurando evitar los sesgos.",
+          "Además, la resolución de problemas y la búsqueda de explicaciones coherentes a diferentes fenómenos en otros contextos de la vida cotidiana exige similares destrezas y actitudes, necesarias para un desarrollo personal, profesional y social pleno.",
+          "Por ello, es esencial que el alumnado desarrolle habilidades de resolución de problemas, tales como desenvolverse frente a los desafíos de un mundo de cambios acelerados, participar plenamente en la sociedad y afrontar los retos del siglo XXI como el cambio climático o las desigualdades socioeconómicas."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL1",
+        "CCL2",
+        "CCL3",
+        "STEM1",
+        "STEM2",
+        "STEM4",
+        "CD1",
+        "CD5",
+        "CPSAA1.1",
+        "CPSAA1.2",
+        "CPSAA4",
+        "CPSAA5",
+        "CE1",
+        "CE2",
+        "CE3"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          124
+        ]
+      }
+    },
+    {
+      "id": "ce-5",
+      "codigoOficial": "5",
+      "enunciado": {
+        "es": "Diseñar, promover y ejecutar iniciativas relacionadas con la conservación del medioambiente, la sostenibilidad y la salud, basándose en los fundamentos de las ciencias biológicas, geológicas y ambientales, para fomentar hábitos sostenibles y saludables."
+      },
+      "descripcion": {
+        "es": [
+          "El ser humano, como especie, se ha enfrentado a multitud de retos a lo largo de su historia, que ha superado con creces gracias a su inteligencia, desarrollo lingüístico, organización social y capacidad de manipulación del entorno. Sin embargo, en la actualidad la sociedad humana se enfrenta a un reto de naturaleza muy diferente a todos los anteriores, pues las dificultades que afronta son el resultado de su propio desarrollo. La degradación medioambiental provocada en la mayoría de los casos por acciones antropogénicas se materializa en forma de calentamiento global, disminución de la disponibilidad de agua dulce e incluso su contaminación, pérdida de suelo fértil, destrucción de ecosistemas, extinción de especies, etc. En definitiva, los recursos naturales esenciales se están destruyendo a un ritmo muy superior al de su regeneración.",
+          "Solo las acciones individuales y colectivas de la ciudadanía, los estados y las corporaciones pueden frenar el avance de estas tendencias negativas y evitar sus consecuencias catastróficas. Para ello, es imprescindible que se comprenda de forma profunda el valor del mundo natural, no solo ecológico y científico, sino también social y económico y que la degradación medioambiental es sinónimo de crisis humanitarias como desigualdad, hambrunas, conflictos sociales y bélicos, refugiados climáticos o catástrofes naturales, entre otras.",
+          "Por estos motivos, es esencial que el alumnado trabaje esta competencia específica para conocer los fundamentos que justifican la necesidad urgente de implantar un modelo de desarrollo sostenible, liderar iniciativas y proyectos emprendedores y promover y adoptar hábitos sostenibles a nivel individual y colectivo.",
+          "Desarrollar esta competencia específica, también permite al alumnado profundizar en el estudio de la fisiología humana y así proponer y adoptar estilos de vida que contribuyan a mantener y mejorar la salud y la calidad de vida."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL1",
+        "STEM2",
+        "STEM5",
+        "CD4",
+        "CPSAA2",
+        "CC3",
+        "CC4",
+        "CE1",
+        "CE3"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          124,
+          125
+        ]
+      }
+    },
+    {
+      "id": "ce-6",
+      "codigoOficial": "6",
+      "enunciado": {
+        "es": "Analizar los elementos del registro geológico utilizando fundamentos científicos, para relacionarlos con los grandes eventos ocurridos a lo largo de la historia de la Tierra y con la magnitud temporal en que se desarrollaron."
+      },
+      "descripcion": {
+        "es": [
+          "El estudio de la Tierra presenta grandes dificultades y como consecuencia existen escasos datos sobre largos periodos de su historia. Esto se debe a que las evidencias necesarias para completar el registro geológico han sido con frecuencia dañadas o destruidas y las escalas espaciales y temporales en las que se desarrollan los eventos son de una magnitud inconcebible desde el punto de vista humano. Es por ello necesario aplicar metodologías basadas en pruebas indirectas y el razonamiento.",
+          "En bachillerato, el alumnado ha adquirido un grado de madurez que le permite comprender los principios para la datación de materiales geológicos utilizando datos de radioisótopos. También tiene el nivel de desarrollo intelectual necesario para comprender la escala de tiempo geológico y la relevancia de los principales eventos geológicos y biológicos de nuestro planeta, así como para poder interpretar sucesos de la historia de la Tierra mediante cortes geológicos.",
+          "Trabajar esta competencia permitirá desarrollar en el alumnado las destrezas necesarias para fomentar el razonamiento y una actitud de aprecio por la ciencia y el medio natural. Estas cualidades son especialmente relevantes a nivel profesional, pero también es necesario que estén presentes en los ciudadanos del siglo XXI para reforzar su compromiso por el bien común y el futuro de nuestra sociedad."
+        ]
+      },
+      "descriptoresOperativosRefs": [
+        "CCL3",
+        "CP1",
+        "STEM2",
+        "STEM5",
+        "CD1",
+        "CPSAA2",
+        "CC4",
+        "CCEC1"
+      ],
+      "procedencia": {
+        "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+        "paginas": [
+          125
+        ]
+      }
+    }
+  ],
+  "desarrollos": [
+    {
+      "curso": 1,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-1-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Analizar críticamente conceptos y procesos relacionados con los contenidos de Biología, Geología y Ciencias Ambientales interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, etc.), utilizando el pensamiento científico y seleccionando y contrastando de forma autónoma dicha información."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL2",
+            "CCL3",
+            "STEM1",
+            "STEM2",
+            "STEM4",
+            "CPSAA4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              125
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Comunicar informaciones u opiniones razonadas relacionadas con los contenidos de la materia Biología, Geología y Ciencias Ambientales, transmitiéndolas de forma clara y rigurosa, utilizando la terminología y el formato adecuados: modelos, gráficos, tablas, vídeos, informes, diagramas, fórmulas, esquemas, símbolos o contenidos y herramientas digitales, y respondiendo de manera fundamentada a las cuestiones que puedan surgir durante el proceso."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CP1",
+            "STEM4",
+            "CD2",
+            "CD3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              126
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-3",
+          "codigoOficial": "1.3",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "es": "Argumentar sobre aspectos relacionados con los contenidos de la materia Biología, Geología y Ciencias Ambientales defendiendo una postura de forma razonada y no dogmática, con una actitud abierta, flexible, receptiva y respetuosa ante la opinión de los demás."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL5",
+            "STEM2",
+            "CC3",
+            "CCEC3.2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              126
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Plantear y resolver cuestiones relacionadas con los contenidos de la materia Biología, Geología y Ciencias Ambientales localizando y citando fuentes adecuadas y seleccionando, organizando y analizando críticamente la información, desarrollando estrategias que permitan ampliar el repertorio lingüístico individual."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL2",
+            "CCL3",
+            "CP1",
+            "CP2",
+            "STEM2",
+            "STEM4",
+            "CD1",
+            "CD2",
+            "CD3",
+            "CD4",
+            "CPSAA4",
+            "CPSAA5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              126
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-2",
+          "codigoOficial": "2.2",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Contrastar y justificar la veracidad de la información relacionada con los contenidos de la materia Biología, Geología y Ciencias Ambientales, con especial énfasis en los textos académicos, utilizando fuentes fiables y aplicando medidas de protección frente al uso de tecnologías digitales, y adoptando autonomía en el proceso de aprendizaje con una actitud crítica y escéptica hacia informaciones sin una base científica, como pseudociencias, teorías conspiratorias, creencias infundadas, bulos, etc., contribuyendo a la consolidación de su madurez personal y social."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL2",
+            "CCL3",
+            "STEM2",
+            "CD1",
+            "CPSAA4",
+            "CC1",
+            "CC3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              126
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-3",
+          "codigoOficial": "2.3",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "es": "Argumentar sobre la contribución de la ciencia a la sociedad y la labor de las personas dedicadas a ella destacando el papel de la mujer y entendiendo la investigación como una labor colectiva e interdisciplinar en constante evolución influida por el contexto político y los recursos económicos."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL5",
+            "CC3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              126
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Plantear preguntas y formular hipótesis que puedan ser respondidas o contrastadas utilizando la metodología científica para explicar fenómenos biológicos, geológicos y ambientales y realizar predicciones sobre estos."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              126
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-2",
+          "codigoOficial": "3.2",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Diseñar la experimentación, la toma de datos y el análisis de fenómenos biológicos, geológicos y ambientales, y seleccionar los instrumentos necesarios de modo que permitan responder a preguntas concretas y contrastar una hipótesis planteada minimizando los sesgos en la medida de lo posible."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM2",
+            "STEM3",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              126
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-3",
+          "codigoOficial": "3.3",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Realizar experimentos y tomar datos cuantitativos y cualitativos sobre fenómenos biológicos, geológicos y ambientales, identificando las variables implicadas, seleccionando y utilizando los controles, instrumentos, herramientas o técnicas adecuadas con corrección y precisión, asegurando la normativa básica de seguridad en el laboratorio."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM2",
+            "STEM3",
+            "CD1",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              126
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-4",
+          "codigoOficial": "3.4",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Interpretar y analizar resultados obtenidos en el proyecto de investigación utilizando, cuando sea necesario, herramientas matemáticas y tecnológicas y reconociendo su alcance y limitaciones y obteniendo conclusiones razonadas y fundamentadas o valorando la imposibilidad de hacerlo."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM1",
+            "STEM2",
+            "STEM4",
+            "CD3",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              126
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-5",
+          "codigoOficial": "3.5",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Establecer colaboraciones dentro y fuera del centro educativo en las distintas fases del proyecto científico, trabajando así con mayor eficiencia, utilizando las herramientas tecnológicas adecuadas, aplicando medidas de protección frente al uso de tecnologías digitales y valorando la importancia de la cooperación en la investigación, desarrollando una actitud empática frente a las experiencias aportadas por sus compañeros, respetando la diversidad y favoreciendo la inclusión."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL5",
+            "STEM3",
+            "CD1",
+            "CD3",
+            "CD4",
+            "CPSAA3.1",
+            "CPSAA3.2"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              126,
+              127
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-6",
+          "codigoOficial": "3.6",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "es": "Presentar de forma oral, escrita y multimodal, con fluidez y rigurosidad, la introducción, metodología, resultados y conclusiones del proyecto científico utilizando el formato adecuado (tablas, gráficos, informes, etc.) y destacando el uso de herramientas digitales."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CP1",
+            "STEM4",
+            "CD2",
+            "CD3",
+            "CE1",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              127
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-1",
+          "codigoOficial": "4.1",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Resolver problemas, responder con creatividad y eficaciao dar explicación de forma oral, escrita y multimodal, con fluidez y rigurosidad a procesos biológicos, geológicos o ambientales buscando y utilizando recursos variados como conocimientos, datos e información, con especial énfasis en los textos académicos, razonamiento lógico, pensamiento computacional o recursos digitales."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "CCL2",
+            "CCL3",
+            "STEM1",
+            "STEM2",
+            "STEM4",
+            "CD1",
+            "CD5"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              127
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-2",
+          "codigoOficial": "4.2",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "es": "Analizar críticamente la solución a un problema sobre fenómenos biológicos, geológicos o ambientales y modificar los procedimientos utilizados o conclusiones obtenidas si dicha solución no fuese viable o ante nuevos datos aportados o encontrados con posterioridad, considerando tanto la experiencia de éxito como de fracaso una oportunidad para aprender."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "STEM1",
+            "CD1",
+            "CPSAA1.1",
+            "CPSAA1.2",
+            "CPSAA4",
+            "CPSAA5",
+            "CE1",
+            "CE2",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              127
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-1",
+          "codigoOficial": "5.1",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Analizar las causas y consecuencias ecológicas, sociales y económicas de los principales problemas medioambientales desde una perspectiva global concibiéndolos como grandes retos de la humanidad basándose en datos científicos y en los contenidos de la materia Biología, Geología y Ciencias Ambientales."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM2",
+            "CC4",
+            "CE1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              127
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-2",
+          "codigoOficial": "5.2",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "es": "Conocer problemas ambientales de ámbito local que afectan al entorno y poner en práctica hábitos, iniciativas, proyectos y soluciones tecnológicassostenibles y saludables, y argumentar sobre sus efectos positivos y la urgencia de adoptarlos basándose en los contenidos de la materia Biología, Geología y Ciencias Ambientales."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL1",
+            "STEM5",
+            "CD4",
+            "CPSAA2",
+            "CC3",
+            "CC4",
+            "CE1",
+            "CE3"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              127
+            ]
+          }
+        },
+        {
+          "id": "cri-1-6-1",
+          "codigoOficial": "6.1",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Relacionar adecuadamente los grandes eventos geológicos y evolutivosde la historia terrestre con determinados elementos del registro geológico y con los sucesos que ocurren en la actualidad."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "CP1",
+            "STEM2",
+            "STEM5",
+            "CPSAA2",
+            "CC4",
+            "CCEC1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              127
+            ]
+          }
+        },
+        {
+          "id": "cri-1-6-2",
+          "codigoOficial": "6.2",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Resolver problemas de datación aplicando diversas estrategias como métodos de datación, utilizando el pensamiento científico y analizando elementos del registro geológico y fósil."
+          },
+          "descriptoresOperativosRefs": [
+            "CCL3",
+            "STEM2",
+            "CD1"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              127
+            ]
+          }
+        },
+        {
+          "id": "cri-1-6-3",
+          "codigoOficial": "6.3",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "es": "Interpretar la historia geológica y evolución biológica a través de la interpretación y elaboración de cortes geológicos."
+          },
+          "descriptoresOperativosRefs": [
+            "STEM2",
+            "CC4"
+          ],
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+            "paginas": [
+              127
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "es": "Proyecto científico"
+          },
+          "saberes": [
+            {
+              "id": "BGCA.1.A.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Método científico: hipótesis, preguntas, problemas y conjeturas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  127
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.A.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Herramientas tecnológicas para la búsqueda de información, colaboración, interacción con instituciones científicas y comunicación de procesos, resultados o ideas en diferentes formatos (textos, presentación, gráficos, vídeo, póster o informe)."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  127
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.A.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Búsqueda, reconocimiento y utilización de fuentes veraces de información científica."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.A.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Diseño, planificación y realización de experiencias científicas de laboratorio o de campo para contrastar hipótesis y responder cuestiones. Importancia de la identificación de variables y del uso de controles para obtener resultados objetivos y fiables."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.A.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Métodos para el análisis de resultados utilizando herramientas estadísticas cuando sea necesario."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.A.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Estrategias de comunicación de proyectos o resultados utilizando vocabulario científico y en distintos formatos (textos, informes, vídeos, modelos o gráficos)."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.A.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Papel de las científicas y científicos en el desarrollo de las ciencias biológicas, geológicas y ambientales."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.A.08",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Evolución histórica de un descubrimiento científico determinado. Papel de la mujer en la ciencia. La ciencia como un proceso colectivo e interdisciplinar en construcción. Impacto en la sociedad actual, sus aplicaciones y sus limitaciones."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.A.09",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Trabajo en el laboratorio: normas básicas de seguridad. Características de los laboratorios según su nivel de bioseguridad."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "es": "Ecología y sostenibilidad"
+          },
+          "saberes": [
+            {
+              "id": "BGCA.1.B.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Problemas sobre la dinámica de los ecosistemas. Flujos de energía, ciclos de la materia (carbono, nitrógeno, fósforo y azufre) y relaciones tróficas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.B.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Medio ambiente como motor económico y social. Importancia de la evaluación de impacto ambiental y de la gestión sostenible de recursos y residuos. Relación entre la salud medioambiental, humana y de otros seres vivos: one health (una sola salud)."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.B.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Indicadores de sostenibilidad en las actividades de la vida cotidiana. Huella ecológica."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.B.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Causas del cambio climático. Consecuencias del cambio climático y sus repercusiones para la salud, ecología, economía y sociedad."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.B.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Pérdida de biodiversidad: causas y consecuencias ambientales y sociales."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.B.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Problema de los residuos. Los compuestos xenobióticos: los plásticos y sus efectos sobre la naturaleza y sobre la salud humana y de otros seres vivos. Prevención y gestión adecuada de los residuos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.B.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Iniciativas locales y globales para la implantación de un modelo de desarrollo sostenible. Objetivos de Desarrollo Sostenible: concepto y aplicación."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.B.08",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Gestión medioambiental: instrumentos de gestión, acuerdos internacionales y legislación española."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "C",
+          "nombre": {
+            "es": "Historia de la Tierra y la vida"
+          },
+          "saberes": [
+            {
+              "id": "BGCA.1.C.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Tiempo geológico y su escala. Métodos de datación."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.C.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Proceso de fosilización. Concepto de fósil guía. Resolución de problemas de datación geológica."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.C.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Principales acontecimientos geológicos a lo largo de la historia de la Tierra."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.C.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Cambios en los grandes grupos de seres vivos a lo largo de la historia de la vida en la Tierra a la luz de las teorías evolutivas. Extinciones masivas y sus causas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.C.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Estratigrafía: principios fundamentales y resolución de cortes geológicos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  128
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.C.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Biodiversidad. Filogenia y evolución: los grupos taxonómicos. Características fundamentales. Importancia de la conservación de la biodiversidad."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  129
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "D",
+          "nombre": {
+            "es": "La dinámica y composición terrestres"
+          },
+          "saberes": [
+            {
+              "id": "BGCA.1.D.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Estructura, dinámica y funciones de la atmósfera y la hidrosfera."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  129
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.D.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Estructura, composición y dinámica de la geosfera a la luz de la teoría de la tectónica de placas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  129
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.D.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Procesos geológicos internos: el relieve y la tectónica de placas. Tipos de bordes, relieves, actividad sísmica y volcánica y rocas resultantes en cada uno de ellos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  129
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.D.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Procesos geológicos externos: agentes causales y consecuencias sobre el relieve. Formas principales de modelado del relieve y geomorfología."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  129
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.D.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Edafogénesis: factores y procesos formadores del suelo. Edafodiversidad e importancia en su conservación."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  129
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.D.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Procesos geológicos y actividades humanas. Riesgos naturales."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  129
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.D.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Estrategias de predicción, prevención y corrección de los riesgos naturales."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  129
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.D.08",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Clasificación e identificación de las rocas según su origen y composición. El ciclo litológico."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  129
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.D.09",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Técnicas para la clasificación e identificación de minerales y rocas relevantes y del entorno."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  129
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.D.10",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Importancia de los minerales y las rocas y de sus usos cotidianos. La industria minera en Castilla y León."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  129
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.D.11",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Importancia de la conservación del patrimonio geológico: Geoparques de España."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  129
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "E",
+          "nombre": {
+            "es": "Fisiología e histología animal"
+          },
+          "saberes": [
+            {
+              "id": "BGCA.1.E.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Bioelementos y biomoléculas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  129
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.E.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Principales tejidos animales: estructura y función."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  129
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.E.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Función de nutrición: importancia biológica, estructura y fisiología de los aparatos y sistemas de digestión, respiración, circulación y excreción, en diferentes grupos taxonómicos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  129
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.E.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Función de relación: importancia biológica, estructura y fisiología de los receptores sensoriales, sistemas de coordinación (nervioso y endocrino) y de los órganos efectores, en diferentes grupos taxonómicos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  129
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.E.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Función de reproducción: importancia biológica, estructura y fisiología de los aparatos reproductores masculinos y femeninos, en diferentes grupos taxonómicos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  129
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "F",
+          "nombre": {
+            "es": "Fisiología e histología vegetal"
+          },
+          "saberes": [
+            {
+              "id": "BGCA.1.F.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Principales tejidos vegetales: estructura y función."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  130
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.F.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Función de nutrición en las plantas: procesos de obtención, transporte y composición de los nutrientes."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  130
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.F.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Balance general del proceso de la fotosíntesis y su importancia para el mantenimiento de la vida en la Tierra."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  130
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.F.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Función de relación en vegetales: tropismos, nastias y fitohormonas."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  130
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.F.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Procesos implicados en la reproducción sexual de los vegetales (polinización, fecundación, dispersión de la semilla y el fruto) y la relación de estos con el ecosistema."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  130
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.F.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Comparativa de los diferentes tipos de reproducción asexual."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  130
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.F.07",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Ciclos biológicos: análisis de los tipos de reproducción desde el punto de vista evolutivo."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  130
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.F.08",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Adaptaciones de determinadas especies vegetales y características del ecosistema en el que se desarrollan."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  130
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "G",
+          "nombre": {
+            "es": "Los microorganismos y formas acelulares"
+          },
+          "saberes": [
+            {
+              "id": "BGCA.1.G.01",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Bacterias y arqueas: características estructurales, funcionales, diferencias y clasificación."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  130
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.G.02",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Metabolismo bacteriano: ejemplos de importancia ecológica (simbiosis y ciclos biogeoquímicos)."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  130
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.G.03",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Microorganismos como agentes causales de enfermedades infecciosas: zoonosis y epidemias."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  130
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.G.04",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Cultivo de microorganismos: técnicas de aislamiento, esterilización, cultivo y estudio para la experimentación biológica."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  130
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.G.05",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Mecanismos de transferencia genética horizontal en bacterias: el problema de la resistencia a antibióticos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  130
+                ]
+              }
+            },
+            {
+              "id": "BGCA.1.G.06",
+              "codigoOficial": null,
+              "texto": {
+                "es": "Formas acelulares (virus, viroides y priones): características, mecanismos de infección e importancia biológica."
+              },
+              "procedencia": {
+                "fuenteRef": "es-cl-bachillerato-decreto-40-2022",
+                "paginas": [
+                  130
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "estado": "revisado",
+    "fuenteComprobada": true,
+    "fechaUltimaRevision": "2026-12-03",
+    "metodo": "Extracción por coordenadas con PyMuPDF, cotejo íntegro independiente con Poppler, inspección visual y revisión humana final.",
+    "notas": [
+      "Las abreviaturas de materia y los identificadores individuales de contenidos son internos del proyecto. Se conserva la numeración oficial de los criterios, las letras y los títulos de bloques y la secuenciación publicada. Los contenidos sin código oficial individual tienen codigoOficial null.",
+      "Se conservan las competencias específicas comunes a la materia y los desarrollos diferenciados de cada curso. Los descriptores de Bachillerato mantienen todos sus niveles, incluidos CPSAA1.1, CPSAA3.1 y CCEC3.1.",
+      "La introducción conserva la presentación, las contribuciones, las explicaciones de los elementos curriculares y las orientaciones anteriores al currículo.",
+      "No se inventan vínculos directos entre criterios y contenidos: saberesBasicosRefs queda vacío porque la fuente no publica esas asociaciones.",
+      "Primero se implanta en 2022/2023 y segundo en 2023/2024. El carácter indicado corresponde a la clasificación principal; las materias de modalidad también pueden ofertarse como optativas en las condiciones de los artículos 15 a 19.",
+      "La corrección oficial del 5 de octubre de 2022 afecta a disposiciones transitorias y derogatorias; no altera los currículos del anexo III."
+    ]
+  }
+}

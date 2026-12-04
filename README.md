@@ -1,6 +1,6 @@
 # Currículo LOMLOE en JSON
 
-Datos estructurados y reutilizables del currículo LOMLOE. Actualmente incluye 754 JSON curriculares revisados, repartidos entre Andalucía (102), Aragón (116), el Principado de Asturias (87), Illes Balears (93), Canarias (109), Cantabria (102), Castilla-La Mancha (93) y Castilla y León (52). Canarias incluye las dos concreciones de Lengua para el silbo gomero de Primaria y ESO. Tres optativas asturianas de Bachillerato y Lengua y Cultura Gallega de cuarto de ESO de Castilla y León se documentan mediante fichas informativas de desarrollo abierto, separadas de los JSON curriculares. El avance se detalla en la [checklist](CHECKLIST.md) y las discrepancias detectadas durante el cotejo se reúnen en el [registro de incidencias](INCIDENCIAS.md).
+Datos estructurados y reutilizables del currículo LOMLOE. Actualmente incluye 802 JSON curriculares revisados. Se reparten entre Andalucía (102), Aragón (116), el Principado de Asturias (87), Illes Balears (93), Canarias (109), Cantabria (102), Castilla-La Mancha (93) y Castilla y León (100). Canarias incluye las dos concreciones de Lengua para el silbo gomero de Primaria y ESO. Tres optativas asturianas de Bachillerato y Lengua y Cultura Gallega de cuarto de ESO de Castilla y León se documentan mediante fichas informativas de desarrollo abierto, separadas de los JSON curriculares. El avance se detalla en la [checklist](CHECKLIST.md) y las discrepancias detectadas durante el cotejo se reúnen en el [registro de incidencias](INCIDENCIAS.md).
 
 ## Progreso del proyecto
 
@@ -15,7 +15,7 @@ El objetivo es convertir a JSON los currículos oficiales de **Infantil, Primari
 | Canarias | ✅ 3/3 | ✅ 10/10 | ✅ 27/27 | ✅ 67/67 | ✅ 2/2 |
 | Cantabria | ✅ 3/3 | ✅ 7/7 | ✅ 37/37 | ✅ 53/53 | ✅ 2/2 |
 | Castilla-La Mancha | ✅ 3/3 | ✅ 7/7 | ✅ 31/31 | ✅ 50/50 | ✅ 2/2 |
-| Castilla y León | ✅ 3/3 | ✅ 10/10 | ✅ 39/39 | 📚 | 📚 |
+| Castilla y León | ✅ 3/3 | ✅ 10/10 | ✅ 39/39 | ✅ 48/48 | 📚 |
 | Cataluña | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Comunitat Valenciana | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Extremadura | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -57,6 +57,8 @@ Castilla y León tiene las [fuentes oficiales de las cinco etapas](sources/es-cl
 Primaria de Castilla y León tiene sus diez áreas extraídas, cotejadas y revisadas: 62 competencias, 51 desarrollos por curso, 920 criterios y 2.153 contenidos. Valores se desarrolla solo en sexto y Segunda Lengua Extranjera en quinto y sexto. Las [26 decisiones de revisión](incidencias/es-cl.md#primaria--decisiones-revisadas) están confirmadas y aplicadas; los diez JSON están revisados. El [informe de Primaria](sources/es-cl/REVISION-PRIMARIA.md) explica las tablas de los cinco idiomas y las diferencias entre listas y mapas de descriptores.
 
 ESO de Castilla y León tiene extraídos, cotejados y revisados sus 39 currículos: 36 materias y los tres ámbitos de Diversificación, con 228 competencias, 79 desarrollos, 1.469 criterios y 3.085 contenidos. Sus 73 decisiones están confirmadas y aplicadas: quince de la primera tanda y [58 de la segunda](incidencias/es-cl.md#eso-y-diversificación--decisiones-revisadas). Matemáticas conserva las opciones A y B de cuarto mediante variantes. El [informe de ESO](sources/es-cl/REVISION-ESO.md) detalla el cotejo y las convenciones. Lengua y Cultura Gallega se documenta en una [ficha de concreción de centro](data/es-cl/eso/optativas-abiertas.json), apoyada en la Orden EDU/418/2023, sin inventar un currículo autonómico cerrado.
+
+Bachillerato de Castilla y León tiene sus **48 JSON extraídos, cotejados y revisados**: 292 competencias, 63 desarrollos, 1.109 criterios y 2.339 contenidos. Sus 110 decisiones están confirmadas y aplicadas, incluidas las [56 de la última tanda](incidencias/es-cl.md#bachillerato--última-tanda-revisada), aprobadas el 4 de diciembre de 2026. El [informe de Bachillerato](sources/es-cl/REVISION-BACHILLERATO.md) documenta las tres tandas, las estructuras gramaticales de los cinco idiomas y las decisiones editoriales. La etapa queda completada.
 
 ## Sitio web
 

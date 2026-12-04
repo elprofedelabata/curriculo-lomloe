@@ -34,6 +34,8 @@ Las páginas indicadas son posiciones dentro de cada archivo PDF, no la numeraci
 
 El [inventario](../inventario.json) localiza 3 áreas de Infantil, 10 de Primaria, 39 currículos de ESO (36 materias y tres ámbitos de Diversificación), 48 capítulos de Bachillerato y dos ámbitos comunes de CFGB. Añade la ficha de Lengua y Cultura Gallega, que no equivale a un currículo autonómico cerrado. La [checklist general](../../../CHECKLIST.md#castilla-y-león) distingue los JSON revisados, los extraídos pendientes de revisión y las fichas informativas.
 
+Bachillerato cuenta el 4 de diciembre de 2026 con sus 48 capítulos extraídos, cotejados y revisados, con 110 decisiones confirmadas y aplicadas. El [informe de Bachillerato](../REVISION-BACHILLERATO.md) documenta el cotejo de las páginas 63–756 y los 48 mapas. La comprobación de las fuentes mantiene como publicación complementaria del Decreto 40/2022 la corrección de 2022, que no altera el anexo III.
+
 - **Infantil:** el primer ciclo se publica en conjunto y el segundo se divide en primer, segundo y tercer curso. Se conservará esa organización, con las competencias comunes a cada área.
 - **Primaria:** Ciencias de la Naturaleza y Ciencias Sociales se publican como áreas separadas, al igual que Educación Plástica y Visual y Música y Danza. Los criterios y contenidos se secuencian por cursos; Valores corresponde a sexto y Segunda Lengua Extranjera a quinto y sexto.
 - **ESO y Bachillerato:** las entradas siguen los capítulos del anexo III. Se incluyen las optativas con currículo publicado y se conserva la agrupación de cursos cuando comparten capítulo. El número de entradas del inventario es provisional respecto al número final de JSON.
