@@ -13,7 +13,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 
 ## Progreso global
 
-- **Currículos terminados en total:** 802.
+- **Currículos terminados en total:** 804.
 - **Extraídos pendientes de revisión:** 0.
 - **Referencias documentadas de Andalucía, Aragón, Asturias e Illes Balears:** 401 (398 currículos con desarrollo cerrado y 3 optativas de desarrollo abierto)
 - **Currículos terminados en esas cuatro comunidades:** 398 de 398
@@ -27,7 +27,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 - **Cantabria:** 102 de 102 JSON revisados de las cinco etapas, con 109 decisiones confirmadas y dos fichas de Diversificación por remisión.
 - **Castilla-La Mancha:** tres áreas de Infantil, siete de Primaria, 31 currículos de ESO, 50 de Bachillerato y los dos ámbitos comunes de CFGB revisados, con 65 decisiones confirmadas. Las fuentes de las cinco etapas están archivadas.
 
-- **Castilla y León:** fuentes oficiales de las cinco etapas archivadas y 103 referencias inventariadas, incluida la ficha de Lengua y Cultura Gallega. Las tres áreas de Infantil, las diez de Primaria, los 39 currículos de ESO y Diversificación y los 48 capítulos de Bachillerato están extraídos, cotejados y revisados: 100 JSON y 228 decisiones confirmadas y aplicadas. CFGB mantiene sus fuentes recopiladas, pendientes de extracción.
+- **Castilla y León:** fuentes oficiales de las cinco etapas archivadas y 103 referencias inventariadas, incluida la ficha de Lengua y Cultura Gallega. Los 102 JSON curriculares de Infantil, Primaria, ESO y Diversificación, Bachillerato y los ámbitos comunes de CFGB están extraídos, cotejados y revisados, con 250 decisiones confirmadas y aplicadas. Las cinco etapas quedan completadas dentro del alcance del proyecto.
 
 ## Andalucía
 
@@ -1253,7 +1253,7 @@ Las materias I y II se agrupan cuando comparten capítulo en el decreto. Los 48 
 
 ### CFGB — ámbitos comunes
 
-Ciencias Aplicadas incluye el bloque formativo Formación Física.
+Los dos ámbitos están extraídos, cotejados y revisados: 18 competencias, cuatro desarrollos, 90 criterios y 219 contenidos. Ciencias Aplicadas incluye Formación física con las competencias oficiales 9 y 10 y los bloques L a N. Sus [22 decisiones](incidencias/es-cl.md#cfgb--decisiones-revisadas) fueron confirmadas por el usuario el 4 de diciembre de 2026 y están aplicadas. [Informe de CFGB](sources/es-cl/REVISION-CFGB.md).
 
-- [ ] Comunicación y Ciencias Sociales — [PDF, anexo I.A, pp. 12–31](sources/es-cl/normativa/cfgb/2024-11-26-orden-edu-1285-2024-curriculo-grado-basico.pdf#page=12)
-- [ ] Ciencias Aplicadas — [PDF, anexo I.A, pp. 32–52](sources/es-cl/normativa/cfgb/2024-11-26-orden-edu-1285-2024-curriculo-grado-basico.pdf#page=32)
+- [x] Comunicación y Ciencias Sociales — [JSON revisado](data/es-cl/cfgb/materias/comunicacion-y-ciencias-sociales.json) — [PDF, anexo I.A, pp. 12–31](sources/es-cl/normativa/cfgb/2024-11-26-orden-edu-1285-2024-curriculo-grado-basico.pdf#page=12)
+- [x] Ciencias Aplicadas — [JSON revisado](data/es-cl/cfgb/materias/ciencias-aplicadas.json) — [PDF, anexo I.A, pp. 32–52](sources/es-cl/normativa/cfgb/2024-11-26-orden-edu-1285-2024-curriculo-grado-basico.pdf#page=32)

@@ -40,7 +40,7 @@ Bachillerato cuenta el 4 de diciembre de 2026 con sus 48 capítulos extraídos, 
 - **Primaria:** Ciencias de la Naturaleza y Ciencias Sociales se publican como áreas separadas, al igual que Educación Plástica y Visual y Música y Danza. Los criterios y contenidos se secuencian por cursos; Valores corresponde a sexto y Segunda Lengua Extranjera a quinto y sexto.
 - **ESO y Bachillerato:** las entradas siguen los capítulos del anexo III. Se incluyen las optativas con currículo publicado y se conserva la agrupación de cursos cuando comparten capítulo. El número de entradas del inventario es provisional respecto al número final de JSON.
 - **Diversificación:** están extraídos los tres ámbitos del anexo III de la Orden EDU/1332/2023. En el ámbito Práctico se conserva el currículo autonómico publicado y se explica la alternativa de diseño específico autorizado al centro por el artículo 14.
-- **CFGB:** se extraerán únicamente los dos ámbitos comunes. El bloque Formación Física forma parte de Ciencias Aplicadas y contiene otra serie de competencias; su numeración no debe confundirse con la del componente científico. Se respetará la distribución por cursos publicada.
+- **CFGB:** están extraídos, cotejados y revisados los dos ámbitos comunes, con sus 22 decisiones confirmadas y aplicadas. Formación física pertenece a Ciencias Aplicadas y conserva las competencias oficiales 9 y 10, continuando la numeración del componente científico, y los bloques L a N. Se mantiene la secuenciación por cursos. El [informe de CFGB](../REVISION-CFGB.md) documenta el cotejo y la modificación de 2026, que no altera el anexo I.A. Las cinco etapas de Castilla y León quedan revisadas dentro del alcance del proyecto.
 - **Identificadores:** se conservará la numeración oficial de competencias y criterios. Cualquier abreviatura o identificador individual que necesite crear el proyecto se identificará como interno, sin atribuirlo a la norma.
 
 ## Comprobación normativa
@@ -52,5 +52,7 @@ Referencias institucionales de consulta:
 - [Normativa de Infantil y Primaria](https://www.educa.jcyl.es/en/informacion/normativa-educacion/educacion-universitaria-1e800/educacion-infantil-primaria).
 - [Normativa de ESO y Bachillerato](https://www.educa.jcyl.es/en/informacion/normativa-educacion/educacion-universitaria-1e800/educacion-secundaria-obligatoria-bachillerato).
 - [Normativa de Formación Profesional](https://www.educa.jcyl.es/fp/es/normativa-castilla-leon).
+
+La consulta de CFGB se actualizó el 4 de diciembre de 2026: se contrastó la Orden EDU/1285/2024 y su modificación EDU/391/2026, sin localizar otra modificación curricular ni corrección de esta orden en la consulta realizada.
 
 La corrección y la modificación oficiales se catalogan como fuentes normativas. Las discrepancias o decisiones de normalización que surjan durante el cotejo se registrarán en [incidencias de Castilla y León](../../../incidencias/es-cl.md).

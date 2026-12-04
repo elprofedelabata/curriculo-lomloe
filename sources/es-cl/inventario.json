@@ -1,7 +1,7 @@
 {
   "territorio": "es-cl",
   "fecha": "2026-12-04",
-  "estado": "extraccion-iniciada",
+  "estado": "revisado",
   "criterioAgrupacion": "Inventario de capítulos curriculares de las fuentes. El estado de cada entrada distingue los capítulos localizados, extraídos y revisados; los JSON indican por separado su estado de revisión. Agrupa las materias I y II cuando el decreto las publica en un mismo capítulo; el número de entradas no anticipa necesariamente el de JSON finales. Incluye los tres ámbitos de Diversificación publicados y los dos ámbitos comunes de CFGB. Los localizadores son posiciones del PDF completo, empezando en 1, e incluyen las introducciones y orientaciones de cada capítulo. Las páginas se comparten cuando en la misma termina un capítulo y comienza el siguiente. Incluye además la ficha de Lengua y Cultura Gallega, cuyo currículo determina cada centro según la Orden EDU/418/2023; esta referencia no equivale a un JSON curricular cerrado.",
   "curriculos": [
     {
@@ -1810,7 +1810,7 @@
     {
       "etapa": "cfgb",
       "nombre": "Comunicación y Ciencias Sociales",
-      "estado": "localizado",
+      "estado": "revisado",
       "cursos": [
         1,
         2
@@ -1822,12 +1822,13 @@
           "paginaInicio": 12,
           "paginaFin": 31
         }
-      ]
+      ],
+      "jsonPath": "data/es-cl/cfgb/materias/comunicacion-y-ciencias-sociales.json"
     },
     {
       "etapa": "cfgb",
       "nombre": "Ciencias Aplicadas",
-      "estado": "localizado",
+      "estado": "revisado",
       "cursos": [
         1,
         2
@@ -1840,7 +1841,8 @@
           "paginaFin": 52
         }
       ],
-      "notas": "Incluye el bloque formativo Formación Física, integrado en el ámbito según el artículo 2.1.b, con competencias específicas y criterios propios. Se preservarán las dos series de competencias y la secuenciación por cursos."
+      "notas": "Incluye Formación física, integrada en el ámbito según el artículo 2.1.b. Conserva la numeración oficial continua: competencias 1 a 8 del componente científico y 9 y 10 de Formación física. Los dos cursos incluyen los bloques físicos L, M y N, sin crear un tercer ámbito.",
+      "jsonPath": "data/es-cl/cfgb/materias/ciencias-aplicadas.json"
     },
     {
       "etapa": "eso",

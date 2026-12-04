@@ -13,7 +13,7 @@ Cada comunidad autónoma mantiene su propio archivo para que la revisión pueda 
 | Canarias | [Consultar incidencias](incidencias/es-cn.md) | 21 | 0 |
 | Cantabria | [Consultar incidencias](incidencias/es-cb.md) | 109 | 0 |
 | Castilla-La Mancha | [Consultar incidencias](incidencias/es-cm.md) | 65 | 0 |
-| Castilla y León | [Consultar incidencias](incidencias/es-cl.md) | 228 | 0 |
+| Castilla y León | [Consultar incidencias](incidencias/es-cl.md) | 250 | 0 |
 
 ## Convenciones generales
 

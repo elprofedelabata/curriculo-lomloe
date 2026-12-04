@@ -12,7 +12,7 @@ check(catalog.territorios.length === 17, `Se esperaban 17 territorios y hay ${ca
 check(catalog.progreso.length === 17, `Se esperaban 17 comunidades y hay ${catalog.progreso.length}.`);
 check(catalog.etapas.length === 40, `Se esperaban 40 etapas territoriales y hay ${catalog.etapas.length}.`);
 const castillaYLeonStages = catalog.etapas.filter((item) => item.territorio === "es-cl");
-check(castillaYLeonStages.length === 5 && castillaYLeonStages.every((item) => item.fuentes > 0 && (item.codigo === "infantil" ? item.estado === "completo" && item.materias === 3 : item.codigo === "primaria" ? item.estado === "completo" && item.materias === 10 : item.codigo === "eso" ? item.estado === "completo" && item.materias === 39 && item.optativasAbiertas === 1 : item.codigo === "bachillerato" ? item.estado === "completo" && item.materias === 48 : item.estado === "fuentes" && item.materias === 0)), "Castilla y León debe conservar Infantil, Primaria, ESO y los 48 capítulos de Bachillerato revisados, junto con las fuentes de CFGB.");
+check(castillaYLeonStages.length === 5 && castillaYLeonStages.every((item) => item.fuentes > 0 && item.estado === "completo" && (item.codigo === "infantil" ? item.materias === 3 : item.codigo === "primaria" ? item.materias === 10 : item.codigo === "eso" ? item.materias === 39 && item.optativasAbiertas === 1 : item.codigo === "bachillerato" ? item.materias === 48 : item.materias === 2)), "Castilla y León debe mostrar sus cinco etapas completas, con los 102 currículos revisados y la ficha de Lengua y Cultura Gallega separada.");
 check(catalog.documentosNormativos.filter((item) => item.territorio === "es-cl").length === 9, "Faltan fuentes oficiales de Castilla y León en el catálogo.");
 const castillaYLeonInfant = catalog.materias.filter((item) => item.territorio === "es-cl" && item.etapa === "infantil");
 check(castillaYLeonInfant.length === 3 && castillaYLeonInfant.every((item) => item.schemaVersion === "0.10.0" && item.revision.estado === "revisado" && item.revision.fuenteComprobada && item.ciclos.map(({ ciclo }) => ciclo).join(",") === "1,2"), "Infantil de Castilla y León debe conservar sus tres áreas cotejadas y revisadas en formato 0.10.0.");
@@ -42,6 +42,14 @@ check(castillaYLeonHighSchool.length === 48 && castillaYLeonHighSchool.every((it
 check(Object.entries({ competencias: 292, desarrollos: 63, criterios: 1109, saberes: 2339 }).every(([key, count]) => castillaYLeonHighSchool.reduce((sum, item) => sum + item.estadisticas[key], 0) === count), "Los recuentos completos de Bachillerato de Castilla y León no coinciden con el cotejo.");
 const castillaYLeonHighSchoolIncidents = catalog.incidencias.filter((item) => item.id.startsWith("CL-BACH-"));
 check(castillaYLeonHighSchoolIncidents.length === 110 && castillaYLeonHighSchoolIncidents.every((item) => item.revisada), "Las 110 decisiones de Bachillerato de Castilla y León deben figurar confirmadas.");
+const castillaYLeonBasic = catalog.materias.filter((item) => item.territorio === "es-cl" && item.etapa === "cfgb");
+check(castillaYLeonBasic.length === 2 && castillaYLeonBasic.every((item) => item.schemaVersion === "0.10.0" && item.revision.estado === "revisado" && item.revision.fuenteComprobada && item.fuentes[0]?.id === "es-cl-cfgb-orden-edu-1285-2024"), "Los dos ámbitos de CFGB de Castilla y León deben conservarse extraídos, cotejados y revisados.");
+check(Object.entries({ competencias: 18, desarrollos: 4, criterios: 90, saberes: 219 }).every(([key, count]) => castillaYLeonBasic.reduce((sum, item) => sum + item.estadisticas[key], 0) === count), "Los recuentos de CFGB de Castilla y León no coinciden con el cotejo.");
+check(castillaYLeonBasic.every((item) => item.cursos.map(({ curso, codigoOficial }) => `${curso}:${codigoOficial}`).join(",") === (item.codigo === "CCS" ? "1:3161,2:3162" : "1:3163,2:3164")), "CFGB de Castilla y León debe conservar sus cursos y códigos publicados en el anexo II.");
+const castillaYLeonApplied = JSON.parse(await readFile(resolve(dist, "data/es-cl/cfgb/materias/ciencias-aplicadas.json"), "utf8"));
+check(castillaYLeonApplied.competenciasEspecificas.map((item) => item.codigoOficial).join(",") === "1,2,3,4,5,6,7,8,9,10" && castillaYLeonApplied.competenciasEspecificas.slice(8).every((item) => item.componente?.es === "Formación física") && castillaYLeonApplied.desarrollos.every((item) => item.bloquesSaberes.map((block) => block.codigo).join(",") === "A,B,C,D,E,F,G,H,I,J,K,L,M,N" && item.bloquesSaberes.slice(11).every((block) => block.componente?.es === "Formación física")), "Ciencias Aplicadas debe conservar la numeración oficial continua y los bloques físicos L a N de cada curso.");
+const castillaYLeonBasicIncidents = catalog.incidencias.filter((item) => item.id.startsWith("CL-CFGB-"));
+check(castillaYLeonBasicIncidents.length === 22 && castillaYLeonBasicIncidents.every((item) => item.revisada), "Las 22 decisiones de CFGB de Castilla y León deben figurar confirmadas.");
 const castillaLaManchaStages = catalog.etapas.filter((item) => item.territorio === "es-cm");
 const castillaLaManchaProgress = {
   infantil: ["completo", 3],
@@ -63,8 +71,8 @@ check(cantabriaStages.find((item) => item.codigo === "eso")?.estado === "complet
 check(cantabriaStages.find((item) => item.codigo === "bachillerato")?.estado === "completo" && cantabriaStages.find((item) => item.codigo === "bachillerato")?.materias === 53, "Bachillerato de Cantabria debe mostrar sus 53 documentos revisados.");
 check(cantabriaStages.find((item) => item.codigo === "cfgb")?.estado === "completo" && cantabriaStages.find((item) => item.codigo === "cfgb")?.materias === 2, "CFGB de Cantabria debe mostrar sus dos ámbitos revisados.");
 check(catalog.documentosNormativos.filter((item) => item.territorio === "es-cb").length === 14, "Faltan fuentes oficiales de Cantabria en el catálogo.");
-check(catalog.materias.length === 802, `Se esperaban 802 materias y hay ${catalog.materias.length}.`);
-check(catalog.materias.every((item) => item.revision?.estado === "revisado"), "Los 802 documentos del catálogo deben figurar revisados.");
+check(catalog.materias.length === 804, `Se esperaban 804 materias y hay ${catalog.materias.length}.`);
+check(catalog.materias.every((item) => item.revision?.estado === "revisado"), "Los 804 documentos del catálogo deben figurar revisados.");
 check(catalog.materias.filter((item) => item.etapa === "infantil").length === 24, "El catálogo de Infantil no contiene 24 áreas territoriales.");
 const castillaLaManchaInfant = catalog.materias.filter((item) => item.territorio === "es-cm" && item.etapa === "infantil");
 check(castillaLaManchaInfant.length === 3 && castillaLaManchaInfant.every((item) => item.revision?.estado === "revisado" && item.ciclos.map((cycle) => cycle.ciclo).join(",") === "1,2" && item.fuentes[0]?.id === "es-cm-infantil-decreto-80-2022"), "Infantil de Castilla-La Mancha debe conservar las tres áreas revisadas, ambos ciclos y su fuente.");
@@ -239,7 +247,7 @@ check(
 );
 check(catalog.materias.filter((item) => item.territorio === "es-ar" && item.etapa === "bachillerato").length === 59, "El catálogo de Aragón no contiene sus 59 currículos de Bachillerato.");
 check(catalog.materias.filter((item) => item.territorio === "es-as" && item.etapa === "bachillerato").length === 48, "El catálogo de Asturias no contiene sus 48 currículos desarrollados de Bachillerato.");
-check(catalog.materias.filter((item) => item.etapa === "cfgb").length === 14, "El catálogo de CFGB no contiene 14 ámbitos territoriales.");
+check(catalog.materias.filter((item) => item.etapa === "cfgb").length === 16, "El catálogo de CFGB no contiene 16 ámbitos territoriales.");
 const cantabriaBasic = catalog.materias.filter((item) => item.territorio === "es-cb" && item.etapa === "cfgb");
 check(cantabriaBasic.length === 2 && cantabriaBasic.every((item) => item.revision?.estado === "revisado" && item.schemaVersion === "0.9.0"), "Los dos ámbitos de Cantabria deben estar revisados en el formato 0.9.0.");
 check(cantabriaBasic.reduce((sum, item) => sum + item.estadisticas.competencias, 0) === 29 && cantabriaBasic.reduce((sum, item) => sum + item.estadisticas.desarrollos, 0) === 6 && cantabriaBasic.reduce((sum, item) => sum + item.estadisticas.criterios, 0) === 200 && cantabriaBasic.reduce((sum, item) => sum + item.estadisticas.saberes, 0) === 636, "Los recuentos de las configuraciones de CFGB de Cantabria no coinciden con el cotejo.");
@@ -297,7 +305,7 @@ check(catalog.optativasAbiertas.every((item) => !catalog.materias.some((matter) 
 check(catalog.etapas.find((item) => item.territorio === "es-as" && item.codigo === "bachillerato")?.optativasAbiertas === 3, "La etapa de Bachillerato de Asturias no refleja sus tres optativas abiertas.");
 const asturiasProgress = catalog.progreso.find((item) => item.territorio === "es-as");
 check(asturiasProgress?.etapas.bachillerato.estado === "completo" && asturiasProgress.etapas.bachillerato.etiqueta === "48/48", "Los 48 currículos estructurables de Bachillerato de Asturias deben figurar como completos.");
-check(catalog.incidencias.length === 641 && catalog.incidencias.every((item) => item.revisada), `Se esperaban 641 incidencias confirmadas y ninguna pendiente; hay ${catalog.incidencias.length}.`);
+check(catalog.incidencias.length === 663 && catalog.incidencias.every((item) => item.revisada), `Se esperaban 663 incidencias confirmadas y ninguna pendiente; hay ${catalog.incidencias.length}.`);
 check(catalog.incidencias.every((item) => typeof item.revisada === "boolean"), "Hay incidencias sin estado de revisión válido.");
 check(new Set(catalog.materias.map((item) => item.id)).size === catalog.materias.length, "Hay ID de materia duplicados.");
 check(new Set(catalog.incidencias.map((item) => item.id)).size === catalog.incidencias.length, "Hay ID de incidencia duplicados.");
