@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://curriculo-lomloe.example/schemas/ambitos-por-remision.schema.json",
-  "title": "Ámbitos cuyo currículo se establece por remisión a materias",
+  "title": "Ámbitos de Diversificación por remisión o concreción de centro",
   "type": "object",
   "additionalProperties": false,
   "required": ["$schema", "schemaVersion", "territorio", "etapa", "fuenteId", "criterioRepresentacion", "ambitos"],
@@ -21,8 +21,9 @@
           "id": { "type": "string", "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$" },
           "nombre": { "type": "string", "minLength": 1 },
           "cursos": { "$ref": "#/$defs/cursos" },
-          "estado": { "const": "remision-a-materias" },
-          "materiasBaseRefs": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "minLength": 1 } },
+          "estado": { "enum": ["remision-a-materias", "concrecion-centro"] },
+          "descripcion": { "type": "string", "minLength": 1 },
+          "materiasBaseRefs": { "type": "array", "uniqueItems": true, "items": { "type": "string", "minLength": 1 } },
           "incorporacionesOpcionales": {
             "type": "array",
             "items": {
@@ -43,7 +44,16 @@
               "paginas": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "integer", "minimum": 1 } }
             }
           }
-        }
+        },
+        "if": { "properties": { "estado": { "const": "concrecion-centro" } } },
+        "then": {
+          "required": ["descripcion"],
+          "properties": {
+            "materiasBaseRefs": { "maxItems": 0 },
+            "incorporacionesOpcionales": { "maxItems": 0 }
+          }
+        },
+        "else": { "properties": { "materiasBaseRefs": { "minItems": 1 } } }
       }
     }
   },

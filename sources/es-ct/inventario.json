@@ -2,7 +2,7 @@
   "territorio": "es-ct",
   "fecha": "2026-12-13",
   "estado": "parcial",
-  "criterioAgrupacion": "Inventario parcial de Infantil y Primaria. Las demás etapas tienen fuentes archivadas. Cada eje de Infantil y cada área de Primaria tiene un JSON. Las tres áreas lingüísticas que comparten currículo se enlazan al mismo capítulo. Los localizadores son posiciones del PDF completo, empezando en 1.",
+  "criterioAgrupacion": "Inventario de Infantil, Primaria y ESO. Cada eje, área o materia tiene su JSON, con remisión al capítulo compartido cuando corresponde. Los localizadores son posiciones del PDF completo, empezando en 1.",
   "curriculos": [
     {
       "etapa": "infantil",
@@ -324,6 +324,553 @@
       ],
       "organizacion": "Competencias comunes y criterios y saberes por ciclos.",
       "jsonPath": "data/es-ct/primaria/materias/matematiques.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Aranès i Literatura a l’Aran",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 197,
+          "paginaFin": 214
+        }
+      ],
+      "cursos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/aranes-i-literatura.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Arts Escèniques i Dansa",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 244,
+          "paginaFin": 249
+        }
+      ],
+      "cursos": [
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/arts-esceniques-i-dansa.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Biologia i Geologia",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 250,
+          "paginaFin": 264
+        }
+      ],
+      "cursos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/biologia-i-geologia.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Ciències Socials: Geografia i Història",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 265,
+          "paginaFin": 286
+        }
+      ],
+      "cursos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/ciencies-socials-geografia-i-historia.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Cultura Científica",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-480-2024",
+          "anexo": "1",
+          "paginaInicio": 5,
+          "paginaFin": 17
+        }
+      ],
+      "cursos": [
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/cultura-cientifica.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Cultura Clàssica",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 287,
+          "paginaFin": 293
+        }
+      ],
+      "cursos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/cultura-classica.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Digitalització",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 294,
+          "paginaFin": 301
+        }
+      ],
+      "cursos": [
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/digitalitzacio.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Economia Bàsica",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 302,
+          "paginaFin": 309
+        }
+      ],
+      "cursos": [
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/economia-basica.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Educació en Valors Cívics i Ètics",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-480-2024",
+          "anexo": "2",
+          "paginaInicio": 18,
+          "paginaFin": 28
+        }
+      ],
+      "cursos": [
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/educacio-en-valors-civics-i-etics.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Educació Física",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 319,
+          "paginaFin": 331
+        }
+      ],
+      "cursos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/educacio-fisica.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Educació Plàstica, Visual i Audiovisual",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 332,
+          "paginaFin": 342
+        }
+      ],
+      "cursos": [
+        1,
+        2,
+        3
+      ],
+      "jsonPath": "data/es-ct/eso/materias/educacio-plastica-visual-i-audiovisual.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Emprenedoria (1r a 3r)",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 343,
+          "paginaFin": 349
+        }
+      ],
+      "cursos": [
+        1,
+        2,
+        3
+      ],
+      "jsonPath": "data/es-ct/eso/materias/emprenedoria-1-a-3.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Emprenedoria (4t)",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 350,
+          "paginaFin": 360
+        }
+      ],
+      "cursos": [
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/emprenedoria-4.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Expressió Artística",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 332,
+          "paginaFin": 342
+        }
+      ],
+      "cursos": [
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/expressio-artistica.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Filosofia",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 361,
+          "paginaFin": 368
+        }
+      ],
+      "cursos": [
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/filosofia.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Física i Química",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 369,
+          "paginaFin": 383
+        },
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-480-2024",
+          "anexo": "Artículo 4.c",
+          "paginaInicio": 3,
+          "paginaFin": 3
+        }
+      ],
+      "cursos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/fisica-i-quimica.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Formació i Orientació Personal i Professional",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 384,
+          "paginaFin": 391
+        }
+      ],
+      "cursos": [
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/formacio-i-orientacio-personal-i-professional.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Llatí: Llengua i Cultura",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 392,
+          "paginaFin": 403
+        }
+      ],
+      "cursos": [
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/llati-llengua-i-cultura.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Llengua Castellana i Literatura",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 197,
+          "paginaFin": 214
+        }
+      ],
+      "cursos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/llengua-castellana-i-literatura.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Llengua Catalana i Literatura",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 197,
+          "paginaFin": 214
+        }
+      ],
+      "cursos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/llengua-catalana-i-literatura.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Llengua Estrangera",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 215,
+          "paginaFin": 231
+        }
+      ],
+      "cursos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/llengua-estrangera.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Matemàtiques",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 404,
+          "paginaFin": 421
+        },
+        {
+          "fuenteRef": "es-ct-eso-orientaciones-cuarto-2026",
+          "anexo": "Matemàtiques A i Matemàtiques B",
+          "paginaInicio": 10,
+          "paginaFin": 11
+        }
+      ],
+      "cursos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/matematiques.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Música",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 422,
+          "paginaFin": 429
+        }
+      ],
+      "cursos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/musica.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Robòtica i Programació",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 430,
+          "paginaFin": 434
+        }
+      ],
+      "cursos": [
+        1,
+        2,
+        3
+      ],
+      "jsonPath": "data/es-ct/eso/materias/robotica-i-programacio.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Segona Llengua Estrangera",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 232,
+          "paginaFin": 243
+        }
+      ],
+      "cursos": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/segona-llengua-estrangera.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Tecnologia i Digitalització",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 444,
+          "paginaFin": 452
+        }
+      ],
+      "cursos": [
+        1,
+        2,
+        3
+      ],
+      "jsonPath": "data/es-ct/eso/materias/tecnologia-i-digitalitzacio.json"
+    },
+    {
+      "etapa": "eso",
+      "tipo": "materia",
+      "nombre": "Tecnologia",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "3",
+          "paginaInicio": 435,
+          "paginaFin": 443
+        }
+      ],
+      "cursos": [
+        4
+      ],
+      "jsonPath": "data/es-ct/eso/materias/tecnologia.json"
     }
-  ]
+  ],
+  "ambitosPorRemision": {
+    "etapa": "eso",
+    "cantidad": 3,
+    "jsonPath": "data/es-ct/eso/ambitos-por-remision.json"
+  }
 }

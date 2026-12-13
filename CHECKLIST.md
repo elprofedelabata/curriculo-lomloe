@@ -13,7 +13,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 
 ## Progreso global
 
-- **Currículos terminados en total:** 818.
+- **Currículos terminados en total:** 845.
 - **Extraídos pendientes de revisión:** 0.
 - **Referencias documentadas de Andalucía, Aragón, Asturias e Illes Balears:** 401 (398 currículos con desarrollo cerrado y 3 optativas de desarrollo abierto)
 - **Currículos terminados en esas cuatro comunidades:** 398 de 398
@@ -29,7 +29,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 
 - **Castilla y León:** fuentes oficiales de las cinco etapas archivadas y 103 referencias inventariadas, incluida la ficha de Lengua y Cultura Gallega. Los 102 JSON curriculares de Infantil, Primaria, ESO y Diversificación, Bachillerato y los ámbitos comunes de CFGB están extraídos, cotejados y revisados, con 281 decisiones confirmadas y aplicadas. Las cinco etapas quedan completadas dentro del alcance del proyecto.
 
-- **Cataluña:** fuentes oficiales de las cinco etapas recopiladas en siete PDF del DOGC, incluidas las modificaciones de Educación Básica y Bachillerato y sus publicaciones judiciales. Infantil tiene cuatro ejes extraídos, cotejados y revisados, con 11 competencias, 46 criterios y 196 saberes; las cinco decisiones de normalización están confirmadas y aplicadas. Primaria tiene diez áreas extraídas, cotejadas y revisadas. ESO, Bachillerato y CFGB siguen pendientes de extracción.
+- **Cataluña:** fuentes oficiales de las cinco etapas recopiladas en siete PDF del DOGC, incluidas las modificaciones de Educación Básica y Bachillerato y sus publicaciones judiciales. Infantil tiene cuatro ejes extraídos, cotejados y revisados, con 11 competencias, 46 criterios y 196 saberes; las cinco decisiones de normalización están confirmadas y aplicadas. Primaria tiene diez áreas extraídas, cotejadas y revisadas. ESO tiene 27 currículos revisados y tres fichas de Diversificación. Las nueve decisiones de revisión están confirmadas. Bachillerato y CFGB siguen pendientes de extracción.
 
 ## Andalucía
 
@@ -1297,9 +1297,41 @@ Diez JSON revisados, con 81 competencias, 556 criterios y 1.215 saberes. Las och
 - [x] Educació Física — [JSON revisado](data/es-ct/primaria/materias/educacio-fisica.json)
 - [x] Matemàtiques — [JSON revisado](data/es-ct/primaria/materias/matematiques.json)
 
+### ESO — revisada
+
+Los 27 JSON incorporan el Decreto 480/2024 y las opciones de Matemáticas de cuarto. [Informe](sources/es-ct/REVISION-ESO.md). [Incidencias](incidencias/es-ct.md#eso--incidencias-revisadas).
+
+- [x] Aranès i Literatura a l’Aran — [JSON revisado](data/es-ct/eso/materias/aranes-i-literatura.json)
+- [x] Arts Escèniques i Dansa — [JSON revisado](data/es-ct/eso/materias/arts-esceniques-i-dansa.json)
+- [x] Biologia i Geologia — [JSON revisado](data/es-ct/eso/materias/biologia-i-geologia.json)
+- [x] Ciències Socials: Geografia i Història — [JSON revisado](data/es-ct/eso/materias/ciencies-socials-geografia-i-historia.json)
+- [x] Cultura Científica — [JSON revisado](data/es-ct/eso/materias/cultura-cientifica.json)
+- [x] Cultura Clàssica — [JSON revisado](data/es-ct/eso/materias/cultura-classica.json)
+- [x] Digitalització — [JSON revisado](data/es-ct/eso/materias/digitalitzacio.json)
+- [x] Economia Bàsica — [JSON revisado](data/es-ct/eso/materias/economia-basica.json)
+- [x] Educació en Valors Cívics i Ètics — [JSON revisado](data/es-ct/eso/materias/educacio-en-valors-civics-i-etics.json)
+- [x] Educació Física — [JSON revisado](data/es-ct/eso/materias/educacio-fisica.json)
+- [x] Educació Plàstica, Visual i Audiovisual — [JSON revisado](data/es-ct/eso/materias/educacio-plastica-visual-i-audiovisual.json)
+- [x] Emprenedoria (1r a 3r) — [JSON revisado](data/es-ct/eso/materias/emprenedoria-1-a-3.json)
+- [x] Emprenedoria (4t) — [JSON revisado](data/es-ct/eso/materias/emprenedoria-4.json)
+- [x] Expressió Artística — [JSON revisado](data/es-ct/eso/materias/expressio-artistica.json)
+- [x] Filosofia — [JSON revisado](data/es-ct/eso/materias/filosofia.json)
+- [x] Física i Química — [JSON revisado](data/es-ct/eso/materias/fisica-i-quimica.json)
+- [x] Formació i Orientació Personal i Professional — [JSON revisado](data/es-ct/eso/materias/formacio-i-orientacio-personal-i-professional.json)
+- [x] Llatí: Llengua i Cultura — [JSON revisado](data/es-ct/eso/materias/llati-llengua-i-cultura.json)
+- [x] Llengua Castellana i Literatura — [JSON revisado](data/es-ct/eso/materias/llengua-castellana-i-literatura.json)
+- [x] Llengua Catalana i Literatura — [JSON revisado](data/es-ct/eso/materias/llengua-catalana-i-literatura.json)
+- [x] Llengua Estrangera — [JSON revisado](data/es-ct/eso/materias/llengua-estrangera.json)
+- [x] Matemàtiques — [JSON revisado](data/es-ct/eso/materias/matematiques.json)
+- [x] Música — [JSON revisado](data/es-ct/eso/materias/musica.json)
+- [x] Robòtica i Programació — [JSON revisado](data/es-ct/eso/materias/robotica-i-programacio.json)
+- [x] Segona Llengua Estrangera — [JSON revisado](data/es-ct/eso/materias/segona-llengua-estrangera.json)
+- [x] Tecnologia i Digitalització — [JSON revisado](data/es-ct/eso/materias/tecnologia-i-digitalitzacio.json)
+- [x] Tecnologia — [JSON revisado](data/es-ct/eso/materias/tecnologia.json)
+- [x] Diversificación — [tres fichas informativas](data/es-ct/eso/ambitos-por-remision.json).
+
 ### Próximas etapas
-- [ ] Inventariar y extraer ESO; documentar Diversificación por remisión y comprobar las opciones de Matemáticas de cuarto tras el fallo judicial.
 - [ ] Inventariar y extraer Bachillerato, diferenciando las versiones aplicables en 2026/2027 y 2027/2028.
 - [ ] Extraer los dos ámbitos comunes de CFGB.
 
-Antes de comenzar Educación Básica se volverá a consultar el [proyecto de segunda modificación](https://governobert.gencat.cat/ca/transparencia/normativa-i-informacio-interes-juridic/normativa/normativa-en-tramit/edu/en-tramit/dmod175-2), que a 13 de diciembre de 2026 sigue en tramitación.
+Antes de extraer CFGB se volverá a consultar el [proyecto de segunda modificación](https://governobert.gencat.cat/ca/transparencia/normativa-i-informacio-interes-juridic/normativa/normativa-en-tramit/edu/en-tramit/dmod175-2), que a 13 de diciembre de 2026 sigue en tramitación.

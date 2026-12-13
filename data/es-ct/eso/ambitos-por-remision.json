@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/ambitos-por-remision.schema.json",
+  "schemaVersion": "1.1.0",
+  "territorio": "es-ct",
+  "etapa": "eso",
+  "fuenteId": "es-ct-educacion-basica-decreto-175-2022",
+  "criterioRepresentacion": "El artículo 20 del Decreto 175/2022 organiza el programa de Diversificación en tres ámbitos. Los dos primeros integran aspectos básicos de las materias y el práctico se concreta en actividades. Cada centro establece su programación. El alumnado cursa también Educación Física como materia de la etapa.",
+  "ambitos": [
+    {
+      "id": "es-ct.eso.ambito-por-remision.linguistic-i-social",
+      "nombre": "Àmbit lingüístic i social",
+      "cursos": [3, 4],
+      "estado": "remision-a-materias",
+      "materiasBaseRefs": [
+        "es-ct.eso.llengua-catalana-i-literatura",
+        "es-ct.eso.llengua-castellana-i-literatura",
+        "es-ct.eso.ciencies-socials-geografia-i-historia"
+      ],
+      "incorporacionesOpcionales": [
+        {
+          "materiaRef": "es-ct.eso.llengua-estrangera",
+          "cursos": [3, 4],
+          "condicion": "Se incorpora cuando proceda, según el artículo 20.7.a."
+        }
+      ],
+      "procedencia": { "fuenteRef": "es-ct-educacion-basica-decreto-175-2022", "paginas": [20] }
+    },
+    {
+      "id": "es-ct.eso.ambito-por-remision.cientificotecnologic",
+      "nombre": "Àmbit cientificotecnològic",
+      "cursos": [3, 4],
+      "estado": "remision-a-materias",
+      "descripcion": "El artículo 20.7.b incluye también las optativas de cuarto. Su concreción corresponde a la programación del centro.",
+      "materiasBaseRefs": [
+        "es-ct.eso.matematiques",
+        "es-ct.eso.biologia-i-geologia",
+        "es-ct.eso.fisica-i-quimica",
+        "es-ct.eso.tecnologia-i-digitalitzacio"
+      ],
+      "incorporacionesOpcionales": [],
+      "procedencia": { "fuenteRef": "es-ct-educacion-basica-decreto-175-2022", "paginas": [20] }
+    },
+    {
+      "id": "es-ct.eso.ambito-por-remision.practic",
+      "nombre": "Àmbit pràctic",
+      "cursos": [3, 4],
+      "estado": "concrecion-centro",
+      "descripcion": "El centro organiza actividades estructuradas y funcionales para desarrollar competencias personales y sociales y orientar al alumnado académica y profesionalmente.",
+      "materiasBaseRefs": [],
+      "incorporacionesOpcionales": [],
+      "procedencia": { "fuenteRef": "es-ct-educacion-basica-decreto-175-2022", "paginas": [20] }
+    }
+  ]
+}

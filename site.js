@@ -165,9 +165,13 @@ function renderReferredScopes(catalog, scopes, territoryCode) {
   for (const scope of scopes) {
     const card = create("article", "open-option");
     const heading = create("div", "open-option-heading");
-    heading.append(create("h4", "", scope.nombre), create("span", "open-option-status", "Currículo por remisión"));
-    card.append(heading, create("p", "open-option-courses", scope.cursos.map((course) => courseLabel(scope.etapa, course)).join(" y ")),
-      create("p", "modal-muted", "Materias base: " + scope.materiasBaseRefs.map(matterName).join(" · ")));
+    const status = scope.estado === "concrecion-centro" ? "Concreción de centro" : "Currículo por remisión";
+    heading.append(create("h4", "", scope.nombre), create("span", "open-option-status", status));
+    card.append(heading, create("p", "open-option-courses", scope.cursos.map((course) => courseLabel(scope.etapa, course)).join(" y ")));
+    if (scope.descripcion) card.append(create("p", "modal-muted", scope.descripcion));
+    if (scope.materiasBaseRefs.length) {
+      card.append(create("p", "modal-muted", "Materias base: " + scope.materiasBaseRefs.map(matterName).join(" · ")));
+    }
     for (const option of scope.incorporacionesOpcionales) {
       card.append(create("p", "modal-muted", matterName(option.materiaRef) + ": " + option.condicion));
     }
