@@ -13,7 +13,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 
 ## Progreso global
 
-- **Currículos terminados en total:** 804.
+- **Currículos terminados en total:** 808.
 - **Extraídos pendientes de revisión:** 0.
 - **Referencias documentadas de Andalucía, Aragón, Asturias e Illes Balears:** 401 (398 currículos con desarrollo cerrado y 3 optativas de desarrollo abierto)
 - **Currículos terminados en esas cuatro comunidades:** 398 de 398
@@ -28,6 +28,8 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 - **Castilla-La Mancha:** tres áreas de Infantil, siete de Primaria, 31 currículos de ESO, 50 de Bachillerato y los dos ámbitos comunes de CFGB revisados, con 65 decisiones confirmadas. Las fuentes de las cinco etapas están archivadas.
 
 - **Castilla y León:** fuentes oficiales de las cinco etapas archivadas y 103 referencias inventariadas, incluida la ficha de Lengua y Cultura Gallega. Los 102 JSON curriculares de Infantil, Primaria, ESO y Diversificación, Bachillerato y los ámbitos comunes de CFGB están extraídos, cotejados y revisados, con 281 decisiones confirmadas y aplicadas. Las cinco etapas quedan completadas dentro del alcance del proyecto.
+
+- **Cataluña:** fuentes oficiales de las cinco etapas recopiladas en siete PDF del DOGC, incluidas las modificaciones de Educación Básica y Bachillerato y sus publicaciones judiciales. Infantil tiene cuatro ejes extraídos, cotejados y revisados, con 11 competencias, 46 criterios y 196 saberes; las cinco decisiones de normalización están confirmadas y aplicadas. Las otras etapas siguen pendientes de inventario y extracción.
 
 ## Andalucía
 
@@ -1257,3 +1259,34 @@ Los dos ámbitos están extraídos, cotejados y revisados: 18 competencias, cuat
 
 - [x] Comunicación y Ciencias Sociales — [JSON revisado](data/es-cl/cfgb/materias/comunicacion-y-ciencias-sociales.json) — [PDF, anexo I.A, pp. 12–31](sources/es-cl/normativa/cfgb/2024-11-26-orden-edu-1285-2024-curriculo-grado-basico.pdf#page=12)
 - [x] Ciencias Aplicadas — [JSON revisado](data/es-cl/cfgb/materias/ciencias-aplicadas.json) — [PDF, anexo I.A, pp. 32–52](sources/es-cl/normativa/cfgb/2024-11-26-orden-edu-1285-2024-curriculo-grado-basico.pdf#page=32)
+
+## Cataluña
+
+Las [fuentes oficiales](sources/es-ct/normativa/README.md) están archivadas y vinculadas a las cinco etapas en el [catálogo](sources/es-ct/normativa/catalogo.json). Infantil tiene cuatro ejes inventariados, extraídos, cotejados y revisados en catalán; las cinco decisiones de normalización están confirmadas por el usuario y aplicadas. Las demás etapas aún no se han extraído.
+
+### Preparación de fuentes
+
+- [x] Infantil — Decreto 21/2023, con los dos ciclos y los cuatro ejes de desarrollo y aprendizaje.
+- [x] Primaria — Decreto 175/2022, anexo 2, y modificación de 2024.
+- [x] ESO — Decreto 175/2022, anexo 3, modificación de 2024 y publicación judicial de 2025.
+- [x] Diversificación — artículo 20 del Decreto 175/2022, con remisión a las materias integradas y a la programación específica de centro.
+- [x] Bachillerato — Decreto 171/2022, fallo publicado en 2025 y modificación de 2026, con su calendario de implantación.
+- [x] CFGB — dos ámbitos comunes del anexo 6 del Decreto 175/2022 y modificación organizativa de 2024.
+
+### Infantil — revisado
+
+El [informe de cotejo](sources/es-ct/REVISION-INFANTIL.md) documenta 11 competencias, 46 criterios de final de etapa y 196 saberes. Las [cinco decisiones](incidencias/es-ct.md) están confirmadas y aplicadas. Los criterios se publican una sola vez y el primer ciclo se conserva como orientativo.
+
+- [x] Eix 1. Un infant que creix amb autonomia i confiança — [JSON revisado](data/es-ct/infantil/materias/eix-1-autonomia-i-confianca.json)
+- [x] Eix 2. Un infant que es comunica amb diferents llenguatges — [JSON revisado](data/es-ct/infantil/materias/eix-2-comunicacio-i-llenguatges.json)
+- [x] Eix 3. Un infant que descobreix l'entorn amb curiositat — [JSON revisado](data/es-ct/infantil/materias/eix-3-descoberta-de-lentorn.json)
+- [x] Eix 4. Un infant que forma part de la diversitat del món que l'envolta — [JSON revisado](data/es-ct/infantil/materias/eix-4-diversitat-del-mon.json)
+
+### Próximas etapas
+
+- [ ] Inventariar y extraer Primaria.
+- [ ] Inventariar y extraer ESO; documentar Diversificación por remisión y comprobar las opciones de Matemáticas de cuarto tras el fallo judicial.
+- [ ] Inventariar y extraer Bachillerato, diferenciando las versiones aplicables en 2026/2027 y 2027/2028.
+- [ ] Extraer los dos ámbitos comunes de CFGB.
+
+Antes de comenzar Educación Básica se volverá a consultar el [proyecto de segunda modificación](https://governobert.gencat.cat/ca/transparencia/normativa-i-informacio-interes-juridic/normativa/normativa-en-tramit/edu/en-tramit/dmod175-2), que a 13 de diciembre de 2026 sigue en tramitación.

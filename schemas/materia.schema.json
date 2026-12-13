@@ -45,6 +45,12 @@
     },
     "revision": { "$ref": "#/$defs/revision" }
   },
+  "allOf": [
+    {
+      "if": { "properties": { "desarrollos": { "contains": { "properties": { "criteriosEvaluacion": { "maxItems": 0 } } } } } },
+      "then": { "properties": { "desarrollos": { "contains": { "required": ["ambito"], "properties": { "ambito": { "const": "final-etapa" }, "criteriosEvaluacion": { "minItems": 1 } } } } } }
+    }
+  ],
   "$defs": {
     "concrecionCurricular": {
       "type": "object",
@@ -231,6 +237,8 @@
       "additionalProperties": false,
       "required": ["criteriosEvaluacion", "bloquesSaberes"],
       "properties": {
+        "ambito": { "const": "final-etapa", "description": "Criterios publicados para el final de la etapa, separados de los saberes secuenciados por ciclos." },
+        "orientativo": { "type": "boolean", "description": "Carácter orientativo del currículo del ciclo cuando la norma lo establece expresamente." },
         "curso": { "type": "integer", "minimum": 1, "maximum": 6 },
         "ciclo": { "type": "integer", "minimum": 1, "maximum": 3 },
         "cursoEnCiclo": {
@@ -251,7 +259,7 @@
         },
         "criteriosEvaluacion": {
           "type": "array",
-          "minItems": 1,
+          "description": "Puede quedar vacío en un ciclo cuando los criterios se publican en un desarrollo separado de final de etapa.",
           "items": { "$ref": "#/$defs/criterioEvaluacion" }
         },
         "bloquesCompetenciales": {
@@ -262,16 +270,23 @@
         },
         "bloquesSaberes": {
           "type": "array",
-          "minItems": 1,
+          "description": "Puede quedar vacío en el desarrollo de criterios de final de etapa, cuando los saberes se publican por ciclos.",
           "items": { "$ref": "#/$defs/bloqueSaberes" }
         }
       },
       "allOf": [
-        { "if": { "required": ["cursoEnCiclo"] }, "then": { "required": ["ciclo"] } }
+        { "if": { "required": ["cursoEnCiclo"] }, "then": { "required": ["ciclo"] } },
+        { "if": { "required": ["orientativo"] }, "then": { "required": ["ciclo"] } },
+        {
+          "if": { "required": ["ambito"] },
+          "then": { "properties": { "criteriosEvaluacion": { "minItems": 1 }, "bloquesSaberes": { "maxItems": 0 } }, "not": { "anyOf": [{ "required": ["curso"] }, { "required": ["ciclo"] }, { "required": ["variante"] }] } },
+          "else": { "properties": { "bloquesSaberes": { "minItems": 1 } } }
+        }
       ],
       "oneOf": [
         { "required": ["curso"], "not": { "required": ["ciclo"] } },
-        { "required": ["ciclo"], "not": { "required": ["curso"] } }
+        { "required": ["ciclo"], "not": { "required": ["curso"] } },
+        { "required": ["ambito"], "not": { "anyOf": [{ "required": ["curso"] }, { "required": ["ciclo"] }] } }
       ]
     },
     "bloqueCompetencial": {
@@ -306,8 +321,8 @@
         "procedencia"
       ],
       "properties": {
-        "id": { "type": "string", "pattern": "^cri-[0-9]+(?:-[a-z0-9]+)?-[0-9]+-[0-9]+(?:-[a-z])?$" },
-        "codigoOficial": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+(?:\\.[a-z])?$" },
+        "id": { "type": "string", "pattern": "^cri-(?:etapa|[0-9]+)(?:-[a-z0-9]+)?-[0-9]+-[0-9]+(?:-[a-z])?$" },
+        "codigoOficial": { "type": ["string", "null"], "pattern": "^[0-9]+\\.[0-9]+(?:\\.[a-z])?$", "description": "Numeración publicada por la fuente; null cuando el criterio se publica como viñeta sin número." },
         "competenciaEspecificaRef": { "type": "string", "pattern": "^ce-[0-9]+$" },
         "texto": { "$ref": "#/$defs/textoLocalizado" },
         "descriptoresOperativosRefs": {
@@ -333,6 +348,7 @@
       "additionalProperties": false,
       "required": ["codigo", "nombre"],
       "properties": {
+        "competenciaEspecificaRef": { "type": "string", "pattern": "^ce-[0-9]+$", "description": "Competencia bajo la que se publica expresamente este bloque; no atribuye vínculos individuales entre criterios y saberes." },
         "componente": {"$ref": "#/$defs/textoLocalizado", "description": "Componente del ámbito al que pertenece este elemento; permite conservar la numeración oficial repetida entre componentes."},
         "codigo": { "type": "string", "pattern": "^[A-ZÑ]+$" },
         "nombre": { "$ref": "#/$defs/textoLocalizado" },
