@@ -47,7 +47,10 @@
   },
   "allOf": [
     {
-      "if": { "properties": { "desarrollos": { "contains": { "properties": { "criteriosEvaluacion": { "maxItems": 0 } } } } } },
+      "if": { "properties": { "desarrollos": { "contains": {
+        "properties": { "criteriosEvaluacion": { "maxItems": 0 } },
+        "not": { "required": ["concrecionDocente"] }
+      } } } },
       "then": { "properties": { "desarrollos": { "contains": { "required": ["ambito"], "properties": { "ambito": { "const": "final-etapa" }, "criteriosEvaluacion": { "minItems": 1 } } } } } }
     }
   ],
@@ -142,8 +145,9 @@
       "properties": {
         "entradaEnVigor": { "type": ["string", "null"], "format": "date" },
         "aplicableDesdeCurso": { "type": ["string", "null"], "pattern": "^[0-9]{4}/[0-9]{4}$" },
+        "aplicableHastaCurso": { "type": "string", "pattern": "^[0-9]{4}/[0-9]{4}$", "description": "Último curso académico de aplicación, incluido." },
         "hasta": { "type": ["string", "null"], "format": "date" },
-        "estado": { "type": "string", "enum": ["vigente", "derogada", "parcialmente_derogada"] }
+        "estado": { "type": "string", "enum": ["vigente", "derogada", "parcialmente_derogada", "programada"] }
       }
     },
     "fuente": {
@@ -240,6 +244,19 @@
         "ambito": { "const": "final-etapa", "description": "Criterios publicados para el final de la etapa, separados de los saberes secuenciados por ciclos." },
         "orientativo": { "type": "boolean", "description": "Carácter orientativo del currículo del ciclo cuando la norma lo establece expresamente." },
         "curso": { "type": "integer", "minimum": 1, "maximum": 6 },
+        "concrecionDocente": {
+          "$ref": "#/$defs/textoLocalizado",
+          "description": "La fuente publica competencias, pero encomienda a la programación docente la concreción de criterios y saberes."
+        },
+        "introduccionSaberes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["parrafos", "procedencia"],
+          "properties": {
+            "parrafos": { "$ref": "#/$defs/parrafosLocalizados" },
+            "procedencia": { "$ref": "#/$defs/procedencia" }
+          }
+        },
         "ciclo": { "type": "integer", "minimum": 1, "maximum": 3 },
         "cursoEnCiclo": {
           "type": "integer", "minimum": 1, "maximum": 3,
@@ -275,12 +292,22 @@
         }
       },
       "allOf": [
+        {
+          "if": { "required": ["concrecionDocente"] },
+          "then": {
+            "required": ["curso"],
+            "properties": { "criteriosEvaluacion": { "maxItems": 0 }, "bloquesSaberes": { "maxItems": 0 } }
+          }
+        },
         { "if": { "required": ["cursoEnCiclo"] }, "then": { "required": ["ciclo"] } },
         { "if": { "required": ["orientativo"] }, "then": { "required": ["ciclo"] } },
         {
           "if": { "required": ["ambito"] },
           "then": { "properties": { "criteriosEvaluacion": { "minItems": 1 }, "bloquesSaberes": { "maxItems": 0 } }, "not": { "anyOf": [{ "required": ["curso"] }, { "required": ["ciclo"] }, { "required": ["variante"] }] } },
-          "else": { "properties": { "bloquesSaberes": { "minItems": 1 } } }
+          "else": {
+            "if": { "not": { "required": ["concrecionDocente"] } },
+            "then": { "properties": { "bloquesSaberes": { "minItems": 1 } } }
+          }
         }
       ],
       "oneOf": [

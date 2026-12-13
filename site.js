@@ -120,6 +120,7 @@ function renderStage(catalog, territoryCode, stageCode, matterSlug) {
   if (!matters.length) list.append(create("p", "modal-message", "Todavía no hay currículos publicados."));
   currentView = { matterSlug };
   const sections = [section];
+  if (stage?.implantacion) sections.push(renderStageTransition(stage.implantacion));
   if (openOptions.length) sections.push(renderOpenOptions(openOptions, territoryCode));
   if (referredScopes.length) sections.push(renderReferredScopes(catalog, referredScopes, territoryCode));
   sections.push(renderDocuments(documents, territoryCode), renderIncidentsNote(incidents, territoryCode));
@@ -138,6 +139,7 @@ function renderOpenOptions(options, territoryCode) {
   const section = create("section", "modal-section open-options");
   section.append(create("h3", "", "Optativas de desarrollo abierto"));
   section.append(create("p", "modal-muted", options[0].criterioRepresentacion));
+  if (options[0].procedencia) section.append(makeJsonAction("Optativas en JSON", options[0].fichaPath));
   const list = create("div", "open-option-list");
   for (const option of options) {
     const card = create("article", "open-option");
@@ -155,6 +157,25 @@ function renderOpenOptions(options, territoryCode) {
   }
   section.append(list);
   return section;
+}
+
+function renderStageTransition(transition) {
+  const section = create("section", "modal-section");
+  section.append(create("h3", "", "Versiones desde " + transition.aplicableDesdeCurso));
+  const links = create("div", "document-links");
+  for (const version of transition.versiones) {
+    links.append(makeJsonAction(version.nombre, version.jsonPath));
+  }
+  links.append(makeJsonAction("Calendario de implantación", transition.fichaPath));
+  section.append(links);
+  return section;
+}
+
+function makeJsonAction(label, path) {
+  const link = makeLink(label, "./" + path);
+  link.className = "modal-action-link";
+  link.prepend(createJsonIcon());
+  return link;
 }
 
 function renderReferredScopes(catalog, scopes, territoryCode) {

@@ -14,12 +14,12 @@ check(catalog.etapas.length === 45, `Se esperaban 45 etapas territoriales y hay 
 const cataloniaStages = catalog.etapas.filter((item) => item.territorio === "es-ct");
 const cataloniaProgress = {
   infantil: ["completo", 4], primaria: ["completo", 10],
-  eso: ["completo", 27], bachillerato: ["fuentes", 0], cfgb: ["fuentes", 0],
+  eso: ["completo", 27], bachillerato: ["completo", 62], cfgb: ["fuentes", 0],
 };
 check(cataloniaStages.length === 5 && cataloniaStages.every((item) => {
   const [status, count] = cataloniaProgress[item.codigo] ?? [];
   return item.fuentes > 0 && item.estado === status && item.materias === count;
-}), "Cataluña debe mostrar Infantil, Primaria y ESO revisados y las fuentes de Bachillerato y CFGB.");
+}), "Cataluña debe mostrar Infantil, Primaria, ESO y Bachillerato revisados y las fuentes de CFGB.");
 const cataloniaInfant = catalog.materias.filter((item) => item.territorio === "es-ct" && item.etapa === "infantil");
 check(cataloniaInfant.length === 4 && cataloniaInfant.every((item) => item.schemaVersion === "0.11.0" && item.revision.estado === "revisado" && item.revision.fuenteComprobada && item.ciclos.map(({ ciclo }) => ciclo).join(",") === "1,2"), "Infantil de Cataluña debe conservar sus cuatro ejes cotejados y revisados.");
 check(Object.entries({ competencias: 11, criterios: 46, saberes: 196, desarrollos: 12 }).every(([key, total]) => cataloniaInfant.reduce((sum, item) => sum + item.estadisticas[key], 0) === total), "Los recuentos de Infantil de Cataluña deben coincidir con el cotejo, sin duplicar criterios de final de etapa.");
@@ -37,7 +37,15 @@ const cataloniaEsoIncidents = catalog.incidencias.filter((item) => item.id.start
 check(cataloniaEsoIncidents.length === 9 && cataloniaEsoIncidents.every((item) => item.revisada), "Las nueve decisiones de ESO de Cataluña deben figurar confirmadas.");
 const cataloniaScopes = catalog.ambitosPorRemision.filter((item) => item.territorio === "es-ct" && item.etapa === "eso");
 check(cataloniaScopes.length === 3 && cataloniaScopes.filter((item) => item.estado === "remision-a-materias").length === 2 && cataloniaScopes.some((item) => item.estado === "concrecion-centro" && item.descripcion && item.materiasBaseRefs.length === 0), "Diversificación de Cataluña debe incluir dos remisiones a materias y una concreción de centro.");
-check(catalog.documentosNormativos.filter((item) => item.territorio === "es-ct").length === 8, "Deben figurar los siete PDF del DOGC y la orientación de cuarto de ESO del Departament.");
+const cataloniaBach = catalog.materias.filter((item) => item.territorio === "es-ct" && item.etapa === "bachillerato");
+check(cataloniaBach.length === 62 && cataloniaBach.every((item) => item.revision.estado === "revisado" && item.revision.fuenteComprobada && item.vigencia.estado === "vigente"), "El catálogo de Bachillerato de Cataluña debe incluir los 62 documentos aplicables en 2026/2027.");
+check(Object.entries({ competencias: 377, criterios: 1167, saberes: 1907, desarrollos: 76 }).every(([key, total]) => cataloniaBach.reduce((sum, item) => sum + item.estadisticas[key], 0) === total), "Los recuentos de Bachillerato de Cataluña deben coincidir con el cotejo.");
+check(cataloniaBach.filter((item) => !item.estadisticas.criterios && !item.estadisticas.saberes).length === 9, "Las nueve optativas anuales con concreción docente deben conservar las competencias publicadas.");
+const cataloniaBachIncidents = catalog.incidencias.filter((item) => item.id.startsWith("CT-BACH-"));
+check(cataloniaBachIncidents.length === 9 && cataloniaBachIncidents.every((item) => item.revisada), "Las decisiones de Bachillerato de Cataluña deben figurar revisadas.");
+const cataloniaBachStage = cataloniaStages.find((item) => item.codigo === "bachillerato");
+check(cataloniaBachStage?.optativasAbiertas === 15 && cataloniaBachStage?.implantacion?.aplicableDesdeCurso === "2027/2028" && cataloniaBachStage.implantacion.versiones.length === 7, "Bachillerato de Cataluña debe mostrar las 15 optativas trimestrales y las siete sustituciones aprobadas para 2027/2028.");
+check(catalog.documentosNormativos.filter((item) => item.territorio === "es-ct").length === 9, "Deben figurar los siete PDF del DOGC y las dos orientaciones del Departament.");
 const castillaYLeonStages = catalog.etapas.filter((item) => item.territorio === "es-cl");
 check(castillaYLeonStages.length === 5 && castillaYLeonStages.every((item) => item.fuentes > 0 && item.estado === "completo" && (item.codigo === "infantil" ? item.materias === 3 : item.codigo === "primaria" ? item.materias === 10 : item.codigo === "eso" ? item.materias === 39 && item.optativasAbiertas === 1 : item.codigo === "bachillerato" ? item.materias === 48 : item.materias === 2)), "Castilla y León debe mostrar sus cinco etapas completas, con los 102 currículos revisados y la ficha de Lengua y Cultura Gallega separada.");
 check(catalog.documentosNormativos.filter((item) => item.territorio === "es-cl").length === 9, "Faltan fuentes oficiales de Castilla y León en el catálogo.");
@@ -98,8 +106,8 @@ check(cantabriaStages.find((item) => item.codigo === "eso")?.estado === "complet
 check(cantabriaStages.find((item) => item.codigo === "bachillerato")?.estado === "completo" && cantabriaStages.find((item) => item.codigo === "bachillerato")?.materias === 53, "Bachillerato de Cantabria debe mostrar sus 53 documentos revisados.");
 check(cantabriaStages.find((item) => item.codigo === "cfgb")?.estado === "completo" && cantabriaStages.find((item) => item.codigo === "cfgb")?.materias === 2, "CFGB de Cantabria debe mostrar sus dos ámbitos revisados.");
 check(catalog.documentosNormativos.filter((item) => item.territorio === "es-cb").length === 14, "Faltan fuentes oficiales de Cantabria en el catálogo.");
-check(catalog.materias.length === 845, `Se esperaban 845 materias y hay ${catalog.materias.length}.`);
-check(catalog.materias.every((item) => item.revision?.estado === "revisado"), "Los 845 currículos del catálogo deben figurar revisados.");
+check(catalog.materias.length === 907, `Se esperaban 907 materias y hay ${catalog.materias.length}.`);
+check(catalog.materias.every((item) => item.revision?.estado === "revisado"), "Los 907 currículos del catálogo deben figurar revisados.");
 check(catalog.materias.filter((item) => item.etapa === "infantil").length === 28, "El catálogo de Infantil debe contener 24 áreas y los cuatro ejes de Cataluña.");
 const castillaLaManchaInfant = catalog.materias.filter((item) => item.territorio === "es-cm" && item.etapa === "infantil");
 check(castillaLaManchaInfant.length === 3 && castillaLaManchaInfant.every((item) => item.revision?.estado === "revisado" && item.ciclos.map((cycle) => cycle.ciclo).join(",") === "1,2" && item.fuentes[0]?.id === "es-cm-infantil-decreto-80-2022"), "Infantil de Castilla-La Mancha debe conservar las tres áreas revisadas, ambos ciclos y su fuente.");
@@ -232,7 +240,7 @@ check(catalog.materias.filter((item) => item.etapa === "eso").length === 282, "E
 check(catalog.materias.filter((item) => item.territorio === "es-cn" && item.etapa === "eso" && item.revision?.estado === "revisado").length === 27, "El catálogo de Canarias no contiene sus 23 materias, 3 ámbitos de ESO y concreción del silbo revisados.");
 check(catalog.materias.filter((item) => item.territorio === "es-ib" && item.etapa === "eso" && item.revision?.estado === "revisado").length === 27, "El catálogo de Illes Balears no contiene sus 27 materias de ESO revisadas.");
 check(catalog.materias.filter((item) => item.territorio === "es-ar" && item.etapa === "eso").length === 38, "El catálogo de Aragón no contiene sus 38 currículos de ESO.");
-check(catalog.materias.filter((item) => item.etapa === "bachillerato").length === 436, "El catálogo de Bachillerato no contiene 436 materias territoriales.");
+check(catalog.materias.filter((item) => item.etapa === "bachillerato").length === 498, "El catálogo de Bachillerato no contiene 498 materias territoriales.");
 check(catalog.materias.filter((item) => item.territorio === "es-cn" && item.etapa === "bachillerato" && item.revision?.estado === "revisado").length === 67, "El catálogo de Canarias no contiene sus 67 materias de Bachillerato revisadas.");
 check(catalog.materias.filter((item) => item.territorio === "es-ib" && item.etapa === "bachillerato" && item.revision?.estado === "revisado").length === 53, "El catálogo de Illes Balears no contiene sus 53 materias de Bachillerato revisadas.");
 const activitatFisica = JSON.parse(await readFile(resolve(dist, "data/es-ib/bachillerato/materias/activitat-fisica-oci-i-salut.json"), "utf8"));
@@ -323,7 +331,7 @@ const balearSocial = JSON.parse(await readFile(resolve(dist, "data/es-ib/cfgb/ma
 check(balearSocial.competenciasEspecificas[7].descriptoresOperativosRefs.includes("CCL5") && balearSocial.competenciasEspecificas[3].descriptoresOperativosRefs.includes("CCL3") && !balearSocial.competenciasEspecificas[3].descriptoresOperativosRefs.includes("CL3"), "Las dos incidencias de descriptores de CFGB no se reflejan como se documentó.");
 check(catalog.incidencias.filter((item) => item.territorio === "es-ib" && item.etapa === "cfgb").length === 2, "Faltan las dos incidencias de CFGB de Illes Balears.");
 check(catalog.materias.filter((item) => item.territorio === "es-as" && item.revision?.estado === "revisado").length === 87, "Los 87 JSON publicados de Asturias deben constar como revisados.");
-check(catalog.optativasAbiertas.length === 4, "Faltan las cuatro fichas informativas de optativas abiertas.");
+check(catalog.optativasAbiertas.length === 19, "El catálogo debe contener 19 fichas informativas de optativas abiertas.");
 const asturiasOpenOptions = catalog.optativasAbiertas.filter((item) => item.territorio === "es-as");
 check(asturiasOpenOptions.length === 3 && asturiasOpenOptions.every((item) => item.etapa === "bachillerato" && item.estado === "concrecion-docente" && item.fuente.id === "es-as-bachillerato-decreto-60-2022"), "Las tres optativas abiertas de Asturias deben conservar su clasificación y su fuente.");
 const castillaYLeonOpenOptions = catalog.optativasAbiertas.filter((item) => item.territorio === "es-cl");
@@ -333,7 +341,7 @@ check(catalog.optativasAbiertas.every((item) => !catalog.materias.some((matter) 
 check(catalog.etapas.find((item) => item.territorio === "es-as" && item.codigo === "bachillerato")?.optativasAbiertas === 3, "La etapa de Bachillerato de Asturias no refleja sus tres optativas abiertas.");
 const asturiasProgress = catalog.progreso.find((item) => item.territorio === "es-as");
 check(asturiasProgress?.etapas.bachillerato.estado === "completo" && asturiasProgress.etapas.bachillerato.etiqueta === "48/48", "Los 48 currículos estructurables de Bachillerato de Asturias deben figurar como completos.");
-check(catalog.incidencias.length === 716 && catalog.incidencias.every((item) => item.revisada), "Las 716 incidencias del catálogo deben figurar confirmadas.");
+check(catalog.incidencias.length === 725 && catalog.incidencias.every((item) => item.revisada), "Las 725 incidencias del catálogo deben figurar revisadas.");
 check(catalog.incidencias.every((item) => typeof item.revisada === "boolean"), "Hay incidencias sin estado de revisión válido.");
 check(new Set(catalog.materias.map((item) => item.id)).size === catalog.materias.length, "Hay ID de materia duplicados.");
 check(new Set(catalog.incidencias.map((item) => item.id)).size === catalog.incidencias.length, "Hay ID de incidencia duplicados.");
@@ -441,6 +449,18 @@ for (const stage of catalog.etapas) {
     `Ruta de aplicación incorrecta para ${stage.territorio}.${stage.codigo}.`,
   );
   check(!("pagePath" in stage), `La etapa ${stage.codigo} conserva una ruta multipágina obsoleta.`);
+  if (stage.implantacion) {
+    await exists(stage.implantacion.fichaPath);
+    for (const version of stage.implantacion.versiones) {
+      const current = catalog.materias.find((matter) => matter.id === version.materiaActualRef);
+      check(current?.vigencia.aplicableHastaCurso === "2026/2027", "Falta la versión aplicable en 2026/2027 de " + version.nombre);
+      await exists(version.jsonPath);
+      const future = JSON.parse(await readFile(resolve(dist, version.jsonPath), "utf8"));
+      check(future.vigencia.estado === "programada" && future.vigencia.aplicableDesdeCurso === stage.implantacion.aplicableDesdeCurso &&
+        future.territorio === stage.territorio && future.etapa === stage.codigo && future.desarrollos.every((item) => item.curso === 2),
+      "Versión de segundo sin calendario o etapa compatibles: " + version.nombre);
+    }
+  }
 }
 
 for (const matter of catalog.materias) {

@@ -1,0 +1,790 @@
+{
+  "$schema": "../../../../schemas/materia.schema.json",
+  "schemaVersion": "0.12.0",
+  "id": "es-ct.bachillerato.ampliacio-de-biologia",
+  "territorio": "es-ct",
+  "etapa": "bachillerato",
+  "materia": {
+    "codigo": "ABIO",
+    "nombre": {
+      "ca": "Ampliació de Biologia"
+    },
+    "cursos": [
+      {
+        "curso": 1,
+        "caracter": "optativa"
+      }
+    ]
+  },
+  "vigencia": {
+    "entradaEnVigor": "2026-07-29",
+    "hasta": null,
+    "estado": "vigente",
+    "aplicableDesdeCurso": "2026/2027"
+  },
+  "fuentes": [
+    {
+      "id": "es-ct-bachillerato-decreto-103-2026",
+      "tipo": "decreto",
+      "titulo": "Decret 103/2026, de 7 de juliol, de modificació del Decret 171/2022, de 20 de setembre, d'ordenació dels ensenyaments de batxillerat",
+      "publicacion": "Diari Oficial de la Generalitat de Catalunya",
+      "urlOficial": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=2160545&type=01",
+      "urlVerificacion": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1049336",
+      "anexo": "1",
+      "paginasMateria": {
+        "desde": 107,
+        "hasta": 114
+      },
+      "numero": "9704",
+      "cve": "CVE-DOGC-A-26189039-2026",
+      "fechaPublicacion": "2026-07-09"
+    }
+  ],
+  "introduccion": {
+    "ca": [
+      "La matèria optativa Ampliació de Biologia es proposa com a optativa per a primer de batxillerat amb continuïtat directa amb la matèria de modalitat de Biologia, Geologia i Ciències Ambientals, tot reforçant i aprofundint en aspectes clau que han de permetre una millor comprensió dels principis de la biologia. Així, esdevé una oportunitat per a l’alumnat interessat en estudis biosanitaris, ambientals o científics de consolidar coneixements i competències de base que els seran útils tant en l’etapa de batxillerat com en estudis posteriors.",
+      "La biologia, com a disciplina fonamental per entendre els sistemes vius i la seva interacció amb el planeta, té un paper clau en els reptes globals del segle XXI: el canvi climàtic, les crisis sanitàries, la sostenibilitat alimentària, la biotecnologia o la medicina personalitzada. Aquest context exigeix ciutadans amb coneixements científics sòlids, capacitat d’anàlisi crítica i competència per participar activament en la presa de decisions informades.",
+      "El plantejament metodològic de la matèria parteix d’un enfocament aplicat, procedimental i experimental que prioritza l’exploració, la manipulació, el disseny de recerques, l’anàlisi de dades i la resolució de problemes reals. Els sabers es presenten orientats a l’acció i a l’aplicació pràctica dels coneixements, per fomentar la comprensió profunda i significativa, el pensament crític i el compromís amb el coneixement científic com a eina de transformació."
+    ]
+  },
+  "competenciasEspecificas": [
+    {
+      "id": "ce-1",
+      "codigoOficial": "1",
+      "enunciado": {
+        "ca": "Interpretar i transmetre informació i dades procedents de treballs científics, a través de l’argumentació precisa i la utilització de diferents formats, per analitzar conceptes, processos, mètodes, experiments o resultats de les ciències biològiques."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+        "paginas": [
+          107,
+          108
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "La comunicació és un aspecte essencial del progrés científic, atès que els avenços i els descobriments poques vegades són el producte del treball d’individus aïllats, sinó d’equips col·laboratius, sovint de caràcter interdisciplinari. La creació de coneixement només es produeix quan es publiquen els descobriments i se’n permet la revisió i l’ampliació per part de la comunitat científica.",
+          "Aquesta competència es refereix al desenvolupament de les destreses de l’alumnat necessàries per extreure les idees més rellevants d’una informació de caràcter científic (en forma d’articles, diagrames, taules, gràfics, etc.) i comunicar-les de manera senzilla, precisa i fiable, utilitzant formats variats (exposició oral, plataformes virtuals, presentació de diapositives i pòster, entre d’altres), tant de manera analògica com per mitjans digitals.",
+          "Per tant, la comunicació en el context d’aquesta matèria requereix la mobilització no només de destreses lingüístiques, sinó també matemàtiques, digitals, i el raonament lògic.",
+          "Aquesta competència també té la finalitat de potenciar l’argumentació, entesa com un procés de comunicació basat en el raonament i l’evidència, essencial per al desenvolupament social i professional de l’alumnat. L’argumentació en debats, fòrums o altres vies dona l’oportunitat de defensar, de manera lògica i fonamentada, les posicions pròpies, però també de comprendre i assimilar les idees d’altres persones. L’argumentació és una forma de pensament col·lectiu que enriqueix els qui hi participen, i els permet desenvolupar la resiliència davant de reptes, així com la flexibilitat per fer un gir a les pròpies idees davant d’arguments aliens. Així mateix, l’argumentació, realitzada de manera correcta, és un acte de respecte a la diversitat entre individus."
+        ]
+      }
+    },
+    {
+      "id": "ce-2",
+      "codigoOficial": "2",
+      "enunciado": {
+        "ca": "Identificar, seleccionar, organitzar i avaluar críticament informació, contrastant-ne la fiabilitat, per resoldre preguntes plantejades de manera autònoma relacionades amb les ciències biològiques."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+        "paginas": [
+          108
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "Obtenir informació rellevant per resoldre dubtes, adquirir nous coneixements o comprovar la fiabilitat d’afirmacions o notícies és una destresa essencial per als ciutadans del segle XXI.",
+          "Tota investigació científica comença amb una recopilació de les publicacions més rellevants de l’àrea d’estudi. La major part de les fonts d’informació fiables són accessibles a través d’internet, per la qual cosa es promourà, a través d’aquesta competència, l’ús de diferents plataformes digitals de cerca i comunicació. No obstant això, la informació fiable conviu amb rumors, teories de la conspiració i informacions incompletes o pseudocientífiques. Per això, té una importància vital que l’alumnat desenvolupi l’esperit crític i contrasti i avaluï la informació obtinguda.",
+          "L’aprenentatge al llarg de la vida requereix tenir sentit crític per seleccionar les fonts o institucions adequades, garbellar la informació i quedar-se amb la que sigui rellevant d’acord amb el propòsit plantejat. La destresa per fer aquesta selecció té, per tant, una gran importància no només per a l’exercici de professions científiques, sinó també per al desenvolupament de qualsevol tipus de carrera professional, per a la participació democràtica activa i, fins i tot, per al benestar social i emocional de les persones."
+        ]
+      }
+    },
+    {
+      "id": "ce-3",
+      "codigoOficial": "3",
+      "enunciado": {
+        "ca": "Dissenyar i desenvolupar projectes de recerca, seguint els passos de les metodologies científiques, tenint en compte els recursos disponibles de manera realista i buscant vies de col·laboració, per indagar en aspectes relacionats amb les ciències biològiques."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+        "paginas": [
+          109
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "El coneixement científic es construeix a partir d’evidències obtingudes de l’observació objectiva i l’experimentació i la seva finalitat és explicar el funcionament del món que ens envolta i aportar solucions a problemes del nostre temps. Els mètodes científics es basen en la formulació de preguntes sobre l’entorn natural o social, el disseny i l’execució adequats d’estratègies per poder-hi respondre, la interpretació i l’anàlisi dels resultats, l’obtenció de conclusions i la comunicació. Sovint l’execució d’aquestes accions descrites requereix la col·laboració entre organitzacions i individus.",
+          "Plantejar situacions en què l’alumnat tingui l’oportunitat d’aplicar els passos dels diferents mètodes utilitzats en la ciència contribueix a desenvolupar-ne la curiositat, el sentit crític, l’esperit emprenedor i les destreses per al treball col·laboratiu. A més, permet comprendre en profunditat la diferència entre una impressió o opinió i una evidència, per afrontar amb ment oberta i perspicaç diferents informacions i acceptar la incertesa i respondre-hi adequadament.",
+          "En definitiva, l’actitud analítica i el cultiu del dubte raonable que es desenvolupen mitjançant aquesta competència específica, no sols són essencials per al desenvolupament d’una carrera científica, sinó també perquè l’alumnat es formi una opinió pròpia basada en raonaments i evidències que garanteixi la seva integració personal i professional, i la seva participació en la societat democràtica."
+        ]
+      }
+    },
+    {
+      "id": "ce-4",
+      "codigoOficial": "4",
+      "enunciado": {
+        "ca": "Buscar i emprar estratègies en la resolució de problemes i analitzar críticament les solucions i les respostes trobades, aplicant els aprenentatges de manera integrada i les diverses formes de raonament pròpies de la ciència, per donar explicació a fenòmens relacionats amb les ciències biològiques."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+        "paginas": [
+          110
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "La resolució de problemes és una part inherent de la ciència bàsica i aplicada. Les ciències empíriques es construeixen contrastant raonaments (hipòtesis) mitjançant l’experimentació o l’observació. L’avenç científic està limitat, doncs, per la destresa en l’exercici intel·lectual de crear hipòtesis i la capacitat tècnica i humana de provar-les experimentalment. A més, el camí cap als descobriments i avenços poques vegades és directe i sovint es veu obstaculitzat per situacions inesperades i problemes de diferent naturalesa. Per això és imprescindible que, en enfrontar-se a dificultats, les persones dedicades a la ciència mostrin creativitat, destreses per a la cerca de noves estratègies o utilització d’eines variades, disposició a la col·laboració i resiliència per continuar malgrat la manca d’èxit immediat.",
+          "A més, la resolució de problemes i la cerca d’explicacions coherents a diferents fenòmens en altres contextos de la vida quotidiana exigeixen destreses i actituds similars, necessàries per a un desenvolupament personal, professional i social plens. Per aquests motius, la destresa en la resolució de problemes es considera essencial i forma part del currículum d’aquesta matèria, ja que permet a l’alumnat desenvolupar l’anàlisi crítica, col·laborar, afrontar situacions d’incertesa i canvis accelerats, participar activament en la societat i fer front als reptes del segle XXI, com l’escalfament global o les desigualtats socioeconòmiques."
+        ]
+      }
+    },
+    {
+      "id": "ce-5",
+      "codigoOficial": "5",
+      "enunciado": {
+        "ca": "Analitzar els impactes d’activitats humanes sobre el medi ambient i la salut i dissenyar, promoure i executar iniciatives per a la seva conservació i cura, basades en fonaments científics, per promoure i adoptar hàbits de vida sostenibles i saludables."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+        "paginas": [
+          110,
+          111
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "Actualment, la degradació mediambiental porta a la destrucció dels recursos naturals a un ritme molt superior al de la regeneració. Per frenar l’avenç d’aquestes tendències negatives i evitar-ne les conseqüències catastròfiques, calen accions individuals i col·lectives de la ciutadania, els estats i les corporacions. Per això, és imprescindible que es conegui el valor ecològic, científic, social i econòmic del món natural i es comprengui que la degradació mediambiental és sinònim de desigualtat, refugiats climàtics, catàstrofes naturals i altres tipus de crisis humanitàries.",
+          "Per aquests motius, és essencial que l’alumnat desenvolupi aquesta competència específica i així conegui els fonaments que justifiquen la necessitat urgent d’implantar un model de desenvolupament sostenible i lideri iniciatives i projectes innovadors per promoure i adoptar hàbits sostenibles en l’àmbit individual i col·lectiu. Desenvolupar aquesta competència específica també permet a l’alumnat aprofundir en l’estudi de la fisiologia humana i així proposar i adoptar hàbits que contribueixin a mantenir i millorar la salut i la qualitat de vida. Aquest aspecte és particularment important atesa la tendència a l’alça dels hàbits sedentaris i el consum d’aliments hipercalòrics que tenen serioses conseqüències per a la salut dels ciutadans del món desenvolupat.",
+          "És necessari que la societat aconsegueixi una comprensió profunda del funcionament dels sistemes biològics per poder-ne apreciar el valor. L’adopció d’uns hàbits saludables i una actitud responsable vers la conservació dels ecosistemes, la biodiversitat i l’estalvi de recursos, afavoreixen la millora de la salut i el benestar físic i mental de les persones, a escala individual i col·lectiva."
+        ]
+      }
+    }
+  ],
+  "desarrollos": [
+    {
+      "curso": 1,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-1-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "ca": "Analitzar críticament conceptes i processos relacionats amb els sabers de la biologia, seleccionant i interpretant informació en diferents formats (models, gràfics, taules, diagrames, fórmules, esquemes o d’altres)."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              107
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "ca": "Comunicar informacions o opinions raonades relacionades amb els sabers de la biologia transmetent-les de manera clara i rigorosa, utilitzant la terminologia i el format adequats (models, gràfics, taules, informes, diagrames, fórmules, continguts digitals o d’altres) i responent de manera fonamentada a les qüestions que puguin sorgir durant l’exposició."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              107
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-3",
+          "codigoOficial": "1.3",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "ca": "Argumentar sobre aspectes relacionats amb els sabers de la biologia, defensant una posició de manera raonada i amb una actitud oberta, flexible, receptiva, respectuosa davant l’opinió dels altres i basada en els coneixements científics."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              107
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "ca": "Plantejar i resoldre qüestions relacionades amb els sabers de la matèria, localitzant i citant fonts adequades i seleccionant, organitzant i analitzant críticament la informació."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              108
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-2",
+          "codigoOficial": "2.2",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "ca": "Contrastar i justificar la veracitat de la informació relacionada amb els sabers de la matèria, utilitzant fonts fiables i adoptant una actitud crítica i escèptica vers informacions interessades, sense autoria contrastada o sense una base científica, com ara pseudociències, teories de la conspiració, creences infundades, rumors, etc."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              108
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-3",
+          "codigoOficial": "2.3",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "ca": "Argumentar sobre la contribució de la ciència a la societat i la tasca de les persones que s’hi dediquen, reflexionant sobre els biaixos de gènere en les ciències i entenent la investigació com una tasca col·lectiva i interdisciplinària en constant evolució influïda pel context polític i els recursos econòmics."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              108
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "ca": "Plantejar preguntes, fer prediccions i formular hipòtesis que es puguin respondre o contrastar utilitzant mètodes científics i que intentin explicar els fenòmens biològics."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              109
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-2",
+          "codigoOficial": "3.2",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "ca": "Avaluar la fiabilitat de les conclusions d’un treball de recerca propi d’acord amb la interpretació dels resultats obtinguts."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              109
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-3",
+          "codigoOficial": "3.3",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "ca": "Dissenyar l’experimentació, la presa de dades i l’anàlisi de fenòmens biològics, i seleccionar els instruments necessaris, de manera que permetin respondre preguntes investigables concretes i contrastar una hipòtesi plantejada minimitzant els biaixos en la mesura que sigui possible."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              109
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-4",
+          "codigoOficial": "3.4",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "ca": "Realitzar experiments i prendre dades quantitatives i qualitatives sobre fenòmens biològics, seleccionant i utilitzant els instruments, les eines o les tècniques adequats amb correcció i precisió."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              109
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-5",
+          "codigoOficial": "3.5",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "ca": "Interpretar i analitzar resultats obtinguts en el projecte de recerca utilitzant, quan calgui, eines matemàtiques i tecnològiques i reconeixent-ne l’abast i les limitacions per obtenir conclusions raonades i fonamentades o valorar la impossibilitat de fer-ho."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              109
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-6",
+          "codigoOficial": "3.6",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "ca": "Participar en col·laboracions dins i fora del centre educatiu en les diferents fases del projecte científic per treballar amb més eficiència, utilitzant les eines tecnològiques adequades, valorant la importància de la cooperació a la recerca, respectant la diversitat i afavorint la inclusió."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              109
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-1",
+          "codigoOficial": "4.1",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "ca": "Resoldre problemes o donar explicació a processos biològics fent servir recursos variats com ara coneixements, dades i informació, raonament lògic, pensament computacional o recursos digitals."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              110
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-2",
+          "codigoOficial": "4.2",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "ca": "Analitzar críticament la solució a problemes sobre fenòmens biològics i modificar els procediments utilitzats o les conclusions obtingudes si aquesta solució no és viable o davant de noves dades aportades o trobades amb posterioritat."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              110
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-1",
+          "codigoOficial": "5.1",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "ca": "Analitzar les causes i les conseqüències ecològiques, socials i econòmiques dels principals problemes mediambientals des d’una perspectiva individual, local i global, concebent-los com a grans reptes de la humanitat, a partir d’observacions de camp i d’informació en diferents formats, i basant-se en dades científiques i en els sabers de la biologia."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              110
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-2",
+          "codigoOficial": "5.2",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "ca": "Proposar i justificar la necessitat d’adoptar hàbits i portar a terme iniciatives sostenibles i saludables en l’àmbit local i argumentar sobre els efectes positius i la urgència d’adoptar-los basant-se en els sabers de la matèria."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              110
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "ca": "Origen i història de la vida"
+          },
+          "descripcion": {
+            "ca": [
+              "Aquest primer bloc de sabers constitueix la pedra angular per comprendre la biologia en la seva totalitat. En explorar el contrast d’hipòtesis sobre l’origen dels éssers vius i l’anàlisi evolutiva dels grans grups, l’alumnat podrà connectar amb les preguntes més fonamentals sobre la nostra existència i la diversitat de la vida al planeta. A més, en contextualitzar la història i l’epistemologia de la ciència biològica a través de l’anàlisi d’experiments clau com els de Redi, Pasteur, Oparin i Miller-Urey, entre d’altres, es fomenta una comprensió profunda de com s’ha construït el coneixement científic."
+            ]
+          },
+          "saberes": [
+            {
+              "id": "ABIO.1.A.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Contrast d’hipòtesis sobre l’origen dels éssers vius."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  111
+                ]
+              }
+            },
+            {
+              "id": "ABIO.1.A.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Context històric i epistemològic de la recerca sobre l’origen de la vida. Anàlisi dels experiments de Redi, Pasteur i Oparin i dels experiments de Miller-Urey, Oró, Wächtershäuser i Szostak."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  111
+                ]
+              }
+            },
+            {
+              "id": "ABIO.1.A.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Anàlisi evolutiva dels grans grups d’éssers vius."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  111
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "ca": "Naturalesa de la ciència i societat"
+          },
+          "descripcion": {
+            "ca": [
+              "És crucial destacar la tasca científica i la contribució de les persones dedicades a la ciència, subratllant la seva importància social i el paper, sovint invisibilitzat, de la dona en aquest àmbit. L’anàlisi de casos històrics amb biaix de gènere i classe permet desenvolupar una mirada crítica sobre la construcció del coneixement científic i les seves implicacions ètiques i socials.",
+              "Finalment, comprendre l’evolució històrica del saber científic com una labor col·lectiva i interdisciplinària reforça la idea de la ciència com un procés dinàmic i en constant evolució."
+            ]
+          },
+          "saberes": [
+            {
+              "id": "ABIO.1.B.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "La tasca científica i les persones dedicades a la ciència: contribució a les ciències biològiques i importància social. El paper de la dona en la ciència."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  112
+                ]
+              }
+            },
+            {
+              "id": "ABIO.1.B.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Anàlisi de casos històrics amb biaix de gènere, classe i altres casos: Henrietta Lacks, l’experiment Tuskegee, etc."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  112
+                ]
+              }
+            },
+            {
+              "id": "ABIO.1.B.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "L’evolució històrica del saber científic: la ciència com a labor col·lectiva, interdisciplinària i en contínua construcció."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  112
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "C",
+          "nombre": {
+            "ca": "Bioquímica avançada i nutrició crítica"
+          },
+          "descripcion": {
+            "ca": [
+              "Aquest bloc aprofundeix en els fonaments moleculars de la vida i la seva relació directa amb la nostra salut. L’estudi de les biomolècules més rellevants per al metabolisme permetrà a l’alumnat comprendre els processos químics essencials que sustenten la vida a nivell cel·lular. Així mateix, l’anàlisi del paper biològic de les vitamines i les sals minerals com a cofactors enzimàtics il·lustrarà la importància d’aquests micronutrients en el funcionament correcte del nostre organisme.",
+              "Un aspecte crucial d’aquest bloc és el desenvolupament d’una capacitat d’anàlisi crítica de l’etiquetatge d’aliments i el seu valor nutricional. En un món on la informació sobre alimentació pot ser confusa i enganyosa, dotar l’alumnat d’eines per interpretar correctament les etiquetes i comprendre el valor nutricional dels aliments és fonamental per promoure una alimentació conscient i saludable. Aquest bloc, per tant, connecta els coneixements bioquímics amb la presa de decisions informades sobre la nutrició, un aspecte clau per al benestar individual i col·lectiu."
+            ]
+          },
+          "saberes": [
+            {
+              "id": "ABIO.1.C.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Les biomolècules més rellevants per al metabolisme humà. Exemples."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  112
+                ]
+              }
+            },
+            {
+              "id": "ABIO.1.C.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "El paper biològic de les vitamines i les sals minerals com a cofactors enzimàtics."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  112
+                ]
+              }
+            },
+            {
+              "id": "ABIO.1.C.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Anàlisi crítica de l’etiquetatge d’aliments i el seu valor nutricional."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  112
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "D",
+          "nombre": {
+            "ca": "Biologia cel·lular aplicada"
+          },
+          "descripcion": {
+            "ca": [
+              "Aquest bloc se centra en la unitat fonamental de la vida: la cèl·lula. En revisar la teoria cel·lular i els diferents tipus de cèl·lules, l’alumnat consolidarà un concepte essencial per comprendre l’organització dels éssers vius. La introducció i la comparació de la microscòpia òptica i electrònica proporciona una visió de les eines clau que permeten explorar el món microscòpic i entendre l’estructura cel·lular amb diferents nivells de detall.",
+              "A més, s’aprofundirà en els processos de captació i ús d’energia cel·lular, des de la fotosíntesi fins a la respiració cel·lular, revelant els mecanismes pels quals les cèl·lules obtenen i utilitzen l’energia necessària per a les seves funcions vitals. Aquest bloc, per tant, ofereix una visió detallada del funcionament intern de la cèl·lula i la seva importància com a base de tots els processos biològics."
+            ]
+          },
+          "saberes": [
+            {
+              "id": "ABIO.1.D.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Estudi de la teoria cel·lular i les seves implicacions en la biologia."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  112
+                ]
+              }
+            },
+            {
+              "id": "ABIO.1.D.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "L’organització dels éssers vius: tipus de cèl·lules."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  113
+                ]
+              }
+            },
+            {
+              "id": "ABIO.1.D.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Diferenciació d’imatges obtingudes per microscòpia òptica i electrònica, tenint en compte el poder de resolució de cadascuna i les tècniques de preparació de les mostres."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  113
+                ]
+              }
+            },
+            {
+              "id": "ABIO.1.D.4",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Estratègies de captació i aprofitament d’energia cel·lular."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  113
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "E",
+          "nombre": {
+            "ca": "Ecologia aplicada i sostenibilitat local"
+          },
+          "descripcion": {
+            "ca": [
+              "Aquest bloc de sabers se centra en la urgent necessitat de comprendre i abordar els reptes ambientals que afecten directament el nostre entorn. Mitjançant l’estudi contextualitzat de diferents indicadors de sostenibilitat i hàbits sostenibles, com les petjades ecològica, hídrica i de carboni, l’alumnat podrà quantificar el seu impacte i el de la societat en el planeta. L’anàlisi de problemes ambientals a partir de dades de l’entorn proper permet connectar la teoria amb la realitat local, cosa que fomenta una consciència crítica sobre les problemàtiques existents.",
+              "La pèrdua de biodiversitat, amb les seves profundes causes i conseqüències ambientals i socials, esdevé un tema central per entendre la fragilitat dels ecosistemes. Així mateix, el problema dels residus, amb especial atenció als compostos xenobiòtics com els plàstics i els seus efectes perjudicials, posa de manifest la importància de la prevenció i la gestió adequada dels residus. Finalment, l’exploració d’iniciatives locals i globals per promoure un model de desenvolupament sostenible oferirà una perspectiva esperançadora i proactiva, cosa que capacitarà l’alumnat per participar en la construcció d’un futur més respectuós amb el medi ambient. Aquest bloc, per tant, busca empoderar l’alumnat amb coneixements i eines per comprendre la complexitat dels desafiaments ecològics i per contribuir activament a la sostenibilitat del seu entorn més immediat."
+            ]
+          },
+          "saberes": [
+            {
+              "id": "ABIO.1.E.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Estudi contextualitzat de diferents indicadors de sostenibilitat i hàbits sostenibles: la petjada ecològica, la petjada hídrica, la petjada de carboni i altres indicadors, com Better Life Index, els indicadors de desenvolupament humà (IDH)..."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  113
+                ]
+              }
+            },
+            {
+              "id": "ABIO.1.E.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Anàlisi de problemes ambientals a partir de dades de l’entorn proper. La pèrdua de biodiversitat: causes i conseqüències ambientals i socials. El problema dels residus: compostos xenobiòtics, plàstics i microplàstics, i els seus efectes sobre la naturalesa i sobre la salut humana i d’altres éssers vius. La prevenció i la gestió adequada dels residus."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  113
+                ]
+              }
+            },
+            {
+              "id": "ABIO.1.E.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Iniciatives locals i globals per promoure un model de desenvolupament sostenible."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  113
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "F",
+          "nombre": {
+            "ca": "Fisiologia i histologia animal. Funcions de relació i de reproducció"
+          },
+          "descripcion": {
+            "ca": [
+              "Aquest bloc de sabers explora el funcionament intern dels animals a diferents nivells d’organització. S’aprofundeix en la funció de relació, és a dir, en la fisiologia i el funcionament dels sistemes de coordinació (nerviós i endocrí), dels receptors sensorials i dels òrgans efectors, mostrant com interactuen els animals amb el seu entorn.",
+              "S’estudia també la funció de reproducció i la seva importància biològica, els tipus de reproducció i les estructures implicades en els diferents grups taxonòmics, posant de relleu la diversitat de les estratègies reproductives en el regne animal. Aquest bloc, per tant, proporciona una visió integral de com els animals mantenen les seves funcions vitals i es relacionen amb el món que els envolta."
+            ]
+          },
+          "saberes": [
+            {
+              "id": "ABIO.1.F.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "La funció de relació: fisiologia i funcionament dels sistemes de coordinació (nerviós i endocrí), dels receptors sensorials i dels òrgans efectors."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  113
+                ]
+              }
+            },
+            {
+              "id": "ABIO.1.F.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "La funció de reproducció: importància biològica, tipus de reproducció i estructures implicades en els diferents grups taxonòmics."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  113
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "G",
+          "nombre": {
+            "ca": "Fisiologia i histologia vegetal. Funcions de relació i de reproducció"
+          },
+          "descripcion": {
+            "ca": [
+              "Aquest bloc se centra en els processos vitals que tenen lloc en el món vegetal. La funció de relació es tracta a través dels tipus de respostes dels vegetals a estímuls i la influència de les fitohormones (auxines, citoquinines, etilè, etc.).",
+              "Seguidament, s’explora la funció de reproducció: la reproducció sexual i asexual i la seva rellevància evolutiva, els cicles biològics, els tipus de reproducció asexual i els processos implicats en la reproducció sexual (pol·linització, fecundació, dispersió de la llavor i el fruit) i la seva interacció amb l’ecosistema.",
+              "Finalment, s’analitzen les adaptacions dels vegetals al medi: la relació entre aquestes adaptacions i l’ecosistema en què es desenvolupen. Aquest bloc ofereix una comprensió detallada de com les plantes obtenen energia, transporten substàncies, responen a l’entorn, es reprodueixen i s’adapten als diversos ecosistemes."
+            ]
+          },
+          "saberes": [
+            {
+              "id": "ABIO.1.G.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "La funció de relació: tipus de respostes dels vegetals a estímuls i influència de les fitohormones (auxines, citoquinines, etilè, etc.)."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  114
+                ]
+              }
+            },
+            {
+              "id": "ABIO.1.G.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "La funció de reproducció: la reproducció sexual i asexual i la seva rellevància evolutiva, els cicles biològics, tipus de reproducció asexual, processos implicats en la reproducció sexual (pol·linització, fecundació, dispersió de la llavor i el fruit) i la seva interacció amb l’ecosistema."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  114
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "introduccionSaberes": {
+        "parrafos": {
+          "ca": [
+            "Els sabers, entesos com el conjunt de coneixements, destreses, valors i actituds, es formulen amb relació a contextos en què es pot desenvolupar l’aprenentatge competencial. Per tal de facilitar els aprenentatges i el desenvolupament de les competències específiques corresponents, el professorat pot valorar la possibilitat d’organitzar els sabers de la matèria a partir de situacions.",
+            "Les situacions permeten programar el curs de qualsevol nivell o matèria a partir d’una col·lecció o seqüència de reptes, contextos i circumstàncies del món real, dels quals deriven preguntes que cal contestar i que entrellacen els sabers, és a dir, els coneixements, les destreses, els valors i les actituds, amb les capacitats que sustenten l’enfocament competencial dels aprenentatges, la qual cosa modifica la planificació habitual d’adquisició de sabers i competències basada en la lògica acadèmica pròpia de les àrees de coneixement o matèries, plasmada en la seqüència tradicional dels temes disciplinaris. Es pretén acostar-se a la lògica de l’aprenent i l’aprenenta per donar sentit als seus aprenentatges basant-se en la seqüència de contextos rellevants plasmats en les situacions."
+          ]
+        },
+        "procedencia": {
+          "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+          "paginas": [
+            111
+          ]
+        }
+      }
+    }
+  ],
+  "revision": {
+    "estado": "revisado",
+    "fuenteComprobada": true,
+    "fechaUltimaRevision": "2026-12-13",
+    "metodo": "Extracción por coordenadas, cotejo con Poppler e inspección visual.",
+    "notas": [
+      "Los números de criterios proceden de la fuente salvo las normalizaciones documentadas. Las abreviaturas de materias y los identificadores de saber son referencias internas.",
+      "Las listas de referencias a descriptores y saberes quedan vacías cuando la fuente carece de vínculos individuales."
+    ]
+  }
+}

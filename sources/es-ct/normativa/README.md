@@ -1,6 +1,6 @@
 # Normativa de Cataluña
 
-Fuentes oficiales consultadas y archivadas el **13 de diciembre de 2026**. Se conservan **siete PDF originales del DOGC** para las cinco etapas y una presentación del Departament sobre cuarto de ESO. El [catálogo](catalogo.json) recoge sus fechas, identificadores, enlaces oficiales, páginas y SHA-256. Los textos están en catalán, salvo el cuerpo del edicto judicial de Bachillerato, publicado en castellano.
+Fuentes oficiales consultadas y archivadas el **13 de diciembre de 2026**. Se conservan **siete PDF originales del DOGC** para las cinco etapas y dos documentos del Departament sobre cuarto de ESO y la Estada a l’Empresa de Bachillerato. El [catálogo](catalogo.json) recoge sus fechas, identificadores, enlaces oficiales, páginas y SHA-256. Los textos están en catalán, salvo el cuerpo del edicto judicial de Bachillerato, publicado en castellano.
 
 El Decreto 175/2022 regula conjuntamente Primaria, ESO y los ámbitos comunes de CFGB: se guarda una sola copia en `educacion-basica/` y se vincula a las tres etapas.
 
@@ -16,6 +16,7 @@ El Decreto 175/2022 regula conjuntamente Primaria, ESO y los ámbitos comunes de
 | Bachillerato | Decret 171/2022 | [PDF · 553 páginas](bachillerato/2022-09-20-decreto-171-2022-curriculo-bachillerato.pdf) | [DOGC 8758, 2022-09-22](https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=1927851&type=01) |
 | Bachillerato | Edicto — Sentencia 253/2025 | [PDF · 2 páginas](bachillerato/2025-04-15-edicto-sentencia-253-2025-bachillerato.pdf) | [DOGC 9399, 2025-04-24](https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=2084782&type=01) |
 | Bachillerato | Decret 103/2026 — modificación | [PDF · 145 páginas](bachillerato/2026-07-07-decreto-103-2026-modificacion-bachillerato.pdf) | [DOGC 9704, 2026-07-09](https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=2160545&type=01) |
+| Bachillerato | Estada a l’Empresa | [PDF · 5 páginas](bachillerato/estada-a-lempresa-orientaciones-xtec.pdf) | [Orientaciones de XTEC](https://xtec.gencat.cat/ca/curriculum/batxillerat/estadaempresa/) |
 
 ## Localizadores para la extracción
 
@@ -35,7 +36,7 @@ El **artículo 20 del Decreto 175/2022, páginas 19–20**, regula los programas
 
 ## Modificaciones y aplicación por cursos
 
-La **disposición final primera del Decreto 103/2026, página 8**, establece la aplicación de lo relativo a primero de Bachillerato y de los artículos 7, 8 y 9 en **2026/2027**, y del resto de artículos referentes a segundo en **2027/2028**. Por tanto, la extracción deberá identificar la versión aplicable a cada curso académico; no basta con sustituir íntegramente el decreto de 2022 por el de 2026.
+La **disposición final primera del Decreto 103/2026, página 8**, establece la aplicación de lo relativo a primero de Bachillerato y de los artículos 7, 8 y 9 en **2026/2027**, y del resto de artículos referentes a segundo en **2027/2028**. El calendario enlaza cada versión de sustitución con la materia que se imparte en 2026/2027. [Calendario en JSON](../../../data/es-ct/bachillerato/implantacion.json).
 
 Se archivan las publicaciones originales por separado. Los enlaces del [Portal Jurídic](https://portaljuridic.gencat.cat/ca/inici/) sirven para comprobar sus afectaciones, sin confundir el texto consolidado informativo con el PDF publicado en el DOGC.
 
@@ -50,6 +51,6 @@ A la fecha de consulta, Gobierno Abierto mantiene **en fase de inicio e informac
 
 Las fichas consultadas del DOGC no enlazan correcciones de erratas de las siete publicaciones. Se han contrastado las afectaciones de los tres decretos base en el Portal Jurídic y se han archivado las modificaciones y publicaciones judiciales localizadas.
 
-La recopilación de fuentes está completada para las cinco etapas. Los cuatro ejes de Infantil, las diez áreas de Primaria y los 27 currículos de ESO están extraídos y revisados. [Informe de Infantil](../REVISION-INFANTIL.md). [Informe de Primaria](../REVISION-PRIMARIA.md). [Informe de ESO](../REVISION-ESO.md). [Inventario](../inventario.json).
+La recopilación de fuentes está completada para las cinco etapas. Los cuatro ejes de Infantil, las diez áreas de Primaria, los 27 currículos de ESO y Bachillerato están extraídos y revisados. [Informe de Infantil](../REVISION-INFANTIL.md). [Informe de Primaria](../REVISION-PRIMARIA.md). [Informe de ESO](../REVISION-ESO.md). [Informe de Bachillerato](../REVISION-BACHILLERATO.md). [Inventario](../inventario.json).
 
 Al extraer el texto del Decreto 175/2022 pueden aparecer caracteres de control o letras incorrectas en algunas cabeceras, aunque el PDF se ve correctamente. Son problemas de extracción que se comprobarán visualmente, no erratas normativas que deban trasladarse al registro de incidencias.

@@ -1,0 +1,125 @@
+{
+  "$schema": "../../../../schemas/materia.schema.json",
+  "schemaVersion": "0.12.0",
+  "id": "es-ct.bachillerato.programacio",
+  "territorio": "es-ct",
+  "etapa": "bachillerato",
+  "materia": {
+    "codigo": "PROG",
+    "nombre": {
+      "ca": "Programació"
+    },
+    "cursos": [
+      {
+        "curso": 1,
+        "caracter": "optativa"
+      }
+    ]
+  },
+  "vigencia": {
+    "entradaEnVigor": "2022-09-23",
+    "hasta": null,
+    "estado": "vigente",
+    "aplicableDesdeCurso": "2022/2023"
+  },
+  "fuentes": [
+    {
+      "id": "es-ct-bachillerato-decreto-171-2022",
+      "tipo": "decreto",
+      "titulo": "DECRET 171/2022, de 20 de setembre, d'ordenació dels ensenyaments de batxillerat.",
+      "publicacion": "Diari Oficial de la Generalitat de Catalunya",
+      "urlOficial": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=1927851&type=01",
+      "urlVerificacion": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=938056",
+      "anexo": "2",
+      "paginasMateria": {
+        "desde": 528,
+        "hasta": 529
+      },
+      "numero": "8758",
+      "cve": "CVE-DOGC-A-22263095-2022",
+      "fechaPublicacion": "2022-09-22"
+    }
+  ],
+  "introduccion": {
+    "ca": [
+      "La matèria de Programació és una matèria optativa anual que pot ser cursada per alumnes de qualsevol modalitat del batxillerat. La competència de programar aporta un valor afegit a l’alumnat en els estudis superiors que pugui cursar posteriorment.",
+      "Parteix de les competències digitals assolides relacionades amb el pensament computacional i amb la programació al llarg de l’educació secundària obligatòria i presenta una visió global dels llenguatges de programació actuals i dels seus àmbits d’aplicació.",
+      "És creixent la demanda de personal competent en el desenvolupament d’aplicacions personalitzades adreçades a situacions noves i en la introducció de millores en el disseny, la funcionalitat i la usabilitat de les ja existents. Aquesta demanda afecta tots els àmbits de coneixement i de recerca, tant en el vessant cientificotecnològic (ciència bàsica i aplicada, medicina, enginyeria, etc.) com en el vessant humanisticosocial (economia, relacional, creació artística, etc.). En efecte, la programació aporta la creació de programes, aplicacions i serveis web que fan la vida diària més còmoda, faciliten les nostres relacions personals i ens permeten accedir a una gran varietat de serveis (bases de dades, telemedicina, banca, etc.).",
+      "En aquesta matèria es proposa als alumnes desenvolupar al llarg del curs un programa, una aplicació o un servei web mitjançant un llenguatge i un entorn de programació concrets. Tot i això, la matèria exposa els diferents àmbits on cal programar aplicacions i els llenguatges de programació més adients i habituals en cada cas.",
+      "La decisió sobre les característiques i funcionalitats d’una aplicació a desenvolupar s’ha de basar en la situació concreta que es vol resoldre i el públic objectiu al qual va adreçada. Cal aprendre i saber aplicar, doncs, tècniques d’anàlisi de situacions i identificar posteriorment l’entorn de programació que ha de permetre el desenvolupament de la solució requerida.",
+      "La ràpida evolució de les plataformes de programació fa que sovint n’apareguin de noves i que d’altres quedin obsoletes. S’ha de tenir present aquesta realitat i presentar als alumnes els principis bàsics de la creació de prototips en el disseny d’interfícies i estratègies de programació genèriques, presents en qualsevol plataforma.",
+      "Durant l’educació secundària obligatòria, els i les alumnes hauran programat preferentment en entorns basats en la programació mitjançant blocs, com ara Scratch i/o App Inventor. En el batxillerat, doncs, és convenient iniciar-se en la programació mitjançant codi.",
+      "La varietat actual de sistemes operatius fa que desenvolupar un mateix programa per a cadascun en forma nativa sigui un objectiu massa ambiciós per a un projecte escolar. En aquest sentit, s’han d’afavorir les plataformes que permetin crear executables per a diversos sistemes a partir d’un únic codi font. La tasca de desenvolupar un programa o una aplicació mòbil és habitualment complexa i requereix la modularitat i el treball en equip per garantir l’assoliment de l’objectiu.",
+      "Els sabers de la matèria s’organitzen en quatre blocs:",
+      "El primer bloc, pensament computacional i programació, té per objecte la comprensió dels fonaments d’algorísmica per al disseny i el desenvolupament de programes, i l’aplicació de tècniques específiques com ara l’elaboració de diagrames de flux i l’encapsulament de propietats, funcions i esdeveniments en la definició d’objectes de programació.",
+      "En el segon bloc, llenguatges i entorns de programació, es relacionen els llenguatges de programació més emprats en l’actualitat, classificant-los segons la tipologia i l’àmbit d’aplicació. Es detallen les principals característiques de cadascun i els entorns de programació corresponents.",
+      "En el tercer bloc, prototipatge i disseny d’interfícies d’usuari, s’indiquen els procediments a seguir per obtenir una interfície d’usuari adient per a cada programa o aplicació. S’orienta sobre la navegació, la disposició en pantalla dels components i els estils.",
+      "En el quart bloc, desenvolupament d’aplicacions locals i en el núvol, es descriuen les particularitats a tenir en compte en el desenvolupament de programes que s’han d’executar en dispositius clients concrets i en els quals ofereixen serveis en el núvol, com ara l’accés a bases de dades o les aplicacions web.",
+      "El professorat establirà els criteris d’avaluació per a cadascuna de les competències específiques i seleccionarà els sabers i els enfocaments metodològics que consideri més adequats en funció de les orientacions presentades en aquest mateix document."
+    ]
+  },
+  "competenciasEspecificas": [
+    {
+      "id": "ce-1",
+      "codigoOficial": "1",
+      "enunciado": {
+        "ca": "Analitzar situacions reals que puguin requerir una solució informàtica. Detectar les necessitats funcionals de les situacions i, atenent les característiques dels usuaris potencials, proposar solucions en forma de programes, aplicacions o serveis web."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+        "paginas": [
+          529
+        ]
+      }
+    },
+    {
+      "id": "ce-2",
+      "codigoOficial": "2",
+      "enunciado": {
+        "ca": "Crear prototips visuals de programes i aplicacions i utilitzar-los per crear interfícies d’usuari amb les eines informàtiques adients."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+        "paginas": [
+          529
+        ]
+      }
+    },
+    {
+      "id": "ce-3",
+      "codigoOficial": "3",
+      "enunciado": {
+        "ca": "Partint de la descripció funcional d’una solució informàtica, desenvolupar el programa, l’aplicació o el servei web que les implementa utilitzant un llenguatge i un entorn de programació adients."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+        "paginas": [
+          529
+        ]
+      }
+    }
+  ],
+  "desarrollos": [
+    {
+      "curso": 1,
+      "criteriosEvaluacion": [],
+      "bloquesSaberes": [],
+      "concrecionDocente": {
+        "ca": "El professorat concreta els criteris d’avaluació i selecciona els sabers a partir de les orientacions de la matèria."
+      }
+    }
+  ],
+  "revision": {
+    "estado": "revisado",
+    "fuenteComprobada": true,
+    "fechaUltimaRevision": "2026-12-13",
+    "metodo": "Extracción por coordenadas, cotejo con Poppler e inspección visual.",
+    "notas": [
+      "Los números de criterios proceden de la fuente salvo las normalizaciones documentadas. Las abreviaturas de materias y los identificadores de saber son referencias internas.",
+      "Las listas de referencias a descriptores y saberes quedan vacías cuando la fuente carece de vínculos individuales."
+    ]
+  }
+}

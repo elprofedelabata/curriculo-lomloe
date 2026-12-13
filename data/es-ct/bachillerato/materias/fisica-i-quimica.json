@@ -1,0 +1,776 @@
+{
+  "$schema": "../../../../schemas/materia.schema.json",
+  "schemaVersion": "0.12.0",
+  "id": "es-ct.bachillerato.fisica-i-quimica",
+  "territorio": "es-ct",
+  "etapa": "bachillerato",
+  "materia": {
+    "codigo": "FQ",
+    "nombre": {
+      "ca": "Física i Química"
+    },
+    "cursos": [
+      {
+        "curso": 1,
+        "caracter": "modalidad"
+      }
+    ]
+  },
+  "vigencia": {
+    "entradaEnVigor": "2026-07-29",
+    "hasta": null,
+    "estado": "vigente",
+    "aplicableDesdeCurso": "2026/2027"
+  },
+  "fuentes": [
+    {
+      "id": "es-ct-bachillerato-decreto-103-2026",
+      "tipo": "decreto",
+      "titulo": "Decret 103/2026, de 7 de juliol, de modificació del Decret 171/2022, de 20 de setembre, d'ordenació dels ensenyaments de batxillerat",
+      "publicacion": "Diari Oficial de la Generalitat de Catalunya",
+      "urlOficial": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=2160545&type=01",
+      "urlVerificacion": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1049336",
+      "anexo": "1",
+      "paginasMateria": {
+        "desde": 44,
+        "hasta": 52
+      },
+      "numero": "9704",
+      "cve": "CVE-DOGC-A-26189039-2026",
+      "fechaPublicacion": "2026-07-09"
+    }
+  ],
+  "introduccion": {
+    "ca": [
+      "La matèria de Física i Química de primer curs de batxillerat té com a finalitat aprofundir en les competències que s’han desenvolupat al llarg de tota l’educació secundària obligatòria, i contribueix de manera activa perquè els estudiants adquireixin una base cultural científica rica i de qualitat que els permeti desenvolupar-se amb confiança i criteri en una societat que demana perfils científics i tècnics per a la recerca i el món laboral, alhora que els dona eines d’anàlisi de la realitat que els envolta. El seu caràcter de matèria de modalitat li confereix també un paper important en la preparació per als estudis superiors dels estudiants que vulguin triar una formació científica avançada el curs següent, en què la matèria de Física i Química es desdobla en dues matèries diferents, una per a cada disciplina científica.",
+      "Molts alumnes exerciran probablement professions que encara no existeixen en el mercat laboral actual. Per això el currículum d’aquesta matèria és obert i competencial, i té com a finalitats no només contribuir a aprofundir en l’adquisició de coneixements, destreses i actituds de la ciència, sinó també a ajudar l’alumnat a dissenyar un perfil personal i professional que li permeti desenvolupar-se plenament en una societat complexa i canviant.",
+      "L’enfocament integrador en l’àmbit cientificotecnològic i matemàtic de la matèria de Física i Química prepara l’alumnat amb els coneixements científics necessaris per afrontar de manera crítica un futur que s’orienta cap a la consecució dels objectius de desenvolupament sostenible i els reptes del segle XXI.",
+      "Aquesta matèria ha de contribuir a capacitar l’alumnat per fer una gestió eficaç de la informació en els processos de selecció, reelaboració i construcció de coneixement. L’enfocament que s’adopti ha de capacitar l’alumnat per aplicar de forma integrada els sabers desenvolupats, en la producció de textos que responguin a un format i una situació determinats, en el disseny d’una recerca experimental aplicada a la comprovació d’una hipòtesi, o en el desenvolupament de solucions a problemes aplicats en contextos diversos. De la mateixa manera, la matèria ha de fer possible que, partint dels aprenentatges desenvolupats i de la capacitat d’argumentació, amb criteris lògics i ètics, l’alumnat adopti una posició convenientment justificada i prengui decisions coherents davant d’una problemàtica social, política, econòmica, ambiental, sanitària o científica.",
+      "El disseny curricular de la matèria parteix de les competències específiques, el desenvolupament de les quals proporciona a l’alumnat l’habilitat de desenvolupar coneixements, destreses i actituds científiques avançades. En aquest sentit, cal tenir molt present el caràcter experimental de la física i la química, i per això es proposa la utilització de metodologies i eines experimentals, com ara la formulació matemàtica de les lleis i principis, i l’ús adequat i amb destresa dels instruments analògics o digitals de mesura i captació de dades, així com de tota la resta de recursos que poden facilitar la comprensió dels conceptes i fenòmens de la física i la química (laboratoris virtuals, simulacions, aplicacions mòbils, textos històrics, articles de divulgació, etc.).",
+      "Les competències també pretenen fomentar el treball en equip, de manera similar al funcionament habitual de la comunitat científica, per aconseguir persones compromeses que utilitzen la ciència per a la formació permanent al llarg de la vida, el desenvolupament mediambiental, el bé comunitari i el progrés cap a una societat igualitària, saludable i sostenible.",
+      "Les competències s’han de treballar a partir de situacions d’aprenentatge, en contextos reals o significatius, que convidin l’alumnat a la reflexió, la col·laboració i l’acció.",
+      "L’assoliment de les competències específiques constitueix la base per a l’avaluació competencial de l’alumnat i es valorarà a través dels criteris d’avaluació. No hi ha una vinculació unívoca i directa entre criteris d’avaluació i sabers. Les competències específiques s’avaluaran mitjançant la posada en acció de diferents sabers, en diferents situacions, proporcionant la flexibilitat necessària per establir connexions entre si. En un enfocament competencial, els criteris d’avaluació i els sabers es vertebren al voltant de les competències específiques.",
+      "Vinculats directament a les competències específiques hi ha els criteris d’avaluació, que expliciten l’avaluació de les capacitats i els sabers que cal desenvolupar, mesuren el grau de desenvolupament d’aquestes competències, i concreten els aprenentatges que volem identificar en l’alumnat i la manera d’identificar-los. El seu caràcter és marcadament competencial i els converteix en avaluadors no només de continguts teòrics, sinó també de les destreses i les actituds que l’alumnat ha d’adquirir per desenvolupar-se en una societat que demana esperit crític tant davant qüestions científiques com d’altres de naturalesa social, en què la ciència té un paper important. El professorat ha de contextualitzar i flexibilitzar aquests criteris d’acord amb les circumstàncies de la seva activitat.",
+      "El desenvolupament de les competències específiques es basa en les competències clau i en els sabers de la matèria, que estan estructurats en blocs que inclouen els coneixements, les destreses i les actituds imprescindibles. Per aquesta raó, s’opta per formular els sabers lligats a una capacitat i en un context en el qual s’han de desenvolupar. El professorat pot desenvolupar un context alternatiu si ho considera adient.",
+      "Els diferents blocs de sabers de la matèria de Física i Química de batxillerat van enfocats a completar i relacionar els ensenyaments d’etapes anteriors, de manera que l’alumnat pugui adquirir una percepció global de les diferents línies de treball en física i en química i de les seves diverses aplicacions.",
+      "Els sabers propis de Química comencen amb el bloc Enllaç químic i estructura de la matèria, que aprofundeix en l’estudi de la matèria a escales atòmica i molecular, així com de les unions que es produeixen entre àtoms, ions i molècules. El bloc resulta fonamental per a la comprensió d’aquests coneixements en aquest curs i el següent, no només en les matèries de Física i de Química, sinó també en altres matèries com la Biologia.",
+      "En el bloc Reaccions químiques es proporcionen eines per dur a terme càlculs estequiomètrics avançats i càlculs en general amb sistemes fisicoquímics importants, com ara les dissolucions i els gasos ideals.",
+      "En el bloc següent, Química orgànica, es completen els sabers de l’etapa anterior aprofundint en les propietats generals dels compostos del carboni, la tipologia i nomenclatura, els principals recursos naturals que els contenen i algunes les seves aplicacions.",
+      "Els sabers propis de Física comencen amb el bloc Cinemàtica, que inclou un estudi profund del moviment amb un enfocament vectorial, de manera que la càrrega matemàtica d’aquesta unitat es vagi adequant als requisits del desenvolupament maduratiu de l’alumnat. A més, l’estudi d’un nombre més gran de moviments permet a l’alumnat ampliar les perspectives d’aquesta branca de la mecànica.",
+      "Igual d’important és conèixer quines són les causes del moviment; per això el bloc següent, Estàtica i dinàmica, presenta els coneixements i les destreses que proporcionen l’estudi de les forces en sistemes en equilibri i en moviment. Aprofitant l’estudi vectorial del bloc anterior, l’alumnat aplica aquesta eina per descriure els efectes de les forces sobre les partícules i sobre sòlids rígids pel que fa a l’estudi del moment que produeix una força, deduint-ne quines són les causes en cada cas.",
+      "El bloc Energia presenta els sabers com a continuïtat dels que es van estudiar a l’etapa anterior, i aprofundeix més en el treball, la potència i l’energia mecànica i la seva conservació. També introdueix els aspectes bàsics de termodinàmica que permeten a l’alumnat entendre el funcionament de sistemes termodinàmics simples i les seves aplicacions més immediates. Tot això s’encamina a comprendre la importància del concepte d’energia a la nostra vida quotidiana, i en relació amb altres disciplines científiques i tecnològiques.",
+      "Aquest currículum de Física i Química per al primer curs de batxillerat es presenta com una proposta integradora que referma les bases de l’estudi, posant de manifest l’aprenentatge competencial. Combinat amb una metodologia integradora dins de l’entorn cientificotecnològic i matemàtic, afavoreix l’aprenentatge significatiu de l’alumnat, en fomenta l’interès i la curiositat vers el desenvolupament del coneixement científic i l’anàlisi del seu impacte en la societat, i ha de contribuir a desvetllar les vocacions científiques en un nombre més gran d’alumnes, tot reduint el biaix de gènere."
+    ]
+  },
+  "competenciasEspecificas": [
+    {
+      "id": "ce-1",
+      "codigoOficial": "1",
+      "enunciado": {
+        "ca": "Resoldre situacions i problemes relacionats amb la física i la química, aplicant les lleis i les teories científiques adequades, per comprendre i explicar els fenòmens naturals i evidenciar el paper d’aquestes ciències en la millora del benestar comú i en la realitat quotidiana."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+        "paginas": [
+          46
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "Aplicar els coneixements científics adequats a l’explicació dels fenòmens naturals requereix la construcció d’un raonament científic que permeti la formació de pensaments d’ordre superior necessaris per a la construcció de significats, cosa que alhora redunda en una millor comprensió d’aquestes lleis i teories científiques en un procés de retroalimentació. Entendre d’aquesta manera els fenòmens fisicoquímics implica comprendre les interaccions que es produeixen entre cossos i sistemes a la natura; analitzar-les a la llum de les lleis i teories fisicoquímiques; interpretar els fenòmens que s’originen, i utilitzar eines científiques per a la presa i registre de dades i la seva anàlisi crítica per a la construcció de nou coneixement científic.",
+          "El desenvolupament d’aquesta competència requereix el coneixement de les formes i els procediments estàndard que s’utilitzen en la investigació científica del món natural, i alhora permet a l’alumnat construir una opinió informada en els aspectes que afecten la seva realitat propera per actuar amb sentit crític en la millora a través del coneixement científic adquirit. Així, el desenvolupament d’aquesta competència específica permet detectar els problemes de l’entorn quotidià i de la realitat socioambiental global, i abordar-los des de la perspectiva de la física i de la química, cercant solucions sostenibles que repercuteixin en el benestar social comú."
+        ]
+      }
+    },
+    {
+      "id": "ce-2",
+      "codigoOficial": "2",
+      "enunciado": {
+        "ca": "Aplicar el pensament científic i les destreses relacionades amb el treball de la ciència, per observar la naturalesa i l’entorn, formular preguntes i hipòtesis i validar-les mitjançant l’experimentació, la indagació i la cerca d’evidències."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+        "paginas": [
+          47
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "L’alumnat ha de desenvolupar habilitats per observar des d’una òptica científica els fenòmens naturals i per plantejar-se les possibles explicacions a partir dels procediments que caracteritzen el treball científic, particularment a les àrees de la física i de la química.",
+          "Aquesta competència específica contribueix a aconseguir que l’alumnat sigui capaç d’investigar els fenòmens naturals per mitjà de l’experimentació, la recerca d’evidències i el raonament científic, fent ús dels coneixements que adquireix en la seva formació. Les destreses que ha adquirit en etapes anteriors li permeten utilitzar a batxillerat la metodologia científica amb més rigor i obtenir conclusions i respostes de més abast i més ben elaborades.",
+          "L’alumnat competent és capaç d’establir relacions entre allò merament acadèmic i les vivències de la seva realitat quotidiana, la qual cosa li permet trobar les relacions entre les lleis i les teories que aprèn i els fenòmens que observa al món que l’envolta. Les qüestions que es plantegen i les hipòtesis que es formulen han d’estar elaborades d’acord amb coneixements fonamentats i han de posar en evidència les relacions entre les variables estudiades en termes matemàtics i les principals lleis de la física i la química. Així, les conclusions i explicacions que es proporcionen són coherents amb les teories científiques conegudes."
+        ]
+      }
+    },
+    {
+      "id": "ce-3",
+      "codigoOficial": "3",
+      "enunciado": {
+        "ca": "Utilitzar de manera rigorosa diferents registres de comunicació de la ciència, com les unitats de mesura, el llenguatge matemàtic, la formulació i la nomenclatura química, i les normes de seguretat del treball experimental, per interpretar i produir informació en diferents formats i a partir de fonts diverses."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+        "paginas": [
+          47,
+          48
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "Per aconseguir una formació científica completa de l’alumnat cal adequar el nivell d’exigència en avaluar les seves destreses per a la comunicació científica. Per això, el desenvolupament d’aquesta competència en aquesta etapa educativa pretén que els i les alumnes comprenguin la informació que se’ls proporciona sobre els fenòmens fisicoquímics que ocorren al món quotidià, independentment del format en què els sigui proporcionada, i produeixin nova informació amb correcció, veracitat i fidelitat, utilitzant correctament el llenguatge matemàtic, els sistemes d’unitats i les normes de la IUPAC, amb la finalitat de reconèixer el valor universal del llenguatge científic en la transmissió de coneixement.",
+          "L’ús correcte del llenguatge científic universal i la fluïdesa a l’hora d’interpretar i produir informació de caràcter científic permeten a cada estudiant crear relacions constructives entre la física, la química i les altres disciplines científiques i no científiques que són pròpies d’altres àrees de coneixement que s’estudien al batxillerat. A més, prepara els i les estudiants per establir connexions amb una comunitat científica activa, preocupada per aconseguir una millora de la societat en aspectes tan importants com la conservació del medi ambient i la salut individual i col·lectiva."
+        ]
+      }
+    },
+    {
+      "id": "ce-4",
+      "codigoOficial": "4",
+      "enunciado": {
+        "ca": "Utilitzar de forma autònoma, crítica i eficient recursos variats i plataformes digitals, per al treball tant individual com en equip, consultant i seleccionant informació científica fiable, elaborant materials en diversos formats i comunicant de manera efectiva en diferents entorns d’aprenentatge, per fomentar la creativitat, el desenvolupament personal i l’aprenentatge individual i el social."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+        "paginas": [
+          48,
+          49
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "El desenvolupament de les competències científiques requereix l’accés a diversitat de fonts d’informació per a la selecció i la utilització de recursos didàctics, tant tradicionals com digitals. Actualment molts dels recursos necessaris per a l’ensenyament i l’aprenentatge de la física i la química es poden trobar en diferents plataformes digitals de continguts, per la qual cosa el seu ús autònom facilita el desenvolupament de processos cognitius de nivell superior i propicia la comprensió, l’elaboració de judicis, la creativitat i el desenvolupament personal. El seu ús crític i eficient implica la capacitat de seleccionar, entre els diferents recursos existents, aquells que resulten veraços i adequats per a les necessitats de formació i que s’ajusten a les tasques que s’estan duent a terme.",
+          "Alhora, cal l’autonomia, la responsabilitat i l’ús crític de les plataformes digitals i els seus diferents entorns d’aprenentatge, com, per exemple, les eines de comunicació per al treball col·laboratiu mitjançant l’intercanvi d’idees i de continguts, citant les fonts i respectant els drets d’autor, a partir de documents en diferents formats, de manera que s’afavoreixi l’aprenentatge social. Per això, cal que l’alumnat aprengui a produir materials tradicionals o digitals que ofereixin un valor no només per a ells mateixos, sinó també per a la resta de la societat."
+        ]
+      }
+    },
+    {
+      "id": "ce-5",
+      "codigoOficial": "5",
+      "enunciado": {
+        "ca": "Treballar de forma col·laborativa en equips diversos, aplicant habilitats de coordinació, comunicació, emprenedoria i repartiment equilibrat de responsabilitats, per predir les conseqüències dels avenços científics i la seva influència sobre la preservació de la salut i el desenvolupament mediambiental sostenible."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+        "paginas": [
+          49
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "Aquesta competència específica implica que l’alumnat desenvolupi una actitud compromesa amb el treball experimental i el desenvolupament de projectes de recerca en equip, que adopti certes posicions ètiques i que sigui conscient dels compromisos socials que això comporta.",
+          "També implica el treball actiu integrat amb la lectura, l’escriptura, l’expressió oral i l’ús de la tecnologia i les matemàtiques. El desenvolupament de totes aquestes destreses de forma integral té molt més sentit si es duu a terme en col·laboració dins d’un grup divers que respecti les diferències de gènere, orientació, ideologia, etc., en què formen part la cooperació, la comunicació, el debat i el repartiment consensuat de responsabilitats. Les idees que es plantegen en el treball d’aquests equips són validades mitjançant l’argumentació; cal l’acord comú perquè el col·lectiu les accepti, igual que succeeix a la comunitat científica, en què el consens és un requisit per a l’acceptació universal dels nous experiments, idees i descobriments.",
+          "Així mateix, cal destacar els avantatges de desenvolupar el treball col·laboratiu per la interdependència positiva entre els membres de l’equip, la complementarietat, la responsabilitat compartida, l’avaluació grupal, etc., que es fomenten a través del desenvolupament d’aquesta competència específica."
+        ]
+      }
+    },
+    {
+      "id": "ce-6",
+      "codigoOficial": "6",
+      "enunciado": {
+        "ca": "Participar de forma activa en l’aplicació col·lectiva i progressiva del coneixement científic, al seu entorn quotidià i proper, per actuar com a agents crítics en l’anàlisi i la difusió del pensament científic i la informació científica i tecnològica, i valorar la preservació del medi ambient i la salut pública i el desenvolupament social igualitari i sostenible."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+        "paginas": [
+          49,
+          50
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "Aquesta competència específica pretén desenvolupar en l’alumnat la capacitat de decidir amb criteris científicament fonamentats i valorar la repercussió tècnica, social, econòmica i mediambiental de les diferents aplicacions que tenen els avenços, les investigacions i els descobriments de la comunitat científica en el transcurs de la història, amb la finalitat de formar ciutadans i ciutadanes competents compromesos amb el món on viuen. El coneixement i l’explicació dels aspectes més importants per a la societat de la ciència i la tecnologia permet valorar críticament quines són les seves repercussions, i així afavorir en l’alumnat la presa de decisions sobre els usos adequats dels mitjans i productes científics i tecnològics que la societat posa a la seva disposició.",
+          "Aquesta competència específica es desenvolupa a través de la participació activa de l’alumnat en projectes que involucren la presa de decisions i l’execució d’accions científicament fonamentades en la seva vida quotidiana i el seu entorn social. Amb això millora la consciència social de la ciència, la qual és necessària per construir una societat del coneixement més avançada."
+        ]
+      }
+    }
+  ],
+  "desarrollos": [
+    {
+      "curso": 1,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-1-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "ca": "Aplicar les lleis i les teories científiques en l’anàlisi de fenòmens fisicoquímics quotidians, comprenent les causes que els produeixen i explicant-les utilitzant una diversitat de suports i mitjans de comunicació."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              46
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "ca": "Resoldre problemes fisicoquímics plantejats a partir de situacions quotidianes, aplicant les lleis i les teories científiques per proposar i argumentar possibles solucions, expressant adequadament els resultats."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              46
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-3",
+          "codigoOficial": "1.3",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "ca": "Identificar situacions locals o globals problemàtiques a l’entorn quotidià, emprendre iniciatives i cercar solucions sostenibles des de la física i la química, analitzant críticament l’impacte produït en la societat i en el medi ambient."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              46
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "ca": "Formular i verificar hipòtesis com a respostes a diferents problemes i observacions, utilitzant de manera adient el treball experimental, la indagació, la cerca d’evidències i el raonament logicomatemàtic."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              47
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-2",
+          "codigoOficial": "2.2",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "ca": "Utilitzar diferents mètodes per trobar la resposta a una sola qüestió o observació, confrontant els resultats obtinguts per garantir-ne la coherència i la fiabilitat."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              47
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-3",
+          "codigoOficial": "2.3",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "ca": "Integrar, les lleis, les teories i els models científics en el desenvolupament del procés de validació de les hipòtesis formulades, aplicant relacions qualitatives i quantitatives entre les diferents variables, de manera que el procés sigui més fiable i coherent amb el coneixement científic adquirit."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              47
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "ca": "Utilitzar i relacionar de manera rigorosa el sistema internacional d’unitats (SI) i altres sistemes d’unitats, emprant correctament la seva notació i les seves equivalències, per fer possible una comunicació efectiva amb tota la comunitat científica."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              47
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-2",
+          "codigoOficial": "3.2",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "ca": "Anomenar i formular correctament substàncies simples, ions i compostos químics inorgànics i orgànics utilitzant les normes de la Unió Internacional de Química Pura i Aplicada (IUPAC), com a part d’un llenguatge integrador i universal per a tota la comunitat científica."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              47
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-3",
+          "codigoOficial": "3.3",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "ca": "Emprar diferents formats per interpretar i expressar informació relativa a un procés fisicoquímic concret, relacionant i extraient la informació més rellevant de cada format per a la resolució d’un problema."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              48
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-4",
+          "codigoOficial": "3.4",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "ca": "Aplicar els coneixements adquirits a l’experimentació científica en el laboratori o en altres entorns, posant especial atenció a l’ús correcte dels materials, dels aparells de mesura i de recollida de dades, així com a les normes de seguretat pròpies del treball experimental."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              48
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-1",
+          "codigoOficial": "4.1",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "ca": "Interactuar amb altres membres de la comunitat educativa, mitjançant diferents entorns d’aprenentatge, reals i virtuals, utilitzant de forma autònoma i eficient recursos variats, analògics i digitals, de forma rigorosa i respectuosa i analitzant críticament totes les aportacions."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              48
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-2",
+          "codigoOficial": "4.2",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "ca": "Treballar de forma autònoma i versàtil, individualment i en equip, en la consulta d’informació i la creació de continguts, utilitzant amb criteri i rigor les fonts i les eines més adequades, per millorar l’aprenentatge propi i el col·lectiu."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              48
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-1",
+          "codigoOficial": "5.1",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "ca": "Participar de manera activa en la construcció del coneixement científic, evidenciant la presència de la interacció, la cooperació i l’avaluació entre iguals, per millorar la capacitat de qüestionament, la reflexió i el debat en assolir el consens en la resolució d’un problema o d’una situació d’aprenentatge."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              49
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-2",
+          "codigoOficial": "5.2",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "ca": "Construir i produir coneixements per mitjà del treball col·lectiu, mitjançant l’anàlisi, la discussió i la síntesi, per obtenir com a resultats productes representats en informes, pòsters, presentacions, articles científics o de divulgació, etc."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              49
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-3",
+          "codigoOficial": "5.3",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "ca": "Debatre, de manera informada i argumentada, sobre les diferents qüestions mediambientals, socials i ètiques relacionades amb el desenvolupament de les ciències, per aconseguir un consens sobre l’impacte d’aquests avenços i proposar solucions creatives en comú a les qüestions plantejades."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              49
+            ]
+          }
+        },
+        {
+          "id": "cri-1-6-1",
+          "codigoOficial": "6.1",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "ca": "Identificar i argumentar científicament les repercussions de les accions que l’alumnat emprèn en la seva vida quotidiana, analitzant com la física i la química poden ajudar a millorar-les com a manera de participar activament en la construcció d’una societat igualitària, saludable i sostenible."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              50
+            ]
+          }
+        },
+        {
+          "id": "cri-1-6-2",
+          "codigoOficial": "6.2",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "ca": "Detectar les necessitats de la societat sobre les quals s’aplicaran els coneixements científics adequats que ajudin a millorar-la, incidint especialment en aspectes com la resolució dels grans reptes ambientals, el desenvolupament sostenible i la preservació de la salut."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+            "paginas": [
+              50
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "ca": "Enllaç químic i estructura de la matèria"
+          },
+          "saberes": [
+            {
+              "id": "FQ.1.A.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Identificació i argumentació del desenvolupament de la taula periòdica. Reconeixement i valoració de les contribucions històriques en la seva elaboració i de la importància com a eina predictiva de les propietats dels elements. Relació dels elements amb els seus usos quotidians i problemàtiques associades a l’augment de la demanda actual d’alguns elements."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  50,
+                  51
+                ]
+              }
+            },
+            {
+              "id": "FQ.1.A.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Descripció de l’estructura electrònica dels àtoms i anàlisi de la interacció amb la radiació electromagnètica. Explicació de la posició d’un element a la taula periòdica i de la similitud en les propietats dels elements químics de cada grup en situacions reals."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  51
+                ]
+              }
+            },
+            {
+              "id": "FQ.1.A.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Aplicació de teories sobre l’estabilitat dels àtoms i dels ions. Predicció de la formació d’enllaços entre els elements, representació d’aquests enllaços i deducció de les propietats de les substàncies químiques, sobretot de substàncies d’ús quotidià. Relació entre propietats i estructura. Comprovació mitjançant l’observació i l’experimentació."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  51
+                ]
+              }
+            },
+            {
+              "id": "FQ.1.A.4",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Ús de la nomenclatura de substàncies simples, ions i compostos químics inorgànics. Relació amb la composició, les propietats, l’estructura de les substàncies i les aplicacions a la vida quotidiana."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  51
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "ca": "Reaccions químiques"
+          },
+          "saberes": [
+            {
+              "id": "FQ.1.B.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Interpretació i aplicació de les lleis fonamentals de la química. Relacions estequiomètriques en les reaccions químiques i en la composició dels compostos. Resolució de qüestions quantitatives relacionades amb la química a la vida quotidiana i en contextos rellevants socialment."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  51
+                ]
+              }
+            },
+            {
+              "id": "FQ.1.B.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Identificació i classificació de les reaccions químiques. Relacions entre la química i alguns aspectes importants de la societat actual, com la conservació del medi ambient i el desenvolupament de fàrmacs. Identificació i investigació de reaccions químiques de la vida quotidiana, com les reaccions àcid-base i les reaccions redox (com les combustions)."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  51
+                ]
+              }
+            },
+            {
+              "id": "FQ.1.B.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Càlcul de quantitats de matèria en sistemes fisicoquímics concrets, com gasos ideals o dissolucions. Investigació i interpretació de les seves propietats i de les variables mesurables pròpies del seu estat en situacions de la vida quotidiana i en contextos rellevants socialment."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  51
+                ]
+              }
+            },
+            {
+              "id": "FQ.1.B.4",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Aplicació de l’estequiometria de les reaccions químiques en els processos industrials més significatius de l’enginyeria química. Paràmetres mediambientals, com la petjada de carboni."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  51
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "C",
+          "nombre": {
+            "ca": "Química orgànica"
+          },
+          "saberes": [
+            {
+              "id": "FQ.1.C.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Identificació i comparació de propietats físiques i químiques generals dels compostos orgànics a partir de les estructures químiques dels seus grups funcionals. Generalitats en les diferents sèries homòlogues. Aplicacions, en especial en contextos propers a l’alumnat i en situacions reals."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  51
+                ]
+              }
+            },
+            {
+              "id": "FQ.1.C.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Aplicació de les regles de la IUPAC per formular i anomenar correctament alguns compostos orgànics monofuncionals i polifuncionals (hidrocarburs, compostos oxigenats i compostos nitrogenats). Establiment de connexions amb els productes en què es troben els compostos formulats. Usos amb relació a la vida quotidiana i a qüestions d’interès ecosocial."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  51
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "D",
+          "nombre": {
+            "ca": "Cinemàtica"
+          },
+          "saberes": [
+            {
+              "id": "FQ.1.D.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Anàlisi, càlcul i representació gràfica de l’evolució de les variables cinemàtiques en funció del temps en els diferents moviments que pot tenir un objecte, amb forces externes o sense. Resolució de situacions reals relacionades amb la física i l’entorn quotidià."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  51
+                ]
+              }
+            },
+            {
+              "id": "FQ.1.D.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Descripció de les variables que influeixen en el moviment rectilini i el circular: magnituds i unitats emprades. Anàlisi qualitativa i quantitativa de moviments quotidians que presenten aquests tipus de trajectòria."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  51
+                ]
+              }
+            },
+            {
+              "id": "FQ.1.D.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Descripció i argumentació de la relació de la trajectòria d’un moviment compost amb les magnituds que el descriuen."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  52
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "E",
+          "nombre": {
+            "ca": "Estàtica i dinàmica"
+          },
+          "saberes": [
+            {
+              "id": "FQ.1.E.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Predicció, a partir de la composició vectorial, del comportament estàtic o dinàmic d’una partícula i un sòlid rígid sota l’acció d’un parell de forces."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  52
+                ]
+              }
+            },
+            {
+              "id": "FQ.1.E.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Descripció i argumentació de la relació entre la mecànica vectorial aplicada sobre una partícula o un sòlid rígid amb el seu estat de repòs o moviment. Aplicacions estàtiques o dinàmiques de la física en altres camps, com l’enginyeria o l’esport."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  52
+                ]
+              }
+            },
+            {
+              "id": "FQ.1.E.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Interpretació de les lleis de la dinàmica en termes de magnituds com el moment lineal i l’impuls mecànic. Aplicacions al món real i en situacions contextualitzades (esports, mobilitat, etc.)."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  52
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "F",
+          "nombre": {
+            "ca": "Energia"
+          },
+          "saberes": [
+            {
+              "id": "FQ.1.F.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Aplicació dels conceptes de treball i potència. Elaboració d’hipòtesis sobre el consum energètic de sistemes mecànics o elèctrics de l’entorn quotidià i el seu rendiment."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  52
+                ]
+              }
+            },
+            {
+              "id": "FQ.1.F.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Càlcul de l’energia potencial i l’energia cinètica d’un sistema senzill. Aplicació a la conservació de l’energia mecànica en sistemes conservatius i no conservatius. Estudi de les causes que produeixen el moviment dels objectes al món real."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  52
+                ]
+              }
+            },
+            {
+              "id": "FQ.1.F.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Anàlisi de les variables termodinàmiques d’un sistema en funció de les condicions. Determinació de les variacions de temperatura que experimenta i les transferències d’energia que es produeixen amb el seu entorn."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+                "paginas": [
+                  52
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "introduccionSaberes": {
+        "parrafos": {
+          "ca": [
+            "Els sabers, entesos com el conjunt de coneixements, destreses, valors i actituds, es formulen amb relació a contextos en què es pot desenvolupar l’aprenentatge competencial. Per tal de facilitar els aprenentatges i el desenvolupament de les competències específiques corresponents, el professorat pot valorar la possibilitat d’organitzar els sabers de la matèria a partir de situacions.",
+            "Les situacions permeten programar el curs de qualsevol nivell o matèria a partir d’una col·lecció o seqüència de reptes, contextos i circumstàncies del món real, dels quals deriven preguntes que cal contestar i que entrellacen els sabers (és a dir, els coneixements, les destreses, els valors i les actituds) amb les capacitats que sustenten l’enfocament competencial dels aprenentatges. Això modifica la planificació habitual d’adquisició de sabers i competències basada en la lògica acadèmica pròpia de les àrees de coneixement o matèries, plasmada en la seqüència tradicional dels temes disciplinaris. Es pretén acostar-se a la lògica de l’aprenent o aprenenta per donar sentit als seus aprenentatges a partir de la seqüència de contextos rellevants plasmats en les situacions."
+          ]
+        },
+        "procedencia": {
+          "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+          "paginas": [
+            50
+          ]
+        }
+      }
+    }
+  ],
+  "revision": {
+    "estado": "revisado",
+    "fuenteComprobada": true,
+    "fechaUltimaRevision": "2026-12-13",
+    "metodo": "Extracción por coordenadas, cotejo con Poppler e inspección visual.",
+    "notas": [
+      "Los números de criterios proceden de la fuente salvo las normalizaciones documentadas. Las abreviaturas de materias y los identificadores de saber son referencias internas.",
+      "Las listas de referencias a descriptores y saberes quedan vacías cuando la fuente carece de vínculos individuales."
+    ]
+  }
+}

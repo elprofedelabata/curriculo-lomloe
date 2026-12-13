@@ -49,6 +49,7 @@ const incidents = incidentMarkdowns.flatMap(parseIncidents);
 const matters = [];
 const openOptions = [];
 const referredScopes = [];
+const stageTransitions = new Map();
 const sourceCatalogs = new Map();
 
 const territoryDirectories = [...new Set((await Promise.all(
@@ -166,6 +167,14 @@ for (const territoryCode of territoryDirectories) {
     } catch (error) {
       if (error.code !== "ENOENT") throw error;
     }
+    const transitionPath = `data/${territoryCode}/${stage}/implantacion.json`;
+    try {
+      const { territorio, etapa, aplicableDesdeCurso, versiones } = JSON.parse(await readFile(resolve(root, transitionPath), "utf8"));
+      if (territorio !== territoryCode || etapa !== stage) throw new Error("Territorio o etapa incoherentes en " + transitionPath);
+      stageTransitions.set(`${territoryCode}/${stage}`, { fichaPath: transitionPath, aplicableDesdeCurso, versiones });
+    } catch (error) {
+      if (error.code !== "ENOENT") throw error;
+    }
   }
 }
 
@@ -174,6 +183,7 @@ const stages = [...sourceCatalogs.entries()].flatMap(([territoryCode, sourceCata
   return stageCodes.map((stage) => {
     const stageMatters = matters.filter((matter) => matter.territorio === territoryCode && matter.etapa === stage);
     const stageIncidents = incidents.filter((incident) => incident.territorio === territoryCode && incident.etapa === stage);
+    const transition = stageTransitions.get(`${territoryCode}/${stage}`);
     const revisions = stageMatters.map((matter) => matter.revision?.fechaUltimaRevision).filter(Boolean).sort();
     return {
       territorio: territoryCode,
@@ -185,6 +195,7 @@ const stages = [...sourceCatalogs.entries()].flatMap(([territoryCode, sourceCata
       materias: stageMatters.length,
       optativasAbiertas: openOptions.filter((option) => option.territorio === territoryCode && option.etapa === stage).length,
       ambitosPorRemision: referredScopes.filter((scope) => scope.territorio === territoryCode && scope.etapa === stage).length,
+      ...(transition ? { implantacion: transition } : {}),
       incidencias: stageIncidents.length,
       fuentes: sourceCatalog.documentos.filter((source) => source.etapas.includes(stage)).length,
       ultimaRevision: revisions.at(-1) || sourceCatalog.fechaActualizacion,

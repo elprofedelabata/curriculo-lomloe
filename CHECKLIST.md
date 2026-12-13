@@ -13,7 +13,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 
 ## Progreso global
 
-- **Currículos terminados en total:** 845.
+- **Currículos terminados en total:** 907.
 - **Extraídos pendientes de revisión:** 0.
 - **Referencias documentadas de Andalucía, Aragón, Asturias e Illes Balears:** 401 (398 currículos con desarrollo cerrado y 3 optativas de desarrollo abierto)
 - **Currículos terminados en esas cuatro comunidades:** 398 de 398
@@ -29,7 +29,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 
 - **Castilla y León:** fuentes oficiales de las cinco etapas archivadas y 103 referencias inventariadas, incluida la ficha de Lengua y Cultura Gallega. Los 102 JSON curriculares de Infantil, Primaria, ESO y Diversificación, Bachillerato y los ámbitos comunes de CFGB están extraídos, cotejados y revisados, con 281 decisiones confirmadas y aplicadas. Las cinco etapas quedan completadas dentro del alcance del proyecto.
 
-- **Cataluña:** fuentes oficiales de las cinco etapas recopiladas en siete PDF del DOGC, incluidas las modificaciones de Educación Básica y Bachillerato y sus publicaciones judiciales. Infantil tiene cuatro ejes extraídos, cotejados y revisados, con 11 competencias, 46 criterios y 196 saberes; las cinco decisiones de normalización están confirmadas y aplicadas. Primaria tiene diez áreas extraídas, cotejadas y revisadas. ESO tiene 27 currículos revisados y tres fichas de Diversificación. Las nueve decisiones de revisión están confirmadas. Bachillerato y CFGB siguen pendientes de extracción.
+- **Cataluña:** fuentes oficiales de las cinco etapas recopiladas en siete PDF del DOGC, incluidas las modificaciones de Educación Básica y Bachillerato y sus publicaciones judiciales. Infantil tiene cuatro ejes extraídos, cotejados y revisados, con 11 competencias, 46 criterios y 196 saberes; las cinco decisiones de normalización están confirmadas y aplicadas. Primaria tiene diez áreas extraídas, cotejadas y revisadas. ESO tiene 27 currículos revisados y tres fichas de Diversificación. Las nueve decisiones de revisión están confirmadas. Bachillerato cuenta con 62 currículos publicados, siete versiones de segundo con aplicación desde 2027/2028 y 15 fichas de optativas trimestrales. CFGB sigue pendiente de extracción.
 
 ## Andalucía
 
@@ -1330,8 +1330,76 @@ Los 27 JSON incorporan el Decreto 480/2024 y las opciones de Matemáticas de cua
 - [x] Tecnologia — [JSON revisado](data/es-ct/eso/materias/tecnologia.json)
 - [x] Diversificación — [tres fichas informativas](data/es-ct/eso/ambitos-por-remision.json).
 
+### Bachillerato — revisado
+
+62 JSON para 2026/2027, siete versiones de segundo desde 2027/2028 y 15 optativas de concreción de centro. [Informe](sources/es-ct/REVISION-BACHILLERATO.md). [Incidencias](incidencias/es-ct.md#bachillerato--incidencias-revisadas).
+
+- [x] Ampliació de Biologia — [JSON revisado](data/es-ct/bachillerato/materias/ampliacio-de-biologia.json)
+- [x] Ampliació de Física — [JSON revisado](data/es-ct/bachillerato/materias/ampliacio-de-fisica.json)
+- [x] Ampliació de Geologia i Ciències Ambientals — [JSON revisado](data/es-ct/bachillerato/materias/ampliacio-de-geologia-i-ciencies-ambientals.json)
+- [x] Ampliació de Química — [JSON revisado](data/es-ct/bachillerato/materias/ampliacio-de-quimica.json)
+- [x] Anàlisi Musical — [JSON revisado](data/es-ct/bachillerato/materias/analisi-musical.json)
+- [x] Arts Escèniques — [JSON revisado](data/es-ct/bachillerato/materias/arts-esceniques.json)
+- [x] Biologia, Geologia i Ciències Ambientals — [JSON revisado](data/es-ct/bachillerato/materias/biologia-geologia-i-ciencies-ambientals.json)
+- [x] Biologia II — [JSON revisado](data/es-ct/bachillerato/materias/biologia.json)
+- [x] Biomedicina — [JSON revisado](data/es-ct/bachillerato/materias/biomedicina.json)
+- [x] Ciències Generals — [JSON revisado](data/es-ct/bachillerato/materias/ciencies-generals.json)
+- [x] Cor i Tècnica Vocal — [JSON revisado](data/es-ct/bachillerato/materias/cor-i-tecnica-vocal.json)
+- [x] Creació Fotogràfica i Cinema — [JSON revisado](data/es-ct/bachillerato/materias/creacio-fotografica-i-cinema.json)
+- [x] Cultura Audiovisual — [JSON revisado](data/es-ct/bachillerato/materias/cultura-audiovisual.json)
+- [x] Dibuix Artístic — [JSON revisado](data/es-ct/bachillerato/materias/dibuix-artistic.json)
+- [x] Dibuix Tècnic Aplicat a les Arts Plàstiques i el Disseny — [JSON revisado](data/es-ct/bachillerato/materias/dibuix-tecnic-aplicat-a-les-arts-plastiques-i-el-disseny.json)
+- [x] Dibuix Tècnic — [JSON revisado](data/es-ct/bachillerato/materias/dibuix-tecnic.json)
+- [x] Disseny — [JSON revisado](data/es-ct/bachillerato/materias/disseny.json)
+- [x] Economia, Emprenedoria i Activitat Empresarial — [JSON revisado](data/es-ct/bachillerato/materias/economia-emprenedoria-i-activitat-empresarial.json)
+- [x] Economia — [JSON revisado](data/es-ct/bachillerato/materias/economia.json)
+- [x] Educació Física — [JSON revisado](data/es-ct/bachillerato/materias/educacio-fisica.json)
+- [x] Funcionament de l’Empresa i Disseny de Models de Negoci — [JSON revisado](data/es-ct/bachillerato/materias/empresa-i-disseny-de-models-de-negoci.json)
+- [x] Estada a l’Empresa — [JSON revisado](data/es-ct/bachillerato/materias/estada-a-lempresa.json)
+- [x] Filosofia — [JSON revisado](data/es-ct/bachillerato/materias/filosofia.json)
+- [x] Física i Química — [JSON revisado](data/es-ct/bachillerato/materias/fisica-i-quimica.json)
+- [x] Física II — [JSON revisado](data/es-ct/bachillerato/materias/fisica.json)
+- [x] Fonaments Artístics — [JSON revisado](data/es-ct/bachillerato/materias/fonaments-artistics.json)
+- [x] Formació i Orientació Personal i Professional — [JSON revisado](data/es-ct/bachillerato/materias/formacio-i-orientacio-personal-i-professional.json)
+- [x] Funcionament de l’Empresa — [JSON revisado](data/es-ct/bachillerato/materias/funcionament-de-lempresa.json)
+- [x] Geografia — [JSON revisado](data/es-ct/bachillerato/materias/geografia.json)
+- [x] Geologia i Ciències Ambientals II — [JSON revisado](data/es-ct/bachillerato/materias/geologia-i-ciencies-ambientals.json)
+- [x] Grec I — [JSON revisado](data/es-ct/bachillerato/materias/grec-i.json)
+- [x] Llengua i Cultura Gregues II — [JSON revisado](data/es-ct/bachillerato/materias/grec-ii.json)
+- [x] Història de la Filosofia — [JSON revisado](data/es-ct/bachillerato/materias/historia-de-la-filosofia.json)
+- [x] Història de la Música i de la Dansa — [JSON revisado](data/es-ct/bachillerato/materias/historia-de-la-musica-i-de-la-dansa.json)
+- [x] Història de l’Art — [JSON revisado](data/es-ct/bachillerato/materias/historia-de-lart.json)
+- [x] Història del Món Contemporani — [JSON revisado](data/es-ct/bachillerato/materias/historia-del-mon-contemporani.json)
+- [x] Història — [JSON revisado](data/es-ct/bachillerato/materias/historia.json)
+- [x] Literatura Castellana — [JSON revisado](data/es-ct/bachillerato/materias/literatura-castellana.json)
+- [x] Literatura Catalana — [JSON revisado](data/es-ct/bachillerato/materias/literatura-catalana.json)
+- [x] Literatura Dramàtica — [JSON revisado](data/es-ct/bachillerato/materias/literatura-dramatica.json)
+- [x] Literatura Universal — [JSON revisado](data/es-ct/bachillerato/materias/literatura-universal.json)
+- [x] Llatí I — [JSON revisado](data/es-ct/bachillerato/materias/llati-i.json)
+- [x] Llengua i Cultura Llatines II — [JSON revisado](data/es-ct/bachillerato/materias/llati-ii.json)
+- [x] Llengua Castellana i Literatura — [JSON revisado](data/es-ct/bachillerato/materias/llengua-castellana-i-literatura.json)
+- [x] Llengua Catalana i Literatura — [JSON revisado](data/es-ct/bachillerato/materias/llengua-catalana-i-literatura.json)
+- [x] Llengua Estrangera — [JSON revisado](data/es-ct/bachillerato/materias/llengua-estrangera.json)
+- [x] Llenguatge i Pràctica Musical — [JSON revisado](data/es-ct/bachillerato/materias/llenguatge-i-practica-musical.json)
+- [x] Llenguatges Artístics Contemporanis — [JSON revisado](data/es-ct/bachillerato/materias/llenguatges-artistics-contemporanis.json)
+- [x] Matemàtiques Aplicades a les Ciències Socials — [JSON revisado](data/es-ct/bachillerato/materias/matematiques-aplicades-a-les-ciencies-socials.json)
+- [x] Matemàtiques Generals — [JSON revisado](data/es-ct/bachillerato/materias/matematiques-generals.json)
+- [x] Matemàtiques — [JSON revisado](data/es-ct/bachillerato/materias/matematiques.json)
+- [x] Món Clàssic — [JSON revisado](data/es-ct/bachillerato/materias/mon-classic.json)
+- [x] Moviments Culturals i Artístics — [JSON revisado](data/es-ct/bachillerato/materias/moviments-culturals-i-artistics.json)
+- [x] Programació — [JSON revisado](data/es-ct/bachillerato/materias/programacio.json)
+- [x] Projecte de Comissariat d’Exposicions — [JSON revisado](data/es-ct/bachillerato/materias/projecte-de-comissariat-dexposicions.json)
+- [x] Projectes Artístics — [JSON revisado](data/es-ct/bachillerato/materias/projectes-artistics.json)
+- [x] Psicologia — [JSON revisado](data/es-ct/bachillerato/materias/psicologia.json)
+- [x] Química II — [JSON revisado](data/es-ct/bachillerato/materias/quimica.json)
+- [x] Segona Llengua Estrangera — [JSON revisado](data/es-ct/bachillerato/materias/segona-llengua-estrangera.json)
+- [x] Tècniques d’Expressió Graficoplàstica — [JSON revisado](data/es-ct/bachillerato/materias/tecniques-dexpressio-graficoplastica.json)
+- [x] Tecnologia i Enginyeria — [JSON revisado](data/es-ct/bachillerato/materias/tecnologia-i-enginyeria.json)
+- [x] Volum — [JSON revisado](data/es-ct/bachillerato/materias/volum.json)
+- [x] [Implantación y versiones de segundo](data/es-ct/bachillerato/implantacion.json).
+- [x] [Optativas trimestrales](data/es-ct/bachillerato/optativas-abiertas.json).
+
 ### Próximas etapas
-- [ ] Inventariar y extraer Bachillerato, diferenciando las versiones aplicables en 2026/2027 y 2027/2028.
 - [ ] Extraer los dos ámbitos comunes de CFGB.
 
 Antes de extraer CFGB se volverá a consultar el [proyecto de segunda modificación](https://governobert.gencat.cat/ca/transparencia/normativa-i-informacio-interes-juridic/normativa/normativa-en-tramit/edu/en-tramit/dmod175-2), que a 13 de diciembre de 2026 sigue en tramitación.

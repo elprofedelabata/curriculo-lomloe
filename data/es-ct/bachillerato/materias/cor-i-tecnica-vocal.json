@@ -1,0 +1,917 @@
+{
+  "$schema": "../../../../schemas/materia.schema.json",
+  "schemaVersion": "0.12.0",
+  "id": "es-ct.bachillerato.cor-i-tecnica-vocal",
+  "territorio": "es-ct",
+  "etapa": "bachillerato",
+  "materia": {
+    "codigo": "CTV",
+    "nombre": {
+      "ca": "Cor i Tècnica Vocal"
+    },
+    "cursos": [
+      {
+        "curso": 1,
+        "caracter": "modalidad"
+      },
+      {
+        "curso": 2,
+        "caracter": "modalidad"
+      }
+    ]
+  },
+  "vigencia": {
+    "entradaEnVigor": "2022-09-23",
+    "hasta": null,
+    "estado": "vigente",
+    "aplicableDesdeCurso": "2022/2023"
+  },
+  "fuentes": [
+    {
+      "id": "es-ct-bachillerato-decreto-171-2022",
+      "tipo": "decreto",
+      "titulo": "DECRET 171/2022, de 20 de setembre, d'ordenació dels ensenyaments de batxillerat.",
+      "publicacion": "Diari Oficial de la Generalitat de Catalunya",
+      "urlOficial": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=1927851&type=01",
+      "urlVerificacion": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=938056",
+      "anexo": "2",
+      "paginasMateria": {
+        "desde": 81,
+        "hasta": 87
+      },
+      "numero": "8758",
+      "cve": "CVE-DOGC-A-22263095-2022",
+      "fechaPublicacion": "2022-09-22"
+    },
+    {
+      "id": "es-ct-bachillerato-decreto-103-2026",
+      "tipo": "decreto",
+      "titulo": "Decret 103/2026, de 7 de juliol, de modificació del Decret 171/2022, de 20 de setembre, d'ordenació dels ensenyaments de batxillerat",
+      "publicacion": "Diari Oficial de la Generalitat de Catalunya",
+      "urlOficial": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=2160545&type=01",
+      "urlVerificacion": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1049336",
+      "anexo": "Artículo 10.2 y disposición final primera",
+      "paginasMateria": {
+        "desde": 8,
+        "hasta": 8
+      },
+      "numero": "9704",
+      "cve": "CVE-DOGC-A-26189039-2026",
+      "fechaPublicacion": "2026-07-09"
+    }
+  ],
+  "introduccion": {
+    "ca": [
+      "La veu és un instrument natural, propi dels éssers humans. Amb el control de la fonació i l’entonació s’aconsegueix la combinació de música i paraula d’una manera ordenada, generant el cant, que ha estat des dels inicis de la humanitat un dels més valuosos modes d’expressió de sentiments i emocions.",
+      "Cantar és natural en l’ésser humà i la utilització de la veu com a instrument aporta una vasta capacitat expressiva ja que no comporta una iniciació tècnica tan complexa com amb la majoria dels instruments i permet abordar amb relativa facilitat una gran quantitat de peces musicals de molt diversos estils.",
+      "Amb la interpretació vocal d’una obra, l’alumnat integra l’ús pràctic dels diferents llenguatges musicals amb un aportament emocional i comunicatiu. És una oportunitat per explorar i experimentar diferents manifestacions culturals i traslladar a la pràctica el que s’ha treballat en cursos anteriors com una aplicació dels coneixements del llenguatge musical adquirits, interpretant varietat de músiques de diferents períodes històrics, cultures i estils.",
+      "Amb el treball de la tècnica vocal l’alumnat aprendrà a controlar la seva fisiognomia, tant en el pla intern (respiració, fonació i projecció vocal) com en relació amb els hàbits posturals i moviments corporals, que poden acompanyar a la interpretació, i podrà reproduir una peça musical tornant a dotar-la de vida, posant en relleu les emocions, sensacions o idees que com a intèrpret o intèrprets vulguin transmetre.",
+      "La matèria de Cor es divideix en dos cursos, i el segon és la continuació i el perfeccionament del que s’ha treballat en l’anterior. El seu caràcter eminentment pràctic li permet esdevenir un espai on desenvolupar i millorar l’habilitat d’interpretar mitjançant la veu, per fer propi un repertori extens i variat en el qual l’alumnat posi en pràctica el que ha après en altres matèries que cursa simultàniament o ha cursat.",
+      "Prenent com a referència la competència clau 8 (consciència i expressió culturals), s’han establert cinc competències específiques basades en tres processos: desenvolupament de tècniques d’interpretació vocal, la pràctica vocal en grup i el desenvolupament de la cultura musical al voltant de la tradició coral en diversos contextos culturals i històrics.",
+      "D’altra banda, desenvolupar la capacitat dels estudiants per produir els seus propis projectes afavoreix l’autonomia i la creativitat i connecta àrees del coneixement adquirides de manera formal i informal, i apropa les situacions de l’aula a la realitat.",
+      "Les competències específiques busquen desenvolupar la consciència i les expressions culturals exposant l’alumnat a nombroses referències culturals.",
+      "Aquesta matèria ha de contribuir a capacitar l’alumnat per fer una gestió eficaç de la informació en els processos de selecció, reelaboració i construcció de coneixement. L’enfocament que s’adopti ha de capacitar els estudiants per aplicar de manera integrada els sabers desenvolupats, ja sigui en la producció de textos que responguin a un format i una situació determinats o en el disseny d’una recerca experimental aplicada a la comprovació d’una hipòtesi o el desenvolupament de solucions a problemes aplicats en contextos diversos, entre d’altres. De la mateixa manera, la matèria ha de fer possible que, partint dels aprenentatges desenvolupats i de la capacitat d’argumentació, amb criteris lògics i ètics, l’alumnat adopti una posició convenientment justificada i prengui decisions coherents davant d’una problemàtica social, política, econòmica, ambiental, sanitària o científica.",
+      "Les competències s’han de treballar a partir de situacions d’aprenentatge, en contextos reals o significatius, que convidin l’alumnat a la reflexió, la col·laboració i l’acció.",
+      "L’assoliment de les competències específiques constitueix la base per a l’avaluació competencial de l’alumnat i es valorarà a través dels criteris d’avaluació. No hi ha una vinculació unívoca i directa entre criteris d’avaluació i sabers. Les competències específiques s’avaluaran mitjançant la posada en acció de diferents sabers, en diferents situacions, proporcionant la flexibilitat necessària per establir connexions entre si. En un enfocament competencial, els criteris d’avaluació i els sabers es vertebren al voltant de les competències específiques.",
+      "Els criteris d’avaluació, vinculats directament a les competències específiques, expliciten l’avaluació de les capacitats i els sabers que cal desenvolupar, mesuren el grau de desenvolupament d’aquestes competències i concreten els aprenentatges que volem identificar en l’alumnat i la manera de fer-ho. El professorat ha de contextualitzar i flexibilitzar aquests criteris d’acord amb les circumstàncies de la seva activitat.",
+      "Els criteris d’avaluació plantejats serveixen per determinar si les competències específiques de les quals deriven són assolides i, per tant, contribueixen a l’assoliment dels aprenentatges competencials esperables.",
+      "Per a això, la programació de la matèria ha de considerar els processos d’avaluació com a fonts d’informació que possibilitin l’observació i la valoració dels processos d’aprenentatge. La programació també ha de recollir el nivell de desenvolupament competencial i el grau d’acompliment de les competències.",
+      "Els sabers bàsics estan dividits en dos blocs: tècnica vocal i pràctica de conjunt, tant per al primer curs com per al segon. Molts dels sabers són compartits i només varia el grau de complexitat en el qual s’han de treballar i desenvolupar."
+    ]
+  },
+  "competenciasEspecificas": [
+    {
+      "id": "ce-1",
+      "codigoOficial": "1",
+      "enunciado": {
+        "ca": "Determinar les característiques estilístiques de les obres vocals, mitjançant l’anàlisi crítica per interpretar-les d’acord amb la intencionalitat del compositor i amb la identitat i el context de l’intèrpret."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+        "paginas": [
+          82,
+          83
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "La música vocal es manifesta com una de les formes d’expressió artística i la seva evolució reflecteix el desenvolupament de les condicions econòmiques, socials i històriques de la construcció i la representació en cada grup humà. Conèixer mitjançant la pràctica les característiques que fan de cadascuna de les peces musicals una expressió singular, significa utilitzar els diferents coneixements adquirits prèviament, per dotar la interpretació d’un significat que relacioni la intencionalitat del compositor o compositora amb la identitat cultural de l’intèrpret.",
+          "En aquest sentit, desenvolupar la capacitat de l’alumnat per reflexionar i traslladar les idees a l’argumentació estructurada incentiva l’ampliació de coneixements, la comprensió i la valoració crítica. El treball de la reflexió col·lectiva a l’aula permet a l’alumnat construir la seva pròpia identitat cultural, des de la base del respecte en la diversitat cultural, alhora que fomenta l’enriquiment personal per afrontar els reptes que planteja el futur en relació amb el desenvolupament i l’evolució de l’art i la cultura."
+        ]
+      }
+    },
+    {
+      "id": "ce-2",
+      "codigoOficial": "2",
+      "enunciado": {
+        "ca": "Establir les característiques i les intencionalitats de la música vocal, escoltant i visionant manifestacions de diferents estils i gèneres vocals, per desenvolupar un criteri propi sobre el valor del patrimoni coral."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+        "paginas": [
+          83
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "Els actuals mitjans tecnològics permeten accedir a un ampli espectre de manifestacions artístiques diverses sobre les seves especificitats i intencionalitats de les quals es pot reflexionar. Escoltar per aprendre, aplicant a les futures produccions i interpretacions pròpies allò que s’ha entès, reflexionat i interioritzat, és una part crucial de l’aprenentatge musical.",
+          "L’alumnat demostra tenir un coneixement musical ampli quan respon com a intèrpret, compositor i oient crític, ja que valida un enfocament de ment obert amb el qual pot justificar, de manera convincent, les seves opinions i punts de vista sobre la música i les actuacions musicals, i pot demostrar aquesta comprensió mitjançant la interpretació, la composició i la improvisació, així com analitzar i discutir sobre música."
+        ]
+      }
+    },
+    {
+      "id": "ce-3",
+      "codigoOficial": "3",
+      "enunciado": {
+        "ca": "Aplicar les diferents tècniques d’interpretació vocal mitjançant la interpretació individual i col·lectiva per desenvolupar la cura i la consciència cap al cos com a instrument musical viu."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+        "paginas": [
+          84
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "La música es presenta com un vehicle d’expressió de sentiments i emocions que, en la modalitat vocal, permet treballar aquesta expressió d’una manera més espontània, en ser la veu un instrument propi del cos humà.",
+          "Desenvolupar i aplicar les habilitats del cant per interpretar i comunicar mitjançant les arts demana que l’alumnat adopti actituds de millora per satisfer les demandes tècniques musicals que es trobi.",
+          "Amb el treball individual i grupal que permet aquesta matèria, l’alumnat podrà adquirir destreses en la pràctica de la lectura musical, aplicar tècniques vocals requerides per dotar d’expressivitat el text i resoldre, mitjançant la veu, les necessitats estilístiques que es necessitin per interpretar obres de diferents gèneres i estils. Si tenim en compte la importància d’experimentar, explorar i conèixer la relació de la música i la dansa i la seva importància en el desenvolupament emocional i vital, es comprèn que hem d’impulsar l’ús de l’expressió vocal i el moviment per afavorir el desenvolupament de la personalitat, l’autoestima i el pensament lliure i crític. Així, per mitjà de la pràctica, l’alumnat vivenciarà els beneficis que aporta poder-se expressar mitjançant el cant i l’ús sense prejudicis del cos, que l’ajudarà a valorar la cultura i les arts com a pilars bàsics per al seu desenvolupament emocional i, en definitiva, vital."
+        ]
+      }
+    },
+    {
+      "id": "ce-4",
+      "codigoOficial": "4",
+      "enunciado": {
+        "ca": "Interpretar diferents estils i gèneres musicals a través diverses agrupacions vocals, per conèixer-les i gaudir-les, a més de compartir amb el grup processos de socialització, solidaritat i compromís."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+        "paginas": [
+          84,
+          85
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "La versatilitat de la veu com a instrument musical ha fet ser present en la música vocal com a mitjà d’expressió des dels ambients més populars als més selectes, i l’evolució tècnica del cant demana poder-se abordar des de les pràctiques més elementals fins a les més altes dificultats interpretatives.",
+          "Mitjançant la interpretació de diferents propostes musicals, l’alumnat serà conscient de les capacitats físiques del cos com a instrument musical i la necessitat de desenvolupar una tècnica vocal adequada, que li permeti adaptar les enormes possibilitats sonores de la veu als diferents estils. Compartir amb els companys i companyes l’activitat de cantar fomenta la socialització i la capacitat empàtica amb els altres, en ser un punt de trobada de sensacions i emocions. Alhora, cantar en diferents tipus d’agrupacions reforça l’aprenentatge entre iguals, l’autoestima i la motivació personal.",
+          "El treball en grup de l’alumnat contribueix a fomentar el sentit de conjunt, la fluïdesa, el control tècnic i l’expressió, a més de fomentar una millora per respondre de manera creativa i imaginativa a les aportacions d’altri."
+        ]
+      }
+    },
+    {
+      "id": "ce-5",
+      "codigoOficial": "5",
+      "enunciado": {
+        "ca": "Produir projectes artístics a través d’actuacions i propostes escèniques basades en el treball de l’aula, utilitzant diversos mitjans i suports audiovisuals, per participar cooperativament en la visibilització cultural de la música i la pràctica vocal."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+        "paginas": [
+          85,
+          86
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "Ser partícip del procés de creació des de l’inici de la idea fins a la cristal·lització del producte contribueix a fomentar l’autonomia de l’alumnat i la gestió dels coneixements per a la consecució dels objectius marcats. Els treballs cooperatius es plantegen com un escenari en el qual, després de fixar l’estructura i establir les bases sobre el qual realitzar-lo, l’alumnat adapti, improvisi, compongui o interpreti peces vocals utilitzant estructures que li són familiars, i posi en pràctica els recursos musicals que considerin més adequats per explotar amb confiança les seves possibilitats i limitacions tècniques.",
+          "El treball autònom permet que l’alumnat esdevingui el gestor de la seva motivació, i permet explorar i descobrir aspectes de l’aprenentatge proposat que fan que els continguts es comprenguin i es recordin millor.",
+          "Al seu torn, la utilització no parcel·lada de coneixements afavoreix el treball multidisciplinari i l’ús de diferents eines i aplicacions tecnològiques, apropa el treball de l’aula a les situacions quotidianes i prepara l’alumnat per desenvolupar les capacitats necessàries per afrontar situacions en la vida real amb perspectives de resolució."
+        ]
+      }
+    }
+  ],
+  "desarrollos": [
+    {
+      "curso": 1,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-1-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "ca": "Detectar les característiques estilístiques de les obres vocals treballades a l’aula mitjançant l’anàlisi crítica per garantir una interpretació d’acord amb la intencionalitat del compositor o compositora."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              82
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "ca": "Argumentar les característiques de diferents propostes musicals vocals mitjançant l’anàlisi crítica per comprendre la intencionalitat del compositor o compositora."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              82
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "ca": "Presenciar manifestacions musicals amb intervencions vocals, diferenciant gèneres i estils i desenvolupant un esperit crític i reflexiu."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              83
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-2",
+          "codigoOficial": "2.2",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "ca": "Reconèixer les intencionalitats de la pràctica coral i el cant, tant en la música de la nostra tradició occidental com en la d’altres cultures, distingint i valorant les característiques dels seus llenguatges."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              83
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "ca": "Conèixer les possibilitats interpretatives de la veu participant activament com a intèrpret en diferents agrupacions i estils."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              84
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-2",
+          "codigoOficial": "3.2",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "ca": "Interpretar diferents peces musicals de manera col·laborativa produint una qualitat de so adequada amb precisió tècnica i expressió."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              84
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-1",
+          "codigoOficial": "4.1",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "ca": "Relacionar la interpretació amb l’expressió de sentiments i emocions, aplicant tècniques vocals i reforçant l’autoestima i la confiança en si mateix."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              85
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-1",
+          "codigoOficial": "5.1",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "ca": "Integrar obertament els diferents coneixements adquirits prèviament sobre la veu i el cant creant projectes innovadors que utilitzin diversos suports audiovisuals."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              85
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-2",
+          "codigoOficial": "5.2",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "ca": "Desenvolupar amb creativitat actuacions vocals en públic mostrant respecte, cortesia i estima als assistents i a les seves opinions."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              85
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "ca": "Tècnica vocal"
+          },
+          "saberes": [
+            {
+              "id": "CTV.1.A.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Anàlisi de la morfologia de l’aparell de fonació i l’aparell respiratori en la pràctica vocal."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  86
+                ]
+              }
+            },
+            {
+              "id": "CTV.1.A.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Aplicació de les tècniques de relaxació vocal i corporal en la interpretació del repertori."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  86
+                ]
+              }
+            },
+            {
+              "id": "CTV.1.A.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Aplicació de les tècniques de respiració aplicades al cant."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  86
+                ]
+              }
+            },
+            {
+              "id": "CTV.1.A.4",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Aplicació de tècniques vocals com ara vocalització, dicció, articulació, emissió i control del so i impostació durant la interpretació d’obres."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  86
+                ]
+              }
+            },
+            {
+              "id": "CTV.1.A.5",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Identificació del timbre i tessitura de la pròpia veu."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  86
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "ca": "Pràctica de conjunt"
+          },
+          "saberes": [
+            {
+              "id": "CTV.1.B.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Pràctica vocal conjunta i coordinada aplicant les tècniques de respiració, atac, afinació, articulació, ritme i fraseig."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            },
+            {
+              "id": "CTV.1.B.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Execució de l’afinació en la pràctica vocal individual i en grup."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            },
+            {
+              "id": "CTV.1.B.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Comprensió del gest de direcció en la interpretació vocal col·lectiva."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            },
+            {
+              "id": "CTV.1.B.4",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Interpretació de l’anacrusi com a moviment bàsic de la pràctica del grup."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            },
+            {
+              "id": "CTV.1.B.5",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Aprenentatge del repertori aplicant la tècnica de la lectura a primera vista."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            },
+            {
+              "id": "CTV.1.B.6",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Interpretació de repertori musical de diferents èpoques, estils i gèneres, incloent-hi peces i obres actuals."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            },
+            {
+              "id": "CTV.1.B.7",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Posada en escena de les obres vocals treballades en diferents espais i contextos."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "introduccionSaberes": {
+        "parrafos": {
+          "ca": [
+            "Els sabers, entesos com el conjunt de coneixements, destreses, valors i actituds, es formulen amb relació a contextos en què es pot desenvolupar l'aprenentatge competencial. Per tal de facilitar els aprenentatges i el desenvolupament de les competències específiques corresponents, el professorat pot valorar la possibilitat d'organitzar els sabers de la matèria a partir de situacions.",
+            "Les situacions permeten programar el curs de qualsevol nivell o matèria a partir d'una col·lecció o seqüència de reptes, contextos i circumstàncies del món real, dels quals deriven preguntes que cal contestar i que entrellacen els sabers, és a dir, els coneixements, les destreses, els valors i les actituds, amb les capacitats que sustenten l'enfocament competencial dels aprenentatges, la qual cosa modifica la planificació habitual d'adquisició de sabers i competències basada en la lògica acadèmica pròpia de les àrees de coneixement o matèries, plasmada en la seqüència tradicional dels temes disciplinaris. Es pretén acostar-se a la lògica de l'aprenent i l'aprenenta per donar sentit als seus aprenentatges basant-se en la seqüència de contextos rellevants plasmats en les situacions."
+          ]
+        },
+        "procedencia": {
+          "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+          "paginas": [
+            8
+          ]
+        }
+      }
+    },
+    {
+      "curso": 2,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-2-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "ca": "Defensar amb criteris fonamentats els aspectes singulars i el valor social de diferents peces vocals, contextualitzant-les i valorant-ne l’impacte en la societat."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              82
+            ]
+          }
+        },
+        {
+          "id": "cri-2-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "ca": "Analitzar críticament la relació del text amb la música, millorant la comprensió i buscant solucions que ajudin a una millor interpretació."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              82
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "ca": "Comparar interpretacions vocals analitzant proactivament l’enriquiment que representa la diversitat d’interpretacions per al patrimoni coral."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              83
+            ]
+          }
+        },
+        {
+          "id": "cri-2-2-2",
+          "codigoOficial": "2.2",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "ca": "Apreciar amb respecte l’evolució de la música vocal valorant les funcions socials i culturals que ha tingut el repertori coral al llarg de la història."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              83
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "ca": "Aplicar els coneixements del llenguatge musical mitjançant la lectura i la interpretació d’una diversitat de partitures."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              84
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-2",
+          "codigoOficial": "3.2",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "ca": "Explorar les possibilitats interpretatives de la veu participant activament com a intèrpret en diferents agrupacions i estils."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              84
+            ]
+          }
+        },
+        {
+          "id": "cri-2-3-3",
+          "codigoOficial": "3.3",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "ca": "Reconèixer la necessitat del desenvolupament constant de les habilitats físiques i mentals participant en les interpretacions vocals de grup."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              84
+            ]
+          }
+        },
+        {
+          "id": "cri-2-4-1",
+          "codigoOficial": "4.1",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "ca": "Demostrar interès en el desenvolupament tècnic continu de la competència vocal interpretant propostes musicals en diferents formacions."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              85
+            ]
+          }
+        },
+        {
+          "id": "cri-2-4-2",
+          "codigoOficial": "4.2",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "ca": "Expressar emocions i sentiments interpretant de manera crítica obres de diferents gèneres i estils."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              85
+            ]
+          }
+        },
+        {
+          "id": "cri-2-5-1",
+          "codigoOficial": "5.1",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "ca": "Connectar les interpretacions vocals amb altres arts i disciplines, dissenyant projectes artístics innovadors i creatius."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              85
+            ]
+          }
+        },
+        {
+          "id": "cri-2-5-2",
+          "codigoOficial": "5.2",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "ca": "Participar activament en el muntatge d’actuacions públiques assumint diferents rols."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              85
+            ]
+          }
+        },
+        {
+          "id": "cri-2-5-3",
+          "codigoOficial": "5.3",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "ca": "Construir un projecte musical on la veu jugui un paper cabdal respectant les opinions dels components del grup."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              85
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "ca": "Tècnica vocal"
+          },
+          "saberes": [
+            {
+              "id": "CTV.2.A.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Domini de les tècniques adequades per a l’ús de l’aparell de fonació: relaxació, respiració, vocalització, dicció, articulació, emissió i control del so."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            },
+            {
+              "id": "CTV.2.A.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Aplicació de tècniques per al domini de les qualitats del so en la pràctica vocal: alçada, intensitat i durada."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            },
+            {
+              "id": "CTV.2.A.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Entonació d’acords, cadències i intervals consonants i dissonants per refermar l’afinació."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            },
+            {
+              "id": "CTV.2.A.4",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Anàlisi fonètica dels textos de diversitat de repertori vocal."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "ca": "Pràctica de conjunt"
+          },
+          "saberes": [
+            {
+              "id": "CTV.2.B.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Pràctica de conjunt de diverses obres d’estils, èpoques, formes i estructures diverses."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            },
+            {
+              "id": "CTV.2.B.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Desenvolupament de la consciència de la unitat sonora del conjunt: respiració, atac, afinació, articulació, ritme i fraseig."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            },
+            {
+              "id": "CTV.2.B.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Pràctica de l’afinació dins l’agrupació mitjançant la tècnica del transport."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            },
+            {
+              "id": "CTV.2.B.4",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "L’anacrusi com a moviment bàsic de la pràctica del grup. Reacció i comprensió davant les diferents anacrusis amb o sense director o directora."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            },
+            {
+              "id": "CTV.2.B.5",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Lectura a primera vista com a tècnica de familiarització amb el repertori nou."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            },
+            {
+              "id": "CTV.2.B.6",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Interpretació individual i col·lectiva de repertori musical de diferents èpoques, estils i gèneres, incloent-hi la música actual."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            },
+            {
+              "id": "CTV.2.B.7",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Pràctica de repertori amb improvisacions i moviment en diversos contextos interpretatius."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            },
+            {
+              "id": "CTV.2.B.8",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Anàlisi de les agrupacions vocals al llarg de la història."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            },
+            {
+              "id": "CTV.2.B.9",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Pràctica inicial de la direcció d’agrupacions vocals aplicant les tècniques bàsiques de direcció."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  87
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "introduccionSaberes": {
+        "parrafos": {
+          "ca": [
+            "Els sabers, entesos com el conjunt de coneixements, destreses, valors i actituds, es formulen amb relació a contextos en què es pot desenvolupar l’aprenentatge competencial. Els i les docents poden incorporar contextos alternatius si ho consideren pertinent.Per tal de facilitar els aprenentatges i el desenvolupament de les competències específiques corresponents, el professorat pot valorar la possibilitat d’organitzar els sabers de la matèria, o de les diferents matèries coordinades en un àmbit, a partir de situacions.",
+            "Les situacions permeten programar el curs de qualsevol nivell, matèria o àmbit a partir d’una col·lecció o seqüència de reptes, contextos i circumstàncies del món real, dels quals deriven preguntes que cal contestar i que entrellacen els sabers, és a dir, els coneixements, les destreses, els valors i les actituds, amb les capacitats que sustenten l’enfocament competencial dels aprenentatges, la qual cosa modifica la planificació habitual d’adquisició de sabers i competències basada en la lògica acadèmica pròpia de les àrees de coneixement o matèries, plasmada en la seqüència tradicional dels temes disciplinaris. Es pretén acostar-se a la lògica de l’aprenent per donar sentit als seus aprenentatges basant-se en la seqüència de contextos rellevants plasmats en les situacions."
+          ]
+        },
+        "procedencia": {
+          "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+          "paginas": [
+            86
+          ]
+        }
+      }
+    }
+  ],
+  "revision": {
+    "estado": "revisado",
+    "fuenteComprobada": true,
+    "fechaUltimaRevision": "2026-12-13",
+    "metodo": "Extracción por coordenadas, cotejo con Poppler e inspección visual.",
+    "notas": [
+      "Los números de criterios proceden de la fuente salvo las normalizaciones documentadas. Las abreviaturas de materias y los identificadores de saber son referencias internas.",
+      "Las listas de referencias a descriptores y saberes quedan vacías cuando la fuente carece de vínculos individuales.",
+      "En segundo se conserva la introducción de los saberes aplicable en 2026/2027. Desde 2027/2028 se aplica la del artículo 10.2 del Decreto 103/2026."
+    ]
+  }
+}

@@ -1,0 +1,827 @@
+{
+  "$schema": "../../../../schemas/materia.schema.json",
+  "schemaVersion": "0.12.0",
+  "id": "es-ct.bachillerato.economia",
+  "territorio": "es-ct",
+  "etapa": "bachillerato",
+  "materia": {
+    "codigo": "ECO",
+    "nombre": {
+      "ca": "Economia"
+    },
+    "cursos": [
+      {
+        "curso": 1,
+        "caracter": "modalidad"
+      }
+    ]
+  },
+  "vigencia": {
+    "entradaEnVigor": "2022-09-23",
+    "hasta": null,
+    "estado": "vigente",
+    "aplicableDesdeCurso": "2022/2023"
+  },
+  "fuentes": [
+    {
+      "id": "es-ct-bachillerato-decreto-171-2022",
+      "tipo": "decreto",
+      "titulo": "DECRET 171/2022, de 20 de setembre, d'ordenació dels ensenyaments de batxillerat.",
+      "publicacion": "Diari Oficial de la Generalitat de Catalunya",
+      "urlOficial": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=1927851&type=01",
+      "urlVerificacion": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=938056",
+      "anexo": "2",
+      "paginasMateria": {
+        "desde": 137,
+        "hasta": 144
+      },
+      "numero": "8758",
+      "cve": "CVE-DOGC-A-22263095-2022",
+      "fechaPublicacion": "2022-09-22"
+    },
+    {
+      "id": "es-ct-bachillerato-decreto-103-2026",
+      "tipo": "decreto",
+      "titulo": "Decret 103/2026, de 7 de juliol, de modificació del Decret 171/2022, de 20 de setembre, d'ordenació dels ensenyaments de batxillerat",
+      "publicacion": "Diari Oficial de la Generalitat de Catalunya",
+      "urlOficial": "https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=2160545&type=01",
+      "urlVerificacion": "https://dogc.gencat.cat/ca/document-del-dogc/?documentId=1049336",
+      "anexo": "Artículo 10.2 y disposición final primera",
+      "paginasMateria": {
+        "desde": 8,
+        "hasta": 8
+      },
+      "numero": "9704",
+      "cve": "CVE-DOGC-A-26189039-2026",
+      "fechaPublicacion": "2026-07-09"
+    }
+  ],
+  "introduccion": {
+    "ca": [
+      "Els reptes del món actual són cada vegada més globals i complexos i intervenen moltes variables: econòmiques, socials, geogràfiques, tecnològiques i culturals. Els ràpids avenços científics i tecnològics, juntament amb els canvis socials i econòmics, ofereixen moltes possibilitats però alhora generen incerteses. Com a ciutadans i ciutadanes necessitem desenvolupar una sèrie de competències per viure i realitzar-nos en un món canviant i incert, i en un planeta que és finit.",
+      "La nostra societat gaudeix d’un progrés econòmic únic que, tot i això, genera nivells de pobresa no desitjables, excés de contaminació, un increment de la desigualtat i un envelliment generalitzat. La globalització actual no es pot entendre sense la digitalització, que està canviant no només l’estructura productiva global i l’estructura econòmica i financera, sinó també la societat en conjunt.",
+      "El nostre planeta està interconnectat de múltiples maneres, en l’àmbit econòmic, mediambiental i social, entre d’altres. Som responsables de l’impacte de les nostres decisions —tant individuals com col·lectives. Fa falta conèixer i prendre consciència de com les nostres formes de vida tenen un impacte sobre el clima, la biodiversitat i les pròpies societats humanes. Aquesta reflexió és present en tots els països del món i ha donat com a fruit el compromís que suposen els objectius de desenvolupament sostenible (ODS), com un intent d’afrontar conjuntament els principals desafiaments del futur. L’educació és un instrument fonamental per dur a la realitat aquest compromís i, en aquest sentit, la formació econòmica ajuda a comprendre des de la seva perspectiva quins són aquests reptes i de quina manera afrontar-los, de manera crítica, responsable i solidària. Tenint en compte, precisament, que vivim en un planeta finit, cal abordar el concepte de sostenibilitat i s’ha de fer de manera integral, tant pel que fa a la perspectiva mediambiental com a la sostenibilitat econòmica i la sostenibilitat de la vida.",
+      "Entendre la realitat des d’un punt de vista econòmic ajuda a comprendre millor el nostre comportament individual i col·lectiu des d’una reflexió racional i ètica, que ens porti a prendre decisions financeres i econòmiques a la nostra vida quotidiana, i en l’exercici d’una ciutadania responsable.",
+      "La matèria d’Economia és una matèria de modalitat del batxillerat d’humanitats i ciències socials que té com a finalitat despertar l’interès dels estudiants i proporcionar-los uns coneixements que els permetin interpretar qüestions econòmiques, de manera reflexiva i raonada, per esdevenir persones capaces d’intervenir activament i crítica en la societat aplicant els coneixements científics que proporciona la ciència econòmica. L’alumnat ha de conèixer els conceptes i les metodologies de la ciència econòmica, i ha de desenvolupar capacitats i comportaments que portin a la presa de consciència dels efectes de les accions individuals i col·lectives sobre l’entorn social, econòmic i natural, i a millorar-ne les condicions. La naturalesa d’aquesta matèria, completament lligada a l’actualitat i als esdeveniments del moment, implica que s’hagi de revisar contínuament i comporta un esforç addicional per als docents que la imparteixen.",
+      "També cal contribuir que els i les alumnes es desenvolupin com a persones respectuoses, versàtils i amb capacitat i gust per formar-se al llarg de la vida.",
+      "La matèria s’estructura en tres eixos centrals, que permeten l’assoliment de les competències específiques establertes. El primer eix, que és el punt de partida, fa referència a la comprensió de les decisions econòmiques, que implica entendre com l’escassetat explica el nostre comportament des de la perspectiva econòmica, tant en el pla personal com social. En el segon eix es proposa analitzar la realitat utilitzant eines que brinda la pròpia ciència econòmica. Aquestes eines permeten estudiar, d’una banda, el comportament dels diversos agents econòmics de manera més particular, amb visió microeconòmica i, de l’altra, el funcionament econòmic agregat, des d’una perspectiva macroeconòmica. El tercer eix permet desenvolupar propostes d’intervenció a l’economia i contribuir a una millora del benestar de la societat. Per això, inclou tant l’explicació d’eines d’intervenció econòmica —les polítiques econòmiques— com l’exposició de reptes de l’economia actual per als quals cal buscar solucions.",
+      "L’enfocament d’aquesta matèria permet conèixer i posar en pràctica mètodes per a l’anàlisi econòmica que es fan servir també en altres ciències socials. Es tracta de comprendre i utilitzar el mètode científic, la modelització, l’anàlisi cost-benefici i el mètode experimental a economia. El coneixement i l’ús aquests mètodes, mitjançant la realització de propostes reals, permetrà als estudiants, per una banda, entendre com es fa recerca, com s’analitza la realitat econòmica i com es duen a terme propostes d’intervenció sobre aquesta i, d’altra banda, desenvolupar un mètode d’estudi de l’entorn econòmic i assumir una actitud proactiva que els predisposi a intervenir sobre la realitat per millorar-la.",
+      "Els sabers bàsics s’organitzen en cinc blocs —aprofundir-hi correspondrà a estudis posteriors— i serà objectiu d’aquesta matèria que l’alumnat prengui un primer contacte amb els sabers d’economia, els comprengui i els relacioni, i n’adquireixi una visió global i integradora.",
+      "El primer bloc es relaciona amb les decisions econòmiques a partir de l’anàlisi de la realitat. El segon i el tercer bloc es vinculen al coneixement i l’ús d’eines que permetin entendre a l’alumnat la realitat econòmica des d’una perspectiva tant microeconòmica com macroeconòmica. El quart bloc es lliga a les polítiques econòmiques, als aspectes principals de la seva terminologia i a la repercussió que tenen en l’entorn econòmic en un marc globalitzat, així com als problemes i als instruments de què disposen els governs per donar respostes a aquests problemes. El cinquè i darrer bloc se centra en l’entorn econòmic més immediat per identificar les fortaleses i les debilitats de l’economia.",
+      "Els criteris d’avaluació establerts per a aquesta matèria van dirigits a conèixer el grau de competència que l’alumnat hagi adquirit, és a dir, l’acompliment en l’aspecte cognitiu, instrumental i actitudinal dels sabers proposats que seran aplicats a l’àmbit personal, social i acadèmic amb una futura projecció professional.",
+      "Es pretén la concreció curricular des d’una perspectiva teoricopràctica aplicant els sabers a l’anàlisi de casos i investigacions sobre la realitat socioeconòmica, usant per a això mètodes i procediments rigorosos d’observació i investigació. Partir de l’estudi de la realitat des d’una perspectiva econòmica tenint present la seva interconnexió amb altres disciplines, permetrà a l’alumnat prendre decisions fonamentades i proposar iniciatives que puguin donar solucions als nous reptes que planteja la societat actual."
+    ]
+  },
+  "competenciasEspecificas": [
+    {
+      "id": "ce-1",
+      "codigoOficial": "1",
+      "enunciado": {
+        "ca": "Prendre consciència de la importància de prendre decisions a escala econòmica, comparant els sistemes econòmics i reflexionant sobre la interdependència dels factors i dels agents econòmics, valorant els processos d’integració econòmica per intervenir en la realitat econòmica actual."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+        "paginas": [
+          138,
+          139
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "Ser conscients de la realitat actual des d’una perspectiva econòmica permet comprendre millor el nostre comportament a l’hora de prendre decisions responsables, ja sigui en la recerca de la satisfacció de necessitats pròpies com en la distribució equitativa dels recursos.",
+          "Cal estudiar en tota l’extensió el problema econòmic de l’escassetat i analitzar com afecta els diferents sectors, així com les solucions alternatives que proposen els diferents sistemes econòmics, i aprendre a valorar amb esperit crític els avantatges i els inconvenients de cadascun.",
+          "Així mateix, és necessari reflexionar sobre com la globalització i els processos de cooperació i integració econòmica estan modificant no només l’estructura productiva global, sinó també l’estructura econòmica i la mateixa societat en conjunt."
+        ]
+      }
+    },
+    {
+      "id": "ce-2",
+      "codigoOficial": "2",
+      "enunciado": {
+        "ca": "Analitzar el funcionament de mercat, utilitzant i valorant els models per a l’anàlisi de la realitat econòmica, per prendre decisions en l’àmbit microeconòmic."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+        "paginas": [
+          139,
+          140
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "Un dels aspectes més rellevants en la realitat econòmica dels individus i de les famílies és entendre el funcionament de les diferents estructures de mercat, així com dels diferents models de competència, doncs amb això podran interpretar els efectes que algunes variacions provoquen en les corbes de l’oferta i la demanda, i actuar en conseqüència. Així, els i les alumnes seran capaços de detectar i analitzar les fallades i els límits del mercat amb esperit crític.",
+          "L’existència de béns públics i les fallades de mercat com la inestabilitat dels cicles econòmics, les externalitats, la competència imperfecta i la distribució desigual de la renda, expliquen la necessitat d’intervenir en el funcionament de l’economia mitjançant diverses mesures de política econòmica. Per tot això és important saber reconèixer el paper regulador que té la intervenció del sector públic i les mesures de política econòmica i fiscal que duu a terme. Aquest coneixement permetrà a l’alumnat reflexionar sobre els efectes que aquestes polítiques tenen en la igualtat d’oportunitats, el creixement i la redistribució de la renda, així com valorar els beneficis que proporciona l’estat del benestar i analitzar-ne la sostenibilitat."
+        ]
+      }
+    },
+    {
+      "id": "ce-3",
+      "codigoOficial": "3",
+      "enunciado": {
+        "ca": "Interpretar les interrelacions que es produeixen entre els agents econòmics en el flux circular de la renda, valorant-ne els beneficis i els costos que provoquen, per contribuir a un desenvolupament econòmic sostenible i al benestar de la societat."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+        "paginas": [
+          140
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "Per entendre la realitat econòmica des d’un punt de vista macroeconòmic cal analitzar el paper que els diferents agents econòmics —Estat, empreses, famílies i altres— juguen en el desenvolupament econòmic i en el benestar de la societat. Cadascú, amb la seva participació, col·labora en aquest desenvolupament econòmic, ja sigui a través del treball, l’estalvi/despesa, les polítiques fiscals o les subvencions.",
+          "Aquest creixement derivat del flux de la renda genera molts beneficis, però també alguns desequilibris, que l’alumnat ha de valorar amb esperit crític, com ara la desocupació i els seus costos, els fluxos migratoris com a conseqüència de la concentració empresarial, l’economia submergida o el desequilibri mediambiental. Conèixer i valorar aquests elements permetrà que l’alumnat adquireixi progressivament, al llarg de la vida, els coneixements necessaris per plantejar alternatives i vies de solució a situacions problemàtiques."
+        ]
+      }
+    },
+    {
+      "id": "ce-4",
+      "codigoOficial": "4",
+      "enunciado": {
+        "ca": "Comprendre i valorar el funcionament del sistema financer, comparant diverses fonts de finançament, valorant-ne els efectes sobre l’economia real, per planificar i gestionar les pròpies finances com a ciutadans responsables."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+        "paginas": [
+          140,
+          141
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "Adquirir coneixements de cultura financera permet millorar la planificació i la gestió de les pròpies finances personals, així com contribuir a una ciutadania crítica i responsable.",
+          "Posar a l’abast dels estudiants eines, habilitats i coneixements per prendre decisions financeres informades, apropiades i ajustades al seu perfil de risc, necessitats i expectatives, redunda en una millora de l’estabilitat i la confiança en el sistema financer i el creixement econòmic sostenible.",
+          "Com millor comprenem el món en què vivim, més capaços som de prendre decisions que ens permetin millorar la nostra vida, la societat i l’entorn en el qual vivim."
+        ]
+      }
+    },
+    {
+      "id": "ce-5",
+      "codigoOficial": "5",
+      "enunciado": {
+        "ca": "Identificar i valorar els reptes i els desafiaments de l’economia actual, analitzant críticament la globalització, la nova economia i la revolució digital, per proposar iniciatives que fomentin l’equitat, la justícia i la sostenibilitat."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+        "paginas": [
+          141
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "L’economia actual s’enfronta a reptes importants dins un context globalitzat on les relacions econòmiques són cada cop més complexes. És molt important en aquest nou context saber reconèixer l’impacte que la nova economia i la revolució digital representen sobre l’ocupació i la distribució de la renda.",
+          "L’alumnat ha de valorar de manera crítica el seu comportament com a futurs consumidors, usuaris i generadors de renda i, per això, és necessari que conegui i comprengui aspectes sobre l’empremta de la globalització i els problemes associats, com ara la desocupació, l’esgotament de recursos, la pobresa o el consumisme. Adquirir aquests coneixements els proporcionarà una base teòrica necessària per estimular iniciatives dins del seu entorn més proper i dur a terme accions que propiciïn la igualtat, el consum responsable, la millora contínua i el benestar social, participant activament en l’economia."
+        ]
+      }
+    },
+    {
+      "id": "ce-6",
+      "codigoOficial": "6",
+      "enunciado": {
+        "ca": "Analitzar els problemes econòmics actuals, utilitzant diverses fonts d’informació, tècniques de l’anàlisi econòmica i procediments de recerca, per plantejar solucions innovadores i sostenibles que responguin a necessitats individuals i col·lectives."
+      },
+      "descriptoresOperativosRefs": [],
+      "procedencia": {
+        "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+        "paginas": [
+          141,
+          142
+        ]
+      },
+      "descripcion": {
+        "ca": [
+          "L’estudi de la realitat socioeconòmica és complex. Per això és important disposar de diversos mètodes d’anàlisi d’aquesta realitat que en permetin una comprensió més profunda i representin una ajuda per poder intervenir-hi oferint propostes i solucions de valor que contribueixin a la millora i el benestar de la societat.",
+          "És important que l’alumnat aprengui a utilitzar eines pròpies de l’economia experimental, per exemple, dissenyant i posant en marxa experiments econòmics senzills sobre qüestions properes, analitzant el cost-benefici en un projecte de caràcter economicoempresarial bàsic o fent un estudi de casos sobre la realitat econòmica aplicant el mètode científic.",
+          "D’altra banda, també és interessant que sàpiga analitzar la realitat econòmica des de la perspectiva de l’economia del comportament, per la qual cosa hauran d’observar, a més dels aspectes econòmics, altres factors de caràcter sociològic, psicològic o emocional, per oferir respostes a problemes actuals."
+        ]
+      }
+    }
+  ],
+  "desarrollos": [
+    {
+      "curso": 1,
+      "criteriosEvaluacion": [
+        {
+          "id": "cri-1-1-1",
+          "codigoOficial": "1.1",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "ca": "Interpretar la realitat econòmica prenent consciència de la importància de prendre decisions econòmiques i de les seves repercussions, segons els diferents sistemes econòmics."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              139
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-2",
+          "codigoOficial": "1.2",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "ca": "Identificar l’escassetat com a problema bàsic de l’economia determinant el comportament i les interrelacions dels agents econòmics, i valorar les diferents estratègies econòmiques per resoldre’l."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              139
+            ]
+          }
+        },
+        {
+          "id": "cri-1-1-3",
+          "codigoOficial": "1.3",
+          "competenciaEspecificaRef": "ce-1",
+          "texto": {
+            "ca": "Analitzar els processos de presa de decisions econòmiques, tant individuals com col·lectives, i l’impacte que tenen en la societat."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              139
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-1",
+          "codigoOficial": "2.1",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "ca": "Analitzar les fallades de mercat i identificar mesures de correcció, amb esperit crític, proposant-ne solucions."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              139
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-2",
+          "codigoOficial": "2.2",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "ca": "Utilitzar els models econòmics per comprendre el funcionament del mercat i els seus elements, per actuar com a ciutadans formats i informats."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              139
+            ]
+          }
+        },
+        {
+          "id": "cri-1-2-3",
+          "codigoOficial": "2.3",
+          "competenciaEspecificaRef": "ce-2",
+          "texto": {
+            "ca": "Valorar l’estat del benestar i les polítiques econòmiques com a font de millora econòmica i social."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              139
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-1",
+          "codigoOficial": "3.1",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "ca": "Analitzar les funcions i les interrelacions dels diferents agents en el flux circular de la renda determinant-ne la repercussió en el desenvolupament econòmic."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              140
+            ]
+          }
+        },
+        {
+          "id": "cri-1-3-2",
+          "codigoOficial": "3.2",
+          "competenciaEspecificaRef": "ce-3",
+          "texto": {
+            "ca": "Valorar-ne la contribució al desenvolupament sostenible i al benestar social."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              140
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-1",
+          "codigoOficial": "4.1",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "ca": "Comprendre el funcionament del sistema financer en l’economia real, analitzant els elements que hi intervenen."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              140
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-2",
+          "codigoOficial": "4.2",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "ca": "Identificar diferents fonts de finançament per prendre decisions financeres fonamentades."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              140
+            ]
+          }
+        },
+        {
+          "id": "cri-1-4-3",
+          "codigoOficial": "4.3",
+          "competenciaEspecificaRef": "ce-4",
+          "texto": {
+            "ca": "Aplicar els coneixements financers adquirits per planificar i gestionar amb responsabilitat i autonomia les finances personals."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              141
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-1",
+          "codigoOficial": "5.1",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "ca": "Identificar els reptes que planteja l’economia analitzant, amb sentit crític, l’impacte que provoca la globalització, la nova economia i la revolució digital al benestar econòmic i social dels ciutadans."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              141
+            ]
+          }
+        },
+        {
+          "id": "cri-1-5-2",
+          "codigoOficial": "5.2",
+          "competenciaEspecificaRef": "ce-5",
+          "texto": {
+            "ca": "Argumentar, de manera crítica i constructiva, per proposar iniciatives que fomentin l’equitat, la justícia i la sostenibilitat a partir dels desafiaments de l’economia actual."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              141
+            ]
+          }
+        },
+        {
+          "id": "cri-1-6-1",
+          "codigoOficial": "6.1",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "ca": "Utilitzar procediments de recerca i tècniques d’anàlisi econòmica, seleccionant i emprant fonts diverses d’informació, per plantejar solucions innovadores i sostenibles als problemes de la societat actual."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              142
+            ]
+          }
+        },
+        {
+          "id": "cri-1-6-2",
+          "codigoOficial": "6.2",
+          "competenciaEspecificaRef": "ce-6",
+          "texto": {
+            "ca": "Comprendre els factors psicològics, socials, cognitius, emocionals i mediambientals que condicionen les decisions dels agents econòmics que responguin a necessitats individuals i col·lectives."
+          },
+          "saberesBasicosRefs": [],
+          "procedencia": {
+            "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+            "paginas": [
+              142
+            ]
+          }
+        }
+      ],
+      "bloquesSaberes": [
+        {
+          "codigo": "A",
+          "nombre": {
+            "ca": "Les decisions econòmiques"
+          },
+          "saberes": [
+            {
+              "id": "ECO.1.A.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Anàlisi de la relació entre l’escassetat de recursos i les necessitats com a problema bàsic de l’economia per prendre decisions per part dels agents econòmics en el flux circular de la renda considerant el cost d’oportunitat."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  142
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.A.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Argumentació i debat a l’aula sobre els principis d’interacció social des d’una visió econòmica, benestar i desigualtats."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  142
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.A.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Aplicació d’estratègies de modelització com a eina per entendre les decisions en l’àmbit econòmic."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  142
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.A.4",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Comparació dels principals sistemes econòmics per assignar els recursos i situar-los en el temps amb esperit crític."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  142
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.A.5",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Coneixement i valoració del funcionament del sector financer i principals productes financers (préstecs, hipoteques i els seus substituts; assegurances)."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  142
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.A.6",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Planificació i gestió de les decisions financeres (inversió, estalvi i consum) i de les finances personals: risc i benefici en la societat."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  142
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.A.7",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Identificació i ús d’estratègies de gestió de la incertesa i presa de decisions en entorns canviants: teoria de jocs, el dilema del presoner, jocs repetits i equilibris cooperatius."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  142
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "B",
+          "nombre": {
+            "ca": "La realitat econòmica. Eines per entendre el món amb una visió microeconòmica"
+          },
+          "saberes": [
+            {
+              "id": "ECO.1.B.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Utilització de diferents models gràfics del mercat de competència per descriure el funcionament dels mercats i valorar-ne els avantatges i els inconvenients. Elasticitat. Anàlisi cost-benefici."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  143
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.B.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Anàlisi de les fallades del mercat, valorant la intervenció reguladora del sector públic."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  143
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "C",
+          "nombre": {
+            "ca": "La realitat econòmica. Eines per entendre el món amb una visió macroeconòmica"
+          },
+          "saberes": [
+            {
+              "id": "ECO.1.C.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Anàlisi de la interacció entre els agents econòmics i el flux circular de la renda a escala macroeconòmica: la demanda agregada, l’oferta agregada i el seu funcionament."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  143
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.C.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Identificació dels indicadors per analitzar el desenvolupament i els desequilibris econòmics. Eficiència versus equitat."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  143
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.C.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Anàlisi de l’evolució del mercat de treball: l’empresa del futur, tipus d’atur i mesures correctores, l’impacte dels costos d’acomiadament, la segmentació del mercat de treball i la bretxa salarial per qüestions de gènere i edat."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  143
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.C.4",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Identificació de les principals àrees d’integració econòmica i reconeixement de la Unió Europea com a entitat supranacional que determina algunes polítiques econòmiques."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  143
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.C.5",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Caracterització de les tendències del comerç internacional i valoració de l’impacte del proteccionisme o de la llibertat d’intercanvis en les economies dels països i el nivell de vida dels seus habitants. Coneixement i valoració del comerç just com a mesura d’equitat i sostenibilitat."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  143
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.C.6",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Reconeixement del paper dels moviments de capitals i dels mercats financers en l’economia global, així com de les funcions que tenen les principals organitzacions financeres internacionals. Coneixement i valoració de la banca ètica com a mesura d’equitat i sostenibilitat."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  143
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.C.7",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Funcionament, evolució i efectes del sistema financer. Cadena de blocs (blockchain), criptomonedes i ciberseguretat."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  143
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "D",
+          "nombre": {
+            "ca": "Les polítiques econòmiques"
+          },
+          "saberes": [
+            {
+              "id": "ECO.1.D.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Reconeixement i valoració dels efectes que les mesures de política fiscal tenen en la producció i la renda i en la seva distribució. Dèficit públic i deute públic. Cost d’oportunitat que implica la política econòmica. El principi de solidaritat i els impostos. L’economia submergida."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  143
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.D.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Participació en debats a l’aula sobre els avantatges i els inconvenients d’alguna mesura de política econòmica, mostrant arguments coherents i fonamentats i respecte per les opinions dels altres."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  143
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.D.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Valoració dels efectes de la inflació sobre la societat i anàlisi de casos d’hiperinflació i/o deflació."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  143
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.D.4",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Coneixement dels instruments de política monetària, anàlisi d’alguna actuació del Banc Central Europeu i valoració dels efectes de la política monetària sobre la inflació, el creixement econòmic i el benestar de les persones."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  144
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "codigo": "E",
+          "nombre": {
+            "ca": "Els reptes de l’economia actual. Fortaleses i febleses de l’economia"
+          },
+          "saberes": [
+            {
+              "id": "ECO.1.E.1",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Reconeixement dels aspectes crítics de la globalització en relació amb la sobreexplotació de recursos naturals i les condicions de treball."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  144
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.E.2",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Anàlisi del funcionament dels mercats en l’entorn local i global com a font d’oportunitats."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  144
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.E.3",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Anàlisi i valoració de l’impacte econòmic i social de les estratègies de la recerca, la innovació i la digitalització com a motor de canvi, en casos reals. Empresa ambidextra. Indústria 4.0."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  144
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.E.4",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Identificació dels factors de creixement econòmic i desenvolupament sostenible. Els reptes del creixement econòmic. Limitacions ecològiques. Creixement demogràfic. Economia circular, economia col·laborativa i solidària. Acompliment dels ODS."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  144
+                ]
+              }
+            },
+            {
+              "id": "ECO.1.E.5",
+              "codigoOficial": null,
+              "texto": {
+                "ca": "Anàlisi de la situació de l’estat del benestar: paper de les polítiques actives d’ocupació i sostenibilitat de les pensions."
+              },
+              "procedencia": {
+                "fuenteRef": "es-ct-bachillerato-decreto-171-2022",
+                "paginas": [
+                  144
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "introduccionSaberes": {
+        "parrafos": {
+          "ca": [
+            "Els sabers, entesos com el conjunt de coneixements, destreses, valors i actituds, es formulen amb relació a contextos en què es pot desenvolupar l'aprenentatge competencial. Per tal de facilitar els aprenentatges i el desenvolupament de les competències específiques corresponents, el professorat pot valorar la possibilitat d'organitzar els sabers de la matèria a partir de situacions.",
+            "Les situacions permeten programar el curs de qualsevol nivell o matèria a partir d'una col·lecció o seqüència de reptes, contextos i circumstàncies del món real, dels quals deriven preguntes que cal contestar i que entrellacen els sabers, és a dir, els coneixements, les destreses, els valors i les actituds, amb les capacitats que sustenten l'enfocament competencial dels aprenentatges, la qual cosa modifica la planificació habitual d'adquisició de sabers i competències basada en la lògica acadèmica pròpia de les àrees de coneixement o matèries, plasmada en la seqüència tradicional dels temes disciplinaris. Es pretén acostar-se a la lògica de l'aprenent i l'aprenenta per donar sentit als seus aprenentatges basant-se en la seqüència de contextos rellevants plasmats en les situacions."
+          ]
+        },
+        "procedencia": {
+          "fuenteRef": "es-ct-bachillerato-decreto-103-2026",
+          "paginas": [
+            8
+          ]
+        }
+      }
+    }
+  ],
+  "revision": {
+    "estado": "revisado",
+    "fuenteComprobada": true,
+    "fechaUltimaRevision": "2026-12-13",
+    "metodo": "Extracción por coordenadas, cotejo con Poppler e inspección visual.",
+    "notas": [
+      "Los números de criterios proceden de la fuente salvo las normalizaciones documentadas. Las abreviaturas de materias y los identificadores de saber son referencias internas.",
+      "Las listas de referencias a descriptores y saberes quedan vacías cuando la fuente carece de vínculos individuales."
+    ]
+  }
+}
