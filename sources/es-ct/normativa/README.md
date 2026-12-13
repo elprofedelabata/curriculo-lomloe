@@ -1,6 +1,6 @@
 # Normativa de Cataluña
 
-Fuentes oficiales consultadas y archivadas el **13 de diciembre de 2026**. Se conservan **siete PDF originales del DOGC** para las cinco etapas y dos documentos del Departament sobre cuarto de ESO y la Estada a l’Empresa de Bachillerato. El [catálogo](catalogo.json) recoge sus fechas, identificadores, enlaces oficiales, páginas y SHA-256. Los textos están en catalán, salvo el cuerpo del edicto judicial de Bachillerato, publicado en castellano.
+Fuentes oficiales consultadas y archivadas el **13 de diciembre de 2026**. Se conservan **siete PDF originales del DOGC** para las cinco etapas y tres documentos del Departament sobre cuarto de ESO, la Estada a l’Empresa de Bachillerato y la organización de Grado Básico. El [catálogo](catalogo.json) recoge sus fechas, identificadores, enlaces oficiales, páginas y SHA-256. Los textos están en catalán, salvo el cuerpo del edicto judicial de Bachillerato, publicado en castellano.
 
 El Decreto 175/2022 regula conjuntamente Primaria, ESO y los ámbitos comunes de CFGB: se guarda una sola copia en `educacion-basica/` y se vincula a las tres etapas.
 
@@ -17,6 +17,7 @@ El Decreto 175/2022 regula conjuntamente Primaria, ESO y los ámbitos comunes de
 | Bachillerato | Edicto — Sentencia 253/2025 | [PDF · 2 páginas](bachillerato/2025-04-15-edicto-sentencia-253-2025-bachillerato.pdf) | [DOGC 9399, 2025-04-24](https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=2084782&type=01) |
 | Bachillerato | Decret 103/2026 — modificación | [PDF · 145 páginas](bachillerato/2026-07-07-decreto-103-2026-modificacion-bachillerato.pdf) | [DOGC 9704, 2026-07-09](https://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?versionId=2160545&type=01) |
 | Bachillerato | Estada a l’Empresa | [PDF · 5 páginas](bachillerato/estada-a-lempresa-orientaciones-xtec.pdf) | [Orientaciones de XTEC](https://xtec.gencat.cat/ca/curriculum/batxillerat/estadaempresa/) |
+| CFGB | Cicles formatius de formació professional de grau bàsic — instrucciones del Departament, 10.06.2026 | [PDF · 27 páginas](cfgb/2026-06-10-doigc-grado-basico.pdf) | [DOIGC de Grado Básico](https://documents.espai.educacio.gencat.cat/IPCNormativa/DOIGC/CUR_FPGB.pdf) |
 
 ## Localizadores para la extracción
 
@@ -26,7 +27,7 @@ Las páginas son posiciones dentro del archivo PDF, empezando por 1; no correspo
 - **Primaria:** anexo 2 del Decreto 175/2022, páginas 45–193. La modificación de 2024 cambia también el descriptor CPSAA3 de Primaria; no afecta solo a ESO.
 - **ESO:** anexo 3 del Decreto 175/2022, páginas 194–452. El Decreto 480/2024 añade Cultura Científica en su anexo 1, páginas 5–17, sustituye Educació en Valors Cívics i Ètics en su anexo 2, páginas 18–28, y cambia el criterio 5.3 de Física i Química de cuarto en el artículo 4.c, página 3.
 - **Bachillerato:** anexo 2 del Decreto 171/2022, páginas 39–547. El anexo 1 del Decreto 103/2026, páginas 10–138, contiene descripciones añadidas o modificadas. Su artículo 10.2, página 8, cambia además la introducción de los saberes de **todas** las materias del anexo 2 original.
-- **CFGB:** anexo 6 del Decreto 175/2022, páginas 458–487: **Ciències Aplicades** y **Comunicació i Ciències Socials**. Se extraerán los dos ámbitos comunes; los módulos profesionales de los títulos quedan fuera del alcance. El Decreto 480/2024 modifica la permanencia hasta los 21 años, sin sustituir este anexo curricular.
+- **CFGB** — El anexo 6 del Decreto 175/2022, páginas 458–487, publica los dos ámbitos comunes y Educación Física. El apartado 2.2 de las instrucciones del Departament organiza los dos ámbitos por curso e integra Educación Física en Ciencias Aplicadas. El Decreto 480/2024 modifica la permanencia hasta los 21 años. El texto curricular procede del anexo 6 original. [Informe de CFGB](../REVISION-CFGB.md).
 
 El Decreto 175/2022 contiene además el perfil de salida en el anexo 1, páginas 33–44; las competencias transversales en el anexo 4, páginas 453–455; y las situaciones de aprendizaje en el anexo 5, páginas 456–457. Sus horarios originales del anexo 7 se sustituyen por el anexo 3 del Decreto 480/2024, páginas 29–33, implantado desde 2025/2026.
 
@@ -47,10 +48,10 @@ Se archivan las publicaciones originales por separado. Los enlaces del [Portal J
 
 ## Seguimiento y siguiente paso
 
-A la fecha de consulta, Gobierno Abierto mantiene **en fase de inicio e información pública** el proyecto de segunda modificación del Decreto 175/2022, con documentación publicada el 22 de septiembre de 2026. El expediente se recoge en `seguimientoNormativo` y se comprobará de nuevo al extraer CFGB. [Proyecto de segunda modificación](https://governobert.gencat.cat/ca/transparencia/normativa-i-informacio-interes-juridic/normativa/normativa-en-tramit/edu/en-tramit/dmod175-2).
+En la comprobación para CFGB del 13 de diciembre de 2026, Gobierno Abierto mantenía **en fase de inicio e información pública** el proyecto de segunda modificación del Decreto 175/2022. El expediente se recoge en `seguimientoNormativo`. [Proyecto de segunda modificación](https://governobert.gencat.cat/ca/transparencia/normativa-i-informacio-interes-juridic/normativa/normativa-en-tramit/edu/en-tramit/dmod175-2).
 
 Las fichas consultadas del DOGC no enlazan correcciones de erratas de las siete publicaciones. Se han contrastado las afectaciones de los tres decretos base en el Portal Jurídic y se han archivado las modificaciones y publicaciones judiciales localizadas.
 
-La recopilación de fuentes está completada para las cinco etapas. Los cuatro ejes de Infantil, las diez áreas de Primaria, los 27 currículos de ESO y Bachillerato están extraídos y revisados. [Informe de Infantil](../REVISION-INFANTIL.md). [Informe de Primaria](../REVISION-PRIMARIA.md). [Informe de ESO](../REVISION-ESO.md). [Informe de Bachillerato](../REVISION-BACHILLERATO.md). [Inventario](../inventario.json).
+Las cinco etapas están extraídas y revisadas. [Informe de Infantil](../REVISION-INFANTIL.md). [Informe de Primaria](../REVISION-PRIMARIA.md). [Informe de ESO](../REVISION-ESO.md). [Informe de Bachillerato](../REVISION-BACHILLERATO.md). [Informe de CFGB](../REVISION-CFGB.md). [Inventario](../inventario.json).
 
 Al extraer el texto del Decreto 175/2022 pueden aparecer caracteres de control o letras incorrectas en algunas cabeceras, aunque el PDF se ve correctamente. Son problemas de extracción que se comprobarán visualmente, no erratas normativas que deban trasladarse al registro de incidencias.

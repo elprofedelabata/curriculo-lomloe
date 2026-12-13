@@ -13,7 +13,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 
 ## Progreso global
 
-- **Currículos terminados en total:** 907.
+- **Currículos terminados en total:** 909.
 - **Extraídos pendientes de revisión:** 0.
 - **Referencias documentadas de Andalucía, Aragón, Asturias e Illes Balears:** 401 (398 currículos con desarrollo cerrado y 3 optativas de desarrollo abierto)
 - **Currículos terminados en esas cuatro comunidades:** 398 de 398
@@ -29,7 +29,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 
 - **Castilla y León:** fuentes oficiales de las cinco etapas archivadas y 103 referencias inventariadas, incluida la ficha de Lengua y Cultura Gallega. Los 102 JSON curriculares de Infantil, Primaria, ESO y Diversificación, Bachillerato y los ámbitos comunes de CFGB están extraídos, cotejados y revisados, con 281 decisiones confirmadas y aplicadas. Las cinco etapas quedan completadas dentro del alcance del proyecto.
 
-- **Cataluña:** fuentes oficiales de las cinco etapas recopiladas en siete PDF del DOGC, incluidas las modificaciones de Educación Básica y Bachillerato y sus publicaciones judiciales. Infantil tiene cuatro ejes extraídos, cotejados y revisados, con 11 competencias, 46 criterios y 196 saberes; las cinco decisiones de normalización están confirmadas y aplicadas. Primaria tiene diez áreas extraídas, cotejadas y revisadas. ESO tiene 27 currículos revisados y tres fichas de Diversificación. Las nueve decisiones de revisión están confirmadas. Bachillerato cuenta con 62 currículos publicados, siete versiones de segundo con aplicación desde 2027/2028 y 15 fichas de optativas trimestrales. CFGB sigue pendiente de extracción.
+- **Cataluña:** cinco etapas completas, con 105 currículos revisados en el catálogo. Infantil tiene cuatro ejes, Primaria diez áreas y ESO 27 currículos y tres fichas de Diversificación. Bachillerato cuenta con 62 currículos publicados, siete versiones de segundo con aplicación desde 2027/2028 y 15 fichas de optativas trimestrales. CFGB tiene sus dos ámbitos comunes revisados.
 
 ## Andalucía
 
@@ -1399,7 +1399,11 @@ Los 27 JSON incorporan el Decreto 480/2024 y las opciones de Matemáticas de cua
 - [x] [Implantación y versiones de segundo](data/es-ct/bachillerato/implantacion.json).
 - [x] [Optativas trimestrales](data/es-ct/bachillerato/optativas-abiertas.json).
 
-### Próximas etapas
-- [ ] Extraer los dos ámbitos comunes de CFGB.
+### CFGB — ámbitos comunes revisados
 
-Antes de extraer CFGB se volverá a consultar el [proyecto de segunda modificación](https://governobert.gencat.cat/ca/transparencia/normativa-i-informacio-interes-juridic/normativa/normativa-en-tramit/edu/en-tramit/dmod175-2), que a 13 de diciembre de 2026 sigue en tramitación.
+Los dos ámbitos del anexo 6 están cotejados y revisados. Educación Física se conserva dentro de Ciencias Aplicadas como componente. [Informe de CFGB](sources/es-ct/REVISION-CFGB.md). [Incidencias](incidencias/es-ct.md#cfgb--incidencias-revisadas).
+
+- [x] Ciències Aplicades — [JSON revisado](data/es-ct/cfgb/materias/ciencies-aplicades.json)
+- [x] Comunicació i Ciències Socials — [JSON revisado](data/es-ct/cfgb/materias/comunicacio-i-ciencies-socials.json)
+
+El proyecto de segunda modificación del Decreto 175/2022 seguía en fase de inicio e información pública en la comprobación del 13 de diciembre de 2026. [Expediente](https://governobert.gencat.cat/ca/transparencia/normativa-i-informacio-interes-juridic/normativa/normativa-en-tramit/edu/en-tramit/dmod175-2).

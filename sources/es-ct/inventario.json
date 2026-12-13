@@ -1,8 +1,8 @@
 {
   "territorio": "es-ct",
   "fecha": "2026-12-13",
-  "estado": "parcial",
-  "criterioAgrupacion": "Inventario de Infantil, Primaria, ESO y Bachillerato. Cada eje, área o materia tiene su JSON, con remisión al capítulo compartido cuando corresponde. Los localizadores son posiciones del PDF completo, empezando en 1.",
+  "estado": "completo",
+  "criterioAgrupacion": "Inventario de Infantil, Primaria, ESO, Bachillerato y los dos ámbitos comunes de CFGB. Cada eje, área, materia o ámbito tiene su JSON, con remisión al capítulo compartido cuando corresponde. Los localizadores son posiciones del PDF completo, empezando en 1.",
   "curriculos": [
     {
       "etapa": "infantil",
@@ -2272,6 +2272,64 @@
         1
       ],
       "jsonPath": "data/es-ct/bachillerato/materias/volum.json"
+    },
+    {
+      "etapa": "cfgb",
+      "tipo": "ambito",
+      "nombre": "Ciències Aplicades",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "6",
+          "paginaInicio": 458,
+          "paginaFin": 469
+        },
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "6 · Educació Física",
+          "paginaInicio": 482,
+          "paginaFin": 487
+        },
+        {
+          "fuenteRef": "es-ct-cfgb-doigc-2026",
+          "anexo": "Apartado 2.2",
+          "paginaInicio": 5,
+          "paginaFin": 6
+        }
+      ],
+      "cursos": [
+        1,
+        2
+      ],
+      "organizacion": "Desarrollo común a los dos cursos. Incluye Educación Física como componente con distribución horaria flexible.",
+      "jsonPath": "data/es-ct/cfgb/materias/ciencies-aplicades.json"
+    },
+    {
+      "etapa": "cfgb",
+      "tipo": "ambito",
+      "nombre": "Comunicació i Ciències Socials",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "6",
+          "paginaInicio": 470,
+          "paginaFin": 481
+        },
+        {
+          "fuenteRef": "es-ct-cfgb-doigc-2026",
+          "anexo": "Apartado 2.2",
+          "paginaInicio": 5,
+          "paginaFin": 6
+        }
+      ],
+      "cursos": [
+        1,
+        2
+      ],
+      "organizacion": "Desarrollo común a los dos cursos.",
+      "jsonPath": "data/es-ct/cfgb/materias/comunicacio-i-ciencies-socials.json"
     }
   ],
   "ambitosPorRemision": {

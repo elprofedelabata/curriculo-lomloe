@@ -1,6 +1,6 @@
 # Currículo LOMLOE en JSON
 
-Datos estructurados y reutilizables del currículo LOMLOE. Actualmente incluye 907 JSON curriculares revisados. Se reparten entre Andalucía (102), Aragón (116), el Principado de Asturias (87), Illes Balears (93), Canarias (109), Cantabria (102), Castilla-La Mancha (93), Castilla y León (102) y Cataluña (103). Canarias incluye las dos concreciones de Lengua para el silbo gomero de Primaria y ESO. Tres optativas asturianas de Bachillerato y Lengua y Cultura Gallega de cuarto de ESO de Castilla y León se documentan mediante fichas informativas de desarrollo abierto, separadas de los JSON curriculares. El avance se detalla en la [checklist](CHECKLIST.md) y las discrepancias detectadas durante el cotejo se reúnen en el [registro de incidencias](INCIDENCIAS.md).
+Datos estructurados y reutilizables del currículo LOMLOE. Actualmente incluye 909 JSON curriculares revisados. Se reparten entre Andalucía (102), Aragón (116), el Principado de Asturias (87), Illes Balears (93), Canarias (109), Cantabria (102), Castilla-La Mancha (93), Castilla y León (102) y Cataluña (105). Canarias incluye las dos concreciones de Lengua para el silbo gomero de Primaria y ESO. Tres optativas asturianas de Bachillerato y Lengua y Cultura Gallega de cuarto de ESO de Castilla y León se documentan mediante fichas informativas de desarrollo abierto, separadas de los JSON curriculares. El avance se detalla en la [checklist](CHECKLIST.md) y las discrepancias detectadas durante el cotejo se reúnen en el [registro de incidencias](INCIDENCIAS.md).
 
 ## Progreso del proyecto
 
@@ -16,7 +16,7 @@ El objetivo es convertir a JSON los currículos oficiales de **Infantil, Primari
 | Cantabria | ✅ 3/3 | ✅ 7/7 | ✅ 37/37 | ✅ 53/53 | ✅ 2/2 |
 | Castilla-La Mancha | ✅ 3/3 | ✅ 7/7 | ✅ 31/31 | ✅ 50/50 | ✅ 2/2 |
 | Castilla y León | ✅ 3/3 | ✅ 10/10 | ✅ 39/39 | ✅ 48/48 | ✅ 2/2 |
-| Cataluña | ✅ 4/4 | ✅ 10/10 | ✅ 27/27 | ✅ 62/62 | 📚 |
+| Cataluña | ✅ 4/4 | ✅ 10/10 | ✅ 27/27 | ✅ 62/62 | ✅ 2/2 |
 | Comunitat Valenciana | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Extremadura | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Galicia | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -69,6 +69,8 @@ Primaria de Cataluña tiene diez áreas extraídas, cotejadas y revisadas en cat
 La ESO de Cataluña tiene 27 currículos extraídos, cotejados y revisados. Las nueve decisiones del registro están confirmadas. Incluye los cambios del Decreto 480/2024 y las opciones de Matemáticas A y B de cuarto desde 2026/2027. Los tres ámbitos de Diversificación se documentan en fichas informativas. [Informe de ESO](sources/es-ct/REVISION-ESO.md). [Registro de incidencias](incidencias/es-ct.md#eso--incidencias-revisadas).
 
 Bachillerato de Cataluña incluye 62 documentos aplicables en 2026/2027, siete versiones de segundo con aplicación desde 2027/2028 y 15 fichas de optativas trimestrales. Nueve optativas anuales conservan las competencias publicadas y señalan la concreción docente de criterios y saberes. [Informe de Bachillerato](sources/es-ct/REVISION-BACHILLERATO.md). [Calendario de implantación en JSON](data/es-ct/bachillerato/implantacion.json). [Registro de incidencias](incidencias/es-ct.md#bachillerato--incidencias-revisadas).
+
+Grado Básico de Cataluña tiene sus dos ámbitos comunes extraídos y revisados. Educación Física figura como componente de Ciencias Aplicadas, con 66 horas en el conjunto del ciclo distribuidas por el centro. Con esta entrega, Cataluña tiene completas las cinco etapas del proyecto. [Informe de Grado Básico](sources/es-ct/REVISION-CFGB.md).
 
 ## Sitio web
 
