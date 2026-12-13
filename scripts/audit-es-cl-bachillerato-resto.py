@@ -9,6 +9,8 @@ from pathlib import Path
 import re
 import sys
 
+from es_cl_final_audit import published_final
+
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_ID = 'es-cl-bachillerato-decreto-40-2022'
 spec = importlib.util.spec_from_file_location('cl_bach_audit_second', ROOT / 'scripts/audit-es-cl-bachillerato-20.py')
@@ -73,6 +75,7 @@ def text(source, value, code, identifier):
     if (code, identifier) == ('LPM', 'LPM.1.A.08'): value = value.replace('urbanas.', 'urbanas-')
     if (code, identifier) == ('LD', 'LD.2.A.5.08'): value = value.replace('continuación).', 'continuación.')
     if (code, identifier) == ('PSI', 'cri-2-4-2'): value = value.replace('y el concepto de CI.', 'y el concepto de')
+    value = published_final(value, 'bachillerato', code, identifier)
     wanted = base.compact(value)
     if source.text[source.position:source.position + len(wanted)] == wanted: source.take(value)
     else:

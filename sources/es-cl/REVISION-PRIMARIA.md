@@ -74,4 +74,6 @@ node scripts/validate-site.mjs
 
 El extractor requiere PyMuPDF. El auditor requiere Poppler (`pdftotext`) y `jsonschema`; puede recibir la ubicación de este último mediante `--packages`. Ambos verifican el SHA-256 de la fuente antes del cotejo. Los diez JSON superan el esquema 0.10.0, y el cotejo completo termina sin diferencias de cobertura. El esquema no se ha modificado en esta extracción.
 
-La construcción y validación del sitio incluyen **715 documentos curriculares revisados**. El registro contiene **458 decisiones confirmadas y ninguna pendiente**; Castilla y León reúne 45 decisiones revisadas entre Infantil y Primaria.
+Al cerrar Primaria el 2 de diciembre de 2026, la construcción y validación del sitio incluían **715 documentos curriculares revisados**. El registro contiene **458 decisiones confirmadas y ninguna pendiente**; Castilla y León reúne 45 decisiones revisadas entre Infantil y Primaria.
+
+La [auditoría final del 11 de diciembre de 2026](REVISION-FINAL.md) recoge las correcciones posteriores y el estado actual: 102 currículos y 281 decisiones territoriales confirmadas. Los recuentos globales del cierre de esta etapa son históricos.

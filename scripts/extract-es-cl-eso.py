@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 import re
 import sys
+from es_cl_final_changes import apply_final_changes
 import fitz
 ROOT = Path(__file__).resolve().parents[1]
 NORMATIVE = ROOT / 'sources/es-cl/normativa'
@@ -62,7 +63,9 @@ def page_rows(page, number: int, clip=None) -> list[Line]:
     for block in page.get_text('dict')['blocks']:
         for row in block.get('lines', []):
             spans = [s for s in row['spans'] if s['text'].strip()]
-            text = ' '.join(''.join(s['text'] for s in spans).split())
+            # Los fragmentos que solo contienen espacios también separan palabras.
+            text = ' '.join(''.join(s['text'] for s in row['spans']).split())
+            text = re.sub(r'\(\s+\)', '()', text)
             box = fitz.Rect(row['bbox']) * matrix
             if not text or box.y0 < 80 or text.startswith(('CV: BOCYL', 'http://bocyl', 'D.L.:')):
                 continue
@@ -205,7 +208,7 @@ def knowledge(lines: list[Line], code: str, course: int) -> list[dict]:
         if (code,course,line.text)==('LCC',2,'AComunicación.'):line=replace(line,text='A. Comunicación.')
         if line.table:
             continue
-        if m := re.fullmatch(r'([A-ZÑ])\.?\s+(.+)', line.text):
+        if m := re.fullmatch(r'([A-ZÑ])(?:\.\s*|\s+)(.+)', line.text):
             letter, name = m.groups()
             if code=='AP' and course==3 and letter=='D' and name.startswith('Tecnología sostenible'):letter='E'
             assert letter not in {b['letter'] for b in blocks}, (line.page, line.text)
@@ -259,7 +262,6 @@ def apply_editorial_changes(document):
     changes={
         'CM':('ce-4','enunciado','procedimientos información','procedimientos, información'),
         'CL':('ce-4','descripcion','desde un lectura','desde una lectura'),
-        'CC':('ce-4','descripcion','el alumnadouna actitud','el alumnado una actitud'),
     }
     if area in changes:
         identifier,field,old,new=changes[area]
@@ -409,9 +411,14 @@ def grammar(lines,code,course):
     if code=='LCC':
         groups=[]
         for line in body:
-            if not groups or line.new_paragraph:groups.append([])
+            # Los cambios de fuente CJK y de página no son límites de contenido.
+            if re.match(r'^(?:Orden básico del chino|Expresión de|Afirmación:|Negación\s*\(|Interrogación\s*\(|Exclamación:)', line.text):groups.append([])
+            assert groups,(code,course,line)
             groups[-1].append(line)
         result['saberes']=[saber(words,f'{code}.{course}.D.{n:02d}') for n,words in enumerate(groups,1)]
+        assert len(groups)=={1:14,2:16,3:24,4:28}[course],(course,len(groups))
+        for item in result['saberes']:
+            item['texto']['es']=re.sub(r'(?<=[\u3400-\u9fff])\s+(?=[\u3400-\u9fff，。？！；、])','',item['texto']['es'])
     else:
         starts=[(i,tag,name) for i,l in enumerate(body) for tag,name in LANGUAGES if l.text==name]
         assert [tag for _,tag,_ in starts]==[tag for tag,_ in LANGUAGES],(code,course,starts)
@@ -535,19 +542,13 @@ def extract_new_source(source_id,specs,first,last,diversification=False):
         # Las secciones gramaticales multilingües conservan su puntuación propia.
         for dev in doc['desarrollos']:
             for criterion in dev['criteriosEvaluacion']:
+                if code=='LCC' and criterion['id']=='cri-1-2-4':criterion['texto']['es']=criterion['texto']['es'].rstrip(',')
                 if not criterion['texto']['es'].endswith(('.', '?', '!')):criterion['texto']['es']+='.'
             for block in dev['bloquesSaberes']:
                 if block['codigo']=='D' and code in {'LE','SLE','LCC'}:continue
                 for part in block.get('apartados',[block]):
                     for item in part['saberes']:
-                        if not item['texto']['es'].endswith(('.', '?', '!')):item['texto']['es']+='.'
-        if code=='LCC':
-            matches=0
-            for ce in doc['competenciasEspecificas']:
-                for j,paragraph in enumerate(ce.get('descripcion',{}).get('es',[])):
-                    matches+=paragraph.count('intencióny')
-                    ce['descripcion']['es'][j]=paragraph.replace('intencióny','intención y')
-            assert matches==1
+                        if not item['texto']['es'].endswith(('.', '?', '!', ':')):item['texto']['es']+='.'
         result.append(doc)
     return result
 
@@ -559,6 +560,7 @@ def extract():
     subjects=extract_new_source(SOURCE_ID,NEW_AREAS,183,671)
     scopes=extract_new_source('es-cl-eso-orden-edu-1332-2023',DIVERSIFICATION,15,83,True)
     SOURCE_ID='es-cl-eso-decreto-39-2022'
+    for doc in reviewed+subjects+scopes:apply_final_changes(doc)
     return reviewed+subjects+scopes
 
 

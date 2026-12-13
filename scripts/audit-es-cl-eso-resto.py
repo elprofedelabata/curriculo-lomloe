@@ -8,6 +8,8 @@ from pathlib import Path
 import re
 import sys
 
+from es_cl_final_audit import published_final
+
 ROOT=Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location('audit_first',ROOT/'scripts/audit-es-cl-eso.py')
 base=importlib.util.module_from_spec(spec);spec.loader.exec_module(base)
@@ -58,6 +60,7 @@ def verify(doc,source):
         ids.append(item['id']);origins+=1
 
     def text(value,context):
+        value=published_final(value,'eso',code,context.get('id'))
         full=compact(value)
         if not source.text.startswith(full,source.position) and value.endswith('.') and source.text.startswith(compact(value[:-1]),source.position):
             PUNCTUATION_EVENTS.append({'materia':code,**context})
@@ -73,7 +76,7 @@ def verify(doc,source):
         statement=ce['enunciado']['es']
         if (code,ce['id']) in {('MUS','ce-4'),('TAE','ce-3')}:statement=statement[:-1]
         source.take(ce['codigoOficial']+'.'+statement)
-        for paragraph in ce.get('descripcion',{}).get('es',[]):source.take(paragraph.replace('intención y','intencióny') if code=='LCC' and ce['id']=='ce-1' else paragraph)
+        for paragraph in ce.get('descripcion',{}).get('es',[]):source.take(paragraph)
         source.prefix(r'Estacompetencia(?:específica)?seconectaconlossiguientesdescriptores(?:operativos)?(?:de[l]?Perfildesalida)?[:;]')
         reference_count+=refs(source,ce['descriptoresOperativosRefs'],{'materia':code,'elemento':'competencia','codigo':ce['codigoOficial']})
         origin(ce,start)

@@ -62,4 +62,6 @@ node scripts/validate-site.mjs
 
 El extractor requiere PyMuPDF; el auditor, PyMuPDF para la geometría, Poppler (`pdftotext`) y `jsonschema`, cuya ubicación puede indicarse con `--packages`.
 
-Con esta revisión el proyecto tiene **804 JSON curriculares revisados**. Castilla y León reúne sus **102 JSON extraídos, cotejados y revisados** de las cinco etapas. La ficha de Lengua y Cultura Gallega se mantiene separada. El registro reúne **663 decisiones confirmadas, sin pendientes**; Castilla y León aporta 250, incluidas las 22 de CFGB.
+Al cerrar CFGB el 4 de diciembre de 2026, el proyecto tenía **804 JSON curriculares revisados**. Castilla y León reúne sus **102 JSON extraídos, cotejados y revisados** de las cinco etapas. La ficha de Lengua y Cultura Gallega se mantiene separada. El registro reúne **663 decisiones confirmadas, sin pendientes**; Castilla y León aporta 250, incluidas las 22 de CFGB.
+
+La [auditoría final del 11 de diciembre de 2026](REVISION-FINAL.md) recoge las correcciones posteriores y el estado actual: 102 currículos y 281 decisiones territoriales confirmadas. Los recuentos globales del cierre de esta etapa son históricos.

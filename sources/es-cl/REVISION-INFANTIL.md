@@ -63,4 +63,6 @@ Los tres documentos nuevos cumplen el esquema actualizado. También se compararo
 
 Esta comprobación detectó **386 rechazos previos en 18 JSON anteriores**, por restricciones de formato de `codigoOficial`, de `id` y por un valor de tipo de fuente. Por ejemplo, el esquema anterior no admite algunos códigos locales publicados como `A.5` que ya utilizan documentos de Aragón. Este hallazgo corresponde a la compatibilidad técnica de esos formatos y se deja separado del cotejo curricular de Castilla y León. No se han alterado esos documentos ni se han convertido estos rechazos en incidencias de la normativa de Infantil.
 
-La construcción y validación del sitio están superadas con **705 materias, 40 etapas territoriales y 432 incidencias**. Los 19 registros de Infantil de Castilla y León están confirmados; las 432 decisiones del catálogo constan revisadas.
+Al cerrar Infantil el 2 de diciembre de 2026, la construcción y validación del sitio estaban superadas con **705 materias, 40 etapas territoriales y 432 incidencias**. Los 19 registros de Infantil de Castilla y León están confirmados; las 432 decisiones del catálogo constan revisadas.
+
+La [auditoría final del 11 de diciembre de 2026](REVISION-FINAL.md) recoge las correcciones posteriores y el estado actual: 102 currículos y 281 decisiones territoriales confirmadas. Los recuentos globales del cierre de esta etapa son históricos.

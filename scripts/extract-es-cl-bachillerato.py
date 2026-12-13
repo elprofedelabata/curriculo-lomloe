@@ -10,6 +10,7 @@ from pathlib import Path
 import re
 import sys
 
+from es_cl_final_changes import apply_final_changes
 import fitz
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -160,6 +161,7 @@ def extract(areas=AREAS, reviewed=True, review_date='2026-12-03'):
                'introduccion': {'es': layout.paragraphs(lines[1:curriculum])}, 'competenciasEspecificas': competencies, 'desarrollos': developments,
                'revision': {'estado': 'revisado' if reviewed else 'borrador', 'fuenteComprobada': True, 'fechaUltimaRevision': review_date, 'metodo': 'Extracción por coordenadas con PyMuPDF, cotejo íntegro independiente con Poppler, inspección visual y revisión humana final.' if reviewed else 'Extracción por coordenadas con PyMuPDF, cotejo íntegro independiente con Poppler e inspección visual.', 'notas': notes}}
         normalize(doc)
+        apply_final_changes(doc)
         result.append(doc)
     return result
 

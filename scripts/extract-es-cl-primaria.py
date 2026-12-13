@@ -11,6 +11,7 @@ from pathlib import Path
 import re
 import sys
 
+from es_cl_final_changes import apply_final_changes
 import fitz
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -93,7 +94,9 @@ def page_rows(page, number: int, clip=None) -> list[Line]:
     for block in page.get_text('dict')['blocks']:
         for row in block.get('lines', []):
             spans = [s for s in row['spans'] if s['text'].strip()]
-            text = ' '.join(''.join(s['text'] for s in spans).split())
+            # Los fragmentos que solo contienen espacios también separan palabras.
+            text = ' '.join(''.join(s['text'] for s in row['spans']).split())
+            text = re.sub(r'\(\s+\)', '()', text)
             box = fitz.Rect(row['bbox']) * matrix
             if not text or box.y0 < 94 or text.startswith(('CV: BOCYL', 'http://bocyl', 'D.L.:')):
                 continue
@@ -381,6 +384,7 @@ def extract() -> list[dict]:
                          'metodo': 'Extracción por coordenadas con PyMuPDF, cotejo íntegro independiente con Poppler, inspección visual y revisión humana final.', 'notas': notes},
         }
         apply_editorial_changes(doc)
+        apply_final_changes(doc)
         result.append(doc)
     return result
 

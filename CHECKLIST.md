@@ -27,7 +27,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 - **Cantabria:** 102 de 102 JSON revisados de las cinco etapas, con 109 decisiones confirmadas y dos fichas de Diversificación por remisión.
 - **Castilla-La Mancha:** tres áreas de Infantil, siete de Primaria, 31 currículos de ESO, 50 de Bachillerato y los dos ámbitos comunes de CFGB revisados, con 65 decisiones confirmadas. Las fuentes de las cinco etapas están archivadas.
 
-- **Castilla y León:** fuentes oficiales de las cinco etapas archivadas y 103 referencias inventariadas, incluida la ficha de Lengua y Cultura Gallega. Los 102 JSON curriculares de Infantil, Primaria, ESO y Diversificación, Bachillerato y los ámbitos comunes de CFGB están extraídos, cotejados y revisados, con 250 decisiones confirmadas y aplicadas. Las cinco etapas quedan completadas dentro del alcance del proyecto.
+- **Castilla y León:** fuentes oficiales de las cinco etapas archivadas y 103 referencias inventariadas, incluida la ficha de Lengua y Cultura Gallega. Los 102 JSON curriculares de Infantil, Primaria, ESO y Diversificación, Bachillerato y los ámbitos comunes de CFGB están extraídos, cotejados y revisados, con 281 decisiones confirmadas y aplicadas. Las cinco etapas quedan completadas dentro del alcance del proyecto.
 
 ## Andalucía
 

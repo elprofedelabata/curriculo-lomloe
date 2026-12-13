@@ -136,4 +136,6 @@ node scripts/validate-site.mjs
 
 Los extractores requieren PyMuPDF; los auditores, Poppler (`pdftotext`) y `jsonschema`, cuya ubicación puede indicarse con `--packages`.
 
-La construcción incluye **802 JSON curriculares revisados**. El registro contiene **641 decisiones confirmadas, sin pendientes**; Castilla y León reúne 228 decisiones revisadas, de las cuales 110 corresponden a Bachillerato. Los 28 JSON aprobados antes de esta ampliación mantienen sus SHA-256.
+Al cerrar Bachillerato el 4 de diciembre de 2026, la construcción incluía **802 JSON curriculares revisados**. El registro contiene **641 decisiones confirmadas, sin pendientes**; Castilla y León reúne 228 decisiones revisadas, de las cuales 110 corresponden a Bachillerato. Los 28 JSON aprobados antes de esta ampliación mantienen sus SHA-256.
+
+La [auditoría final del 11 de diciembre de 2026](REVISION-FINAL.md) recoge las correcciones posteriores y el estado actual: 102 currículos y 281 decisiones territoriales confirmadas. Los recuentos globales del cierre de esta etapa son históricos.

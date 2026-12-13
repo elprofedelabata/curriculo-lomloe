@@ -1,6 +1,6 @@
 # Revisión de ESO y Diversificación de Castilla y León
 
-El **3 de diciembre de 2026** quedan extraídos, cotejados y revisados los **39 JSON curriculares**: las 36 materias del anexo III del Decreto 39/2022 y los tres ámbitos del anexo III de la Orden EDU/1332/2023. Las 73 decisiones están confirmadas y aplicadas: las quince de las ocho materias iniciales y las [58 de los 31 JSON restantes](../../incidencias/es-cl.md#eso-y-diversificación--decisiones-revisadas). Todos los archivos quedan en estado `revisado`, con la fuente comprobada y la revisión humana final completada.
+Tras la auditoría final del **11 de diciembre de 2026**, los **39 JSON curriculares** de ESO y Diversificación quedan extraídos, cotejados y revisados. Sus **86 decisiones** están confirmadas y aplicadas. Se conservan las 71 decisiones iniciales de la normativa, se retiran dos errores propios de extracción y se incorporan quince correcciones del original. El [informe final](REVISION-FINAL.md) y la [correspondencia de identificadores](CORRESPONDENCIA-IDENTIFICADORES.json) documentan la revisión.
 
 Lengua y Cultura Gallega se documenta además como [ficha de concreción de centro](../../data/es-cl/eso/optativas-abiertas.json). No se suma como un currículo autonómico cerrado.
 
@@ -33,7 +33,7 @@ Lengua y Cultura Gallega se documenta además como [ficha de concreción de cent
 | Latín | D39, 349–362 | 5 | 4 | 24 | 37 |
 | Lengua Castellana y Literatura | D39, 362–396 | 10 | 1 / 2 / 3 / 4 | 27 / 27 / 23 / 23 | 59 / 67 / 48 / 46 |
 | Lengua Extranjera | D39, 396–451 | 6 | 1 / 2 / 3 / 4 | 20 / 20 / 21 / 21 | 79 / 91 / 116 / 124 |
-| Lengua y Cultura China | D39, 451–480 | 5 | 1 / 2 / 3 / 4 | 20 / 20 / 21 / 21 | 39 / 41 / 47 / 60 |
+| Lengua y Cultura China | D39, 451–480 | 5 | 1 / 2 / 3 / 4 | 20 / 20 / 21 / 21 | 39 / 41 / 50 / 54 |
 | Literatura Universal | D39, 480–488 | 4 | 4 | 10 | 23 |
 | Matemáticas | D39, 489–524 | 10 | 1 / 2 / 3 / 4A / 4B | 23 / 23 / 23 / 23 / 23 | 52 / 50 / 55 / 53 / 57 |
 | Música | D39, 524–541 | 4 | 2 / 3 / 4 | 19 / 14 / 15 | 39 / 34 / 35 |
@@ -50,7 +50,7 @@ Lengua y Cultura Gallega se documenta además como [ficha de concreción de cent
 | Ámbito Lingüístico y Social | O1332, 41–62 | 7 | 3 / 4 | 21 / 19 | 21 / 27 |
 | Ámbito Práctico | O1332, 63–83 | 8 | 3 / 4 | 19 / 27 | 17 / 26 |
 
-El resultado contiene **228 competencias específicas, 79 desarrollos, 1.469 criterios y 3.085 contenidos**, con **4.782 procedencias** de competencias, criterios y contenidos. Las ocho materias ya revisadas conservan idénticos sus archivos. La presentación, las contribuciones, las explicaciones de los elementos curriculares y las orientaciones anteriores al currículo se conservan en `introduccion`.
+El resultado contiene **228 competencias específicas, 79 desarrollos, 1.469 criterios y 3.082 contenidos**, con **4.779 procedencias** de competencias, criterios y contenidos. Los cambios de la auditoría final se reproducen en el extractor y se documentan por separado de las erratas del original. La presentación, las contribuciones, las explicaciones de los elementos curriculares y las orientaciones anteriores al currículo se conservan en `introduccion`.
 
 ## Representación común
 
@@ -60,7 +60,7 @@ No se fuerza la presencia de criterios de todas las competencias en cada curso: 
 
 Matemáticas conserva un único archivo y cinco desarrollos: primero, segundo y tercero, y las opciones A y B de cuarto mediante `variante.codigo: a/b`. Los criterios de cuarto usan identificadores como `cri-4-a-1-1` y `cri-4-b-1-1`; los contenidos incorporan los prefijos internos `MAA` y `MAB`. Las opciones no son exigencias simultáneas. El esquema curricular 0.10.0 ya admite estas variantes y no se ha modificado.
 
-Lengua Extranjera y Segunda Lengua Extranjera conservan las secciones gramaticales separadas por alemán, francés, inglés, italiano y portugués. Se representan en el agrupador interno `D` con apartados `de`, `fr`, `en`, `it` y `pt`; cada unidad funcional numerada se mantiene íntegra, con todos sus ejemplos. Lengua y Cultura China utiliza también un agrupador interno D para sus párrafos gramaticales. **D no es un cuarto bloque oficial** en estas materias: la fuente publica estas secciones sin letra. Los tres archivos conservan 690 contenidos gramaticales, incluidos en el total general. Se mantienen los caracteres chinos, los ejemplos y su puntuación; las normalizaciones de punto final de esta tanda excluyen estas secciones.
+Lengua Extranjera y Segunda Lengua Extranjera conservan las secciones gramaticales separadas por alemán, francés, inglés, italiano y portugués. Se representan en el agrupador interno `D` con apartados `de`, `fr`, `en`, `it` y `pt`; cada unidad funcional numerada se mantiene íntegra, con todos sus ejemplos. Lengua y Cultura China utiliza también un agrupador interno D para sus párrafos gramaticales. **D no es un cuarto bloque oficial** en estas materias: la fuente publica estas secciones sin letra. Los tres archivos conservan 687 contenidos gramaticales, incluidos en el total general. Se mantienen los caracteres chinos y los ejemplos; las correcciones de paréntesis y redacción aprobadas están en el registro. Chino conserva 14, 16, 24 y 28 párrafos gramaticales por curso. La normalización general de punto final excluye estas secciones.
 
 En el Ámbito Lingüístico y Social cada unidad numerada conserva sus viñetas subordinadas dentro del mismo contenido, sin perder texto ni introducir vínculos con criterios. Los restantes bloques conservan sus apartados y contenidos publicados.
 
@@ -70,7 +70,7 @@ Los cursos primero y segundo del programa se representan como tercero y cuarto d
 
 Se representan los tres currículos autonómicos publicados, incluido el Ámbito Práctico. Su artículo 14 permite como alternativa un currículo específico diseñado por el centro y sujeto a autorización. Esa alternativa no se inventa ni se agrega al currículo autonómico como una exigencia simultánea. La disposición adicional segunda exige un único currículo del ámbito durante los dos cursos del programa.
 
-La Orden entra en vigor el **30 de noviembre de 2023**. Su disposición transitoria mantiene durante 2023/2024 los términos de las autorizaciones anteriores. Se sitúa la aplicación ordinaria del currículo publicado en 2024/2025, conservando la entrada en vigor y la salvedad transitoria en las notas. **Es una interpretación editorial confirmada por el usuario el 3 de diciembre de 2026**, registrada en `CL-ESO-071` a `073`; el anexo no fija expresamente esa fecha de implantación. Las notas de los tres JSON identifican expresamente el carácter editorial de esta fecha.
+La Orden entra en vigor el **30 de noviembre de 2023**. Su disposición transitoria mantiene durante 2023/2024 los términos de las autorizaciones anteriores. Se sitúa la aplicación ordinaria del currículo publicado en 2024/2025, conservando la entrada en vigor y la salvedad transitoria en las notas. **Es una interpretación editorial confirmada por el usuario el 3 de diciembre de 2026**, registrada en `CL-ESO-069` a `071`; el anexo no fija expresamente esa fecha de implantación. Las notas de los tres JSON identifican expresamente el carácter editorial de esta fecha.
 
 Para las materias del decreto se conserva su entrada en vigor el 1 de octubre de 2022 y el calendario de implantación de la disposición final primera: primero y tercero en 2022/2023; segundo y cuarto, en 2023/2024. Las materias de curso único se sitúan según los artículos 15 y 16. Cultura Clásica de segundo mantiene su condición de optativa común, y Lengua y Cultura China, la oferta sujeta a solicitud del centro.
 
@@ -82,17 +82,17 @@ El esquema de fichas abiertas admite ahora cursos de 1 a 6, coherentemente con l
 
 ## Mapas y decisiones editoriales
 
-Hay **2.180 referencias en las competencias y 8.562 en los criterios**, un total de **10.742**. Las decisiones confirmadas normalizan siglas no válidas, separadores y duplicados, además de redacción y puntuación. El registro enumera todos los identificadores y páginas de los 74 puntos finales añadidos: 42 criterios, 30 contenidos y dos enunciados de competencia. Las listas gramaticales mantienen su puntuación propia.
+Hay **2.180 referencias en las competencias y 8.562 en los criterios**, un total de **10.742**. Las decisiones confirmadas normalizan siglas no válidas, separadores y duplicados, además de redacción y puntuación. El registro enumera los identificadores y páginas de los cierres de puntuación corregidos. Se han retirado los falsos casos que eran títulos de bloque o viñetas terminadas en dos puntos, y se distingue la sustitución de una coma final de la adición de un punto. Las listas gramaticales conservan su puntuación salvo las erratas expresamente aprobadas.
 
-El cotejo independiente comprueba las **39 matrices de competencias, 228 filas y 2.179 marcas**. Hay ocho discrepancias entre listas y mapas: la de Biología y Geología y otras siete de Geografía e Historia, Lengua Extranjera, Lengua y Cultura China (dos), Matemáticas, Música y Taller de Artes Escénicas. Se mantienen las enumeraciones narrativas explícitas por decisión confirmada del usuario; ambas listas completas figuran en `CL-ESO-063` a `069`. La selección entre pasajes discordantes se identifica como editorial y no como equivalencia entre descriptores.
+El cotejo independiente comprueba las **39 matrices de competencias, 228 filas y 2.179 marcas**. Hay ocho discrepancias entre listas y mapas: la de Biología y Geología y otras siete de Geografía e Historia, Lengua Extranjera, Lengua y Cultura China (dos), Matemáticas, Música y Taller de Artes Escénicas. Se mantienen las enumeraciones narrativas explícitas por decisión confirmada del usuario; ambas listas completas figuran en `CL-ESO-061` a `067`. La selección entre pasajes discordantes se identifica como editorial y no como equivalencia entre descriptores.
 
-Se comprueban además **133 filas y 930 marcas** de las matrices de criterios de los tres ámbitos y los dos cursos. Todas las listas de descriptores coinciden tras identificar una discordancia de rótulo: la fila 6.3 del mapa de primero del Ámbito Lingüístico y Social coincide con el criterio 6.2 del desarrollo. `CL-ESO-070` confirma conservar el 6.2, sin crear un criterio adicional.
+Se comprueban además **133 filas y 930 marcas** de las matrices de criterios de los tres ámbitos y los dos cursos. Todas las listas de descriptores coinciden tras identificar una discordancia de rótulo: la fila 6.3 del mapa de primero del Ámbito Lingüístico y Social coincide con el criterio 6.2 del desarrollo. `CL-ESO-068` confirma conservar el 6.2, sin crear un criterio adicional.
 
-Otros casos relevantes son la cabecera «Competencia específica 5» sobre los criterios 4.1 y 4.2 de Literatura Universal, cuando solo existen cuatro competencias, y la letra D repetida en los bloques Digitalización y Tecnología sostenible del primer curso del Ámbito Práctico. Sus reconstrucciones se documentan expresamente en `CL-ESO-042` y `043`.
+Otros casos relevantes son la cabecera «Competencia específica 5» sobre los criterios 4.1 y 4.2 de Literatura Universal, cuando solo existen cuatro competencias, y la letra D repetida en los bloques Digitalización y Tecnología sostenible del primer curso del Ámbito Práctico. Sus reconstrucciones se documentan expresamente en `CL-ESO-041` y `042`.
 
 ## Cotejo y reproducción
 
-El extractor utiliza PyMuPDF para leer texto, coordenadas y párrafos. Los auditores utilizan Poppler de forma independiente, sin importar funciones del extractor. Cotejan íntegramente los capítulos, sus referencias normalizadas y las páginas de las 4.782 procedencias. Los pasajes afectados por las decisiones editoriales se comparan reconstruyendo expresamente su forma publicada. Los 39 JSON cumplen el esquema 0.10.0; se comprueban también identificadores únicos y referencias entre criterios y competencias.
+El extractor utiliza PyMuPDF para leer texto, coordenadas y párrafos. Los auditores utilizan Poppler de forma independiente, sin importar funciones del extractor. Cotejan íntegramente los capítulos, sus referencias normalizadas y las páginas de las 4.779 procedencias. Los pasajes afectados por las decisiones editoriales se comparan reconstruyendo expresamente su forma publicada. Los 39 JSON cumplen el esquema 0.10.0; se comprueban también identificadores únicos y referencias entre criterios y competencias.
 
 Los mapas se leen mediante coordenadas de palabras de `pdftotext -bbox`. Se verifican los títulos, las 34 columnas, todas las filas y la asignación de todas las marcas. El auditor fija las ocho discrepancias y la discordancia de rótulo encontradas, de modo que cualquier otra diferencia provoca un fallo.
 
@@ -109,4 +109,4 @@ node scripts/validate-site.mjs
 
 El extractor requiere PyMuPDF; los auditores, Poppler (`pdftotext`) y, para validar el esquema, `jsonschema`, cuya ubicación puede indicarse con `--packages`. Las fuentes se verifican por SHA-256. Los nueve PDF archivados se conservan íntegros.
 
-El sitio generado incluye **754 documentos curriculares revisados**. Hay además cuatro fichas de optativas abiertas, una de ellas de Castilla y León. El registro contiene **531 decisiones confirmadas, sin pendientes**; Castilla y León reúne 118 confirmadas, de las cuales 73 corresponden a ESO y Diversificación. La extracción, el cotejo y la revisión humana de esta etapa están completos.
+El sitio generado incluye **804 documentos curriculares revisados**, cuatro fichas de optativas abiertas y **694 decisiones confirmadas**. Castilla y León reúne 102 currículos y 281 decisiones, de las que 86 corresponden a ESO y Diversificación. La extracción, el cotejo y la revisión humana están completos.

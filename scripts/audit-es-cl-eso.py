@@ -9,6 +9,8 @@ import subprocess
 import sys
 import unicodedata
 import xml.etree.ElementTree as ET
+from es_cl_final_audit import published_final
+
 ROOT=Path(__file__).resolve().parents[1]
 NORMATIVE=ROOT/'sources/es-cl/normativa'
 DATA=ROOT/'data/es-cl/eso/materias'
@@ -29,13 +31,12 @@ def compact(value):return re.sub(r'\s+','',unicodedata.normalize('NFC',value))
 def published(value,identifier=None,area=None):
     if identifier is None and area=='CM':value=value.replace('procedimientos, información','procedimientos información')
     if identifier is None and area=='CL':value=value.replace('desde una lectura','desde un lectura')
-    if identifier is None and area=='CC':value=value.replace('el alumnado una actitud','el alumnadouna actitud')
     endings={'CM.1.B.1.02','CM.2.A.4.02','CL.2.B.04','CL.2.B.06','CL.3.B.04','CL.3.B.05','EE.4.D.07'}
     if (area=='BYG' and identifier in {'cri-1-1-3','cri-1-2-2','cri-3-2-2','cri-4-3-3','cri-4-5-1','cri-4-5-3'}) or identifier in endings:
         assert value.endswith('.'),identifier
         value=value[:-1]
     if identifier=='DIG.4.D.04':value='-'+value
-    return value
+    return published_final(value, 'eso', area, identifier)
 
 def raw_pages(pdf, first, last):
     data=subprocess.check_output(['pdftotext','-layout','-enc','UTF-8','-f',str(first),'-l',str(last),str(pdf),'-'],text=True,encoding='utf-8')

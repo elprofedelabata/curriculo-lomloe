@@ -12,6 +12,8 @@ import sys
 import unicodedata
 import xml.etree.ElementTree as ET
 
+from es_cl_final_audit import published_final
+
 ROOT = Path(__file__).resolve().parents[1]
 NORMATIVE = ROOT / 'sources/es-cl/normativa'
 DATA = ROOT / 'data/es-cl/primaria/materias'
@@ -101,7 +103,7 @@ def published(value, identifier=None, area=None):
         if new=='un peu' and identifier not in {f'LE.{n}.D.2.08' for n in range(1,7)}|{'SLE.6.D.2.06'}:continue
         if new=='Hilfe!' and identifier not in {f'LE.{n}.D.1.03' for n in range(3,7)}|{'SLE.6.D.1.03'}:continue
         value=value.replace(new,old)
-    return value
+    return published_final(value, 'primaria', area, identifier)
 
 
 def raw_pages(pdf, first, last):
