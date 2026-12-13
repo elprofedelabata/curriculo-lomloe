@@ -2,7 +2,7 @@
   "territorio": "es-ct",
   "fecha": "2026-12-13",
   "estado": "parcial",
-  "criterioAgrupacion": "Inventario iniciado con los cuatro ejes de Infantil del anexo 2 del Decreto 21/2023. Las demás etapas tienen fuentes archivadas, pero todavía no están inventariadas. Las competencias son comunes a ambos ciclos; los criterios corresponden al final de la etapa y los saberes se publican por ciclos. Los elementos del primer ciclo son orientativos según el artículo 6.7. Los localizadores son posiciones del PDF completo, empezando por 1; las páginas se comparten cuando en una termina un eje y comienza otro.",
+  "criterioAgrupacion": "Inventario parcial de Infantil y Primaria. Las demás etapas tienen fuentes archivadas. Cada eje de Infantil y cada área de Primaria tiene un JSON. Las tres áreas lingüísticas que comparten currículo se enlazan al mismo capítulo. Los localizadores son posiciones del PDF completo, empezando en 1.",
   "curriculos": [
     {
       "etapa": "infantil",
@@ -83,6 +83,247 @@
       ],
       "organizacion": "Competencias comunes, saberes por ciclos y criterios de final de etapa publicados una sola vez. Primer ciclo orientativo.",
       "jsonPath": "data/es-ct/infantil/materias/eix-4-diversitat-del-mon.json"
+    },
+    {
+      "etapa": "primaria",
+      "tipo": "area",
+      "nombre": "Aranès i Literatura a l’Aran",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "2",
+          "paginaInicio": 45,
+          "paginaFin": 47,
+          "funcion": "introduccion-compartida"
+        },
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "2",
+          "paginaInicio": 48,
+          "paginaFin": 67
+        }
+      ],
+      "ciclos": [
+        1,
+        2,
+        3
+      ],
+      "organizacion": "Competencias comunes y criterios y saberes por ciclos. Capítulo curricular compartido entre aranés, castellano y catalán. Aplicación en Aran.",
+      "jsonPath": "data/es-ct/primaria/materias/aranes-i-literatura.json"
+    },
+    {
+      "etapa": "primaria",
+      "tipo": "area",
+      "nombre": "Llengua Castellana i Literatura",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "2",
+          "paginaInicio": 45,
+          "paginaFin": 47,
+          "funcion": "introduccion-compartida"
+        },
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "2",
+          "paginaInicio": 48,
+          "paginaFin": 67
+        }
+      ],
+      "ciclos": [
+        1,
+        2,
+        3
+      ],
+      "organizacion": "Competencias comunes y criterios y saberes por ciclos. Capítulo curricular compartido entre aranés, castellano y catalán.",
+      "jsonPath": "data/es-ct/primaria/materias/llengua-castellana-i-literatura.json"
+    },
+    {
+      "etapa": "primaria",
+      "tipo": "area",
+      "nombre": "Llengua Catalana i Literatura",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "2",
+          "paginaInicio": 45,
+          "paginaFin": 47,
+          "funcion": "introduccion-compartida"
+        },
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "2",
+          "paginaInicio": 48,
+          "paginaFin": 67
+        }
+      ],
+      "ciclos": [
+        1,
+        2,
+        3
+      ],
+      "organizacion": "Competencias comunes y criterios y saberes por ciclos. Capítulo curricular compartido entre aranés, castellano y catalán.",
+      "jsonPath": "data/es-ct/primaria/materias/llengua-catalana-i-literatura.json"
+    },
+    {
+      "etapa": "primaria",
+      "tipo": "area",
+      "nombre": "Llengua Estrangera",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "2",
+          "paginaInicio": 45,
+          "paginaFin": 47,
+          "funcion": "introduccion-compartida"
+        },
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "2",
+          "paginaInicio": 68,
+          "paginaFin": 89
+        }
+      ],
+      "ciclos": [
+        1,
+        2,
+        3
+      ],
+      "organizacion": "Competencias comunes y criterios y saberes por ciclos.",
+      "jsonPath": "data/es-ct/primaria/materias/llengua-estrangera.json"
+    },
+    {
+      "etapa": "primaria",
+      "tipo": "area",
+      "nombre": "Segona Llengua Estrangera",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "2",
+          "paginaInicio": 45,
+          "paginaFin": 47,
+          "funcion": "introduccion-compartida"
+        },
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "2",
+          "paginaInicio": 90,
+          "paginaFin": 101
+        }
+      ],
+      "ciclos": [
+        3
+      ],
+      "organizacion": "Desarrollo único de oferta facultativa, adscrito al tercer ciclo según XTEC.",
+      "jsonPath": "data/es-ct/primaria/materias/segona-llengua-estrangera.json"
+    },
+    {
+      "etapa": "primaria",
+      "tipo": "area",
+      "nombre": "Coneixement del Medi Natural, Social i Cultural",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "2",
+          "paginaInicio": 102,
+          "paginaFin": 124
+        }
+      ],
+      "ciclos": [
+        1,
+        2,
+        3
+      ],
+      "organizacion": "Competencias comunes y criterios y saberes por ciclos.",
+      "jsonPath": "data/es-ct/primaria/materias/coneixement-del-medi-natural-social-i-cultural.json"
+    },
+    {
+      "etapa": "primaria",
+      "tipo": "area",
+      "nombre": "Educació Artística",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "2",
+          "paginaInicio": 125,
+          "paginaFin": 141
+        }
+      ],
+      "ciclos": [
+        1,
+        2,
+        3
+      ],
+      "organizacion": "Competencias comunes y criterios y saberes por ciclos.",
+      "jsonPath": "data/es-ct/primaria/materias/educacio-artistica.json"
+    },
+    {
+      "etapa": "primaria",
+      "tipo": "area",
+      "nombre": "Educació en Valors Cívics i Ètics",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "2",
+          "paginaInicio": 142,
+          "paginaFin": 150
+        }
+      ],
+      "ciclos": [
+        3
+      ],
+      "organizacion": "Desarrollo común para quinto o sexto. La elección corresponde al centro.",
+      "jsonPath": "data/es-ct/primaria/materias/educacio-en-valors-civics-i-etics.json"
+    },
+    {
+      "etapa": "primaria",
+      "tipo": "area",
+      "nombre": "Educació Física",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "2",
+          "paginaInicio": 151,
+          "paginaFin": 172
+        }
+      ],
+      "ciclos": [
+        1,
+        2,
+        3
+      ],
+      "organizacion": "Competencias comunes y criterios y saberes por ciclos.",
+      "jsonPath": "data/es-ct/primaria/materias/educacio-fisica.json"
+    },
+    {
+      "etapa": "primaria",
+      "tipo": "area",
+      "nombre": "Matemàtiques",
+      "estado": "revisado",
+      "localizadores": [
+        {
+          "fuenteRef": "es-ct-educacion-basica-decreto-175-2022",
+          "anexo": "2",
+          "paginaInicio": 173,
+          "paginaFin": 193
+        }
+      ],
+      "ciclos": [
+        1,
+        2,
+        3
+      ],
+      "organizacion": "Competencias comunes y criterios y saberes por ciclos.",
+      "jsonPath": "data/es-ct/primaria/materias/matematiques.json"
     }
   ]
 }

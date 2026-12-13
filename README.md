@@ -1,6 +1,6 @@
 # Currículo LOMLOE en JSON
 
-Datos estructurados y reutilizables del currículo LOMLOE. Actualmente incluye 808 JSON curriculares revisados. Se reparten entre Andalucía (102), Aragón (116), el Principado de Asturias (87), Illes Balears (93), Canarias (109), Cantabria (102), Castilla-La Mancha (93), Castilla y León (102) y Cataluña (4 ejes de Infantil). Canarias incluye las dos concreciones de Lengua para el silbo gomero de Primaria y ESO. Tres optativas asturianas de Bachillerato y Lengua y Cultura Gallega de cuarto de ESO de Castilla y León se documentan mediante fichas informativas de desarrollo abierto, separadas de los JSON curriculares. El avance se detalla en la [checklist](CHECKLIST.md) y las discrepancias detectadas durante el cotejo se reúnen en el [registro de incidencias](INCIDENCIAS.md).
+Datos estructurados y reutilizables del currículo LOMLOE. Actualmente incluye 818 JSON curriculares revisados. Se reparten entre Andalucía (102), Aragón (116), el Principado de Asturias (87), Illes Balears (93), Canarias (109), Cantabria (102), Castilla-La Mancha (93), Castilla y León (102) y Cataluña (4 ejes de Infantil y 10 áreas de Primaria). Canarias incluye las dos concreciones de Lengua para el silbo gomero de Primaria y ESO. Tres optativas asturianas de Bachillerato y Lengua y Cultura Gallega de cuarto de ESO de Castilla y León se documentan mediante fichas informativas de desarrollo abierto, separadas de los JSON curriculares. El avance se detalla en la [checklist](CHECKLIST.md) y las discrepancias detectadas durante el cotejo se reúnen en el [registro de incidencias](INCIDENCIAS.md).
 
 ## Progreso del proyecto
 
@@ -16,7 +16,7 @@ El objetivo es convertir a JSON los currículos oficiales de **Infantil, Primari
 | Cantabria | ✅ 3/3 | ✅ 7/7 | ✅ 37/37 | ✅ 53/53 | ✅ 2/2 |
 | Castilla-La Mancha | ✅ 3/3 | ✅ 7/7 | ✅ 31/31 | ✅ 50/50 | ✅ 2/2 |
 | Castilla y León | ✅ 3/3 | ✅ 10/10 | ✅ 39/39 | ✅ 48/48 | ✅ 2/2 |
-| Cataluña | ✅ 4/4 | 📚 | 📚 | 📚 | 📚 |
+| Cataluña | ✅ 4/4 | ✅ 10/10 | 📚 | 📚 | 📚 |
 | Comunitat Valenciana | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Extremadura | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Galicia | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -63,6 +63,8 @@ Bachillerato de Castilla y León tiene sus **48 JSON extraídos, cotejados y rev
 CFGB de Castilla y León tiene sus dos ámbitos comunes extraídos, cotejados y revisados: 18 competencias, cuatro desarrollos, 90 criterios y 219 contenidos. Ciencias Aplicadas incluye Formación física, con las competencias oficiales 9 y 10 y los bloques L, M y N, diferenciados por curso. Sus [22 decisiones](incidencias/es-cl.md#cfgb--decisiones-revisadas) fueron confirmadas por el usuario el 4 de diciembre de 2026 y están aplicadas. El [informe de CFGB](sources/es-cl/REVISION-CFGB.md) documenta la modificación de 2026, la representación y el contraste completo con los mapas. Con ello quedan revisados los 102 JSON curriculares de Castilla y León y sus 281 decisiones, completando las cinco etapas dentro del alcance del proyecto. La [auditoría final](sources/es-cl/REVISION-FINAL.md), aprobada el 11 de diciembre de 2026, incorpora la restitución de bloques y párrafos, la limpieza de espacios y las erratas documentadas. La [correspondencia de identificadores](sources/es-cl/CORRESPONDENCIA-IDENTIFICADORES.json) permite trasladar las referencias a contenidos reorganizados.
 
 Cataluña tiene las [fuentes oficiales de las cinco etapas](sources/es-ct/normativa/README.md) recopiladas: siete PDF del DOGC con los decretos curriculares, las modificaciones de 2024 y 2026 y las publicaciones de dos fallos judiciales. Primaria, ESO y los ámbitos comunes de CFGB comparten el Decreto 175/2022. Infantil se organiza en cuatro ejes de desarrollo y aprendizaje. Los cuatro ejes de Infantil ya están extraídos, cotejados y revisados, con 11 competencias, 46 criterios de final de etapa y 196 saberes por ciclos. Sus [cinco decisiones de normalización](incidencias/es-ct.md) están confirmadas por el usuario y aplicadas; el [informe de Infantil](sources/es-ct/REVISION-INFANTIL.md) explica la representación y el [inventario](sources/es-ct/inventario.json) localiza los cuatro archivos. La guía de fuentes documenta el calendario de aplicación de Bachillerato y el seguimiento de la segunda modificación de Educación Básica, aún en tramitación.
+
+Primaria de Cataluña tiene diez áreas extraídas, cotejadas y revisadas en catalán, con 81 competencias, 556 criterios y 1.215 saberes. Las ocho decisiones de normalización están confirmadas y aplicadas. El informe recoge los criterios de representación de los currículos lingüísticos compartidos, Segunda Lengua Extranjera y Valores. [Informe de Primaria](sources/es-ct/REVISION-PRIMARIA.md). [Registro de incidencias](incidencias/es-ct.md#primaria--incidencias-revisadas).
 
 ## Sitio web
 

@@ -14,7 +14,7 @@ Cada comunidad autónoma mantiene su propio archivo para que la revisión pueda 
 | Cantabria | [Consultar incidencias](incidencias/es-cb.md) | 109 | 0 |
 | Castilla-La Mancha | [Consultar incidencias](incidencias/es-cm.md) | 65 | 0 |
 | Castilla y León | [Consultar incidencias](incidencias/es-cl.md) | 250 | 0 |
-| Cataluña | [Consultar incidencias](incidencias/es-ct.md) | 5 | 0 |
+| Cataluña | [Consultar incidencias](incidencias/es-ct.md) | 13 | 0 |
 
 ## Convenciones generales
 

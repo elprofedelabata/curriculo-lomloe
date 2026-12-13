@@ -13,7 +13,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 
 ## Progreso global
 
-- **Currículos terminados en total:** 808.
+- **Currículos terminados en total:** 818.
 - **Extraídos pendientes de revisión:** 0.
 - **Referencias documentadas de Andalucía, Aragón, Asturias e Illes Balears:** 401 (398 currículos con desarrollo cerrado y 3 optativas de desarrollo abierto)
 - **Currículos terminados en esas cuatro comunidades:** 398 de 398
@@ -29,7 +29,7 @@ Las optativas y ámbitos sin desarrollo curricular cerrado se documentan aparte.
 
 - **Castilla y León:** fuentes oficiales de las cinco etapas archivadas y 103 referencias inventariadas, incluida la ficha de Lengua y Cultura Gallega. Los 102 JSON curriculares de Infantil, Primaria, ESO y Diversificación, Bachillerato y los ámbitos comunes de CFGB están extraídos, cotejados y revisados, con 281 decisiones confirmadas y aplicadas. Las cinco etapas quedan completadas dentro del alcance del proyecto.
 
-- **Cataluña:** fuentes oficiales de las cinco etapas recopiladas en siete PDF del DOGC, incluidas las modificaciones de Educación Básica y Bachillerato y sus publicaciones judiciales. Infantil tiene cuatro ejes extraídos, cotejados y revisados, con 11 competencias, 46 criterios y 196 saberes; las cinco decisiones de normalización están confirmadas y aplicadas. Las otras etapas siguen pendientes de inventario y extracción.
+- **Cataluña:** fuentes oficiales de las cinco etapas recopiladas en siete PDF del DOGC, incluidas las modificaciones de Educación Básica y Bachillerato y sus publicaciones judiciales. Infantil tiene cuatro ejes extraídos, cotejados y revisados, con 11 competencias, 46 criterios y 196 saberes; las cinco decisiones de normalización están confirmadas y aplicadas. Primaria tiene diez áreas extraídas, cotejadas y revisadas. ESO, Bachillerato y CFGB siguen pendientes de extracción.
 
 ## Andalucía
 
@@ -1262,7 +1262,7 @@ Los dos ámbitos están extraídos, cotejados y revisados: 18 competencias, cuat
 
 ## Cataluña
 
-Las [fuentes oficiales](sources/es-ct/normativa/README.md) están archivadas y vinculadas a las cinco etapas en el [catálogo](sources/es-ct/normativa/catalogo.json). Infantil tiene cuatro ejes inventariados, extraídos, cotejados y revisados en catalán; las cinco decisiones de normalización están confirmadas por el usuario y aplicadas. Las demás etapas aún no se han extraído.
+Las [fuentes oficiales](sources/es-ct/normativa/README.md) están archivadas y vinculadas a las cinco etapas en el [catálogo](sources/es-ct/normativa/catalogo.json). Infantil tiene cuatro ejes inventariados, extraídos, cotejados y revisados en catalán; las cinco decisiones de normalización están confirmadas por el usuario y aplicadas. Primaria ya tiene sus diez áreas extraídas, cotejadas y revisadas.
 
 ### Preparación de fuentes
 
@@ -1282,9 +1282,22 @@ El [informe de cotejo](sources/es-ct/REVISION-INFANTIL.md) documenta 11 competen
 - [x] Eix 3. Un infant que descobreix l'entorn amb curiositat — [JSON revisado](data/es-ct/infantil/materias/eix-3-descoberta-de-lentorn.json)
 - [x] Eix 4. Un infant que forma part de la diversitat del món que l'envolta — [JSON revisado](data/es-ct/infantil/materias/eix-4-diversitat-del-mon.json)
 
-### Próximas etapas
+### Primaria — revisada
 
-- [ ] Inventariar y extraer Primaria.
+Diez JSON revisados, con 81 competencias, 556 criterios y 1.215 saberes. Las ocho decisiones de normalización están confirmadas y aplicadas. [Informe](sources/es-ct/REVISION-PRIMARIA.md). [Incidencias](incidencias/es-ct.md#primaria--incidencias-revisadas).
+
+- [x] Aranès i Literatura a l’Aran — [JSON revisado](data/es-ct/primaria/materias/aranes-i-literatura.json)
+- [x] Llengua Castellana i Literatura — [JSON revisado](data/es-ct/primaria/materias/llengua-castellana-i-literatura.json)
+- [x] Llengua Catalana i Literatura — [JSON revisado](data/es-ct/primaria/materias/llengua-catalana-i-literatura.json)
+- [x] Llengua Estrangera — [JSON revisado](data/es-ct/primaria/materias/llengua-estrangera.json)
+- [x] Segona Llengua Estrangera — [JSON revisado](data/es-ct/primaria/materias/segona-llengua-estrangera.json)
+- [x] Coneixement del Medi Natural, Social i Cultural — [JSON revisado](data/es-ct/primaria/materias/coneixement-del-medi-natural-social-i-cultural.json)
+- [x] Educació Artística — [JSON revisado](data/es-ct/primaria/materias/educacio-artistica.json)
+- [x] Educació en Valors Cívics i Ètics — [JSON revisado](data/es-ct/primaria/materias/educacio-en-valors-civics-i-etics.json)
+- [x] Educació Física — [JSON revisado](data/es-ct/primaria/materias/educacio-fisica.json)
+- [x] Matemàtiques — [JSON revisado](data/es-ct/primaria/materias/matematiques.json)
+
+### Próximas etapas
 - [ ] Inventariar y extraer ESO; documentar Diversificación por remisión y comprobar las opciones de Matemáticas de cuarto tras el fallo judicial.
 - [ ] Inventariar y extraer Bachillerato, diferenciando las versiones aplicables en 2026/2027 y 2027/2028.
 - [ ] Extraer los dos ámbitos comunes de CFGB.
