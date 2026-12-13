@@ -14,7 +14,7 @@ Cada comunidad autónoma mantiene su propio archivo para que la revisión pueda 
 | Cantabria | [Consultar incidencias](incidencias/es-cb.md) | 109 | 0 |
 | Castilla-La Mancha | [Consultar incidencias](incidencias/es-cm.md) | 65 | 0 |
 | Castilla y León | [Consultar incidencias](incidencias/es-cl.md) | 250 | 0 |
-| Cataluña | [Consultar incidencias](incidencias/es-ct.md) | 36 | 0 |
+| Cataluña | [Consultar incidencias](incidencias/es-ct.md) | 39 | 0 |
 
 ## Convenciones generales
 
@@ -23,6 +23,8 @@ Estas transformaciones se aplican de forma sistemática y no se consideran incid
 - eliminación de espacios y puntos finales en las referencias a saberes;
 - conservación de todos los niveles de los códigos oficiales jerárquicos;
 - normalización de cortes de palabra producidos por saltos de línea del PDF.
+
+Si una misma incidencia afecta a varias materias, la celda «Materia» admite varios enlaces a sus JSON, separados por comas. El catálogo asocia el mismo ID a todas ellas.
 
 ## Cómo cerrar una incidencia
 

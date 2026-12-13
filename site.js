@@ -287,11 +287,26 @@ function renderMatterIncidents(catalog, matter) {
   for (const incident of incidents) {
     const item = create("div", "matter-incident");
     item.append(create("strong", "", incident.id + " · " + (incident.revisada ? "Revisada" : "Pendiente")));
-    item.append(create("p", "", incident.incidencia));
-    item.append(create("p", "", "Decisión: " + incident.decision));
+    item.append(renderIncidentText(incident.incidencia), renderIncidentText("Decisión: " + incident.decision));
     section.append(item);
   }
   return section;
+}
+
+function renderIncidentText(text) {
+  const paragraph = create("p", "");
+  const base = REPOSITORY_URL + "/blob/main/incidencias/";
+  let start = 0;
+  for (const match of text.matchAll(/\[([^\]\n]+)\]\(([^\s)]+)\)/g)) {
+    const [, label, target] = match;
+    if (!URL.canParse(target, base)) continue;
+    const url = new URL(target, base);
+    if (url.protocol !== "https:" && url.protocol !== "http:") continue;
+    paragraph.append(text.slice(start, match.index), makeLink(label, url.href));
+    start = match.index + match[0].length;
+  }
+  paragraph.append(text.slice(start));
+  return paragraph;
 }
 
 function renderDocuments(documents, territoryCode) {

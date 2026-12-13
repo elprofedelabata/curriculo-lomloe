@@ -1,6 +1,6 @@
 # Extracción de ESO de Cataluña
 
-Se han extraído y cotejado 27 JSON curriculares en catalán y tres fichas informativas de Diversificación. Las nueve decisiones editoriales quedaron confirmadas el 13 de diciembre de 2026. Valores de cuarto se clasifica como materia común y conserva los tres bloques sobre actividad física que figuran en el decreto. [Inventario](inventario.json). [Registro de incidencias](../../incidencias/es-ct.md#eso--incidencias-revisadas).
+Se han extraído y cotejado 27 JSON curriculares en catalán y tres fichas informativas de Diversificación. Las doce decisiones editoriales quedaron confirmadas el 13 de diciembre de 2026. Valores de cuarto se clasifica como materia común y conserva los tres bloques sobre actividad física que figuran en el decreto. [Inventario](inventario.json). [Registro de incidencias](../../incidencias/es-ct.md#eso--incidencias-revisadas).
 
 | Documentos curriculares | Desarrollos | Competencias | Criterios | Saberes |
 | ---: | ---: | ---: | ---: | ---: |
@@ -20,6 +20,8 @@ El recuento refleja los JSON. Incluye las repeticiones cuando el mismo tramo se 
 Cuando el anexo agrupa cursos, el JSON replica el desarrollo común y conserva la procedencia. La oferta de optativas de primero a tercero y la distribución de determinadas materias entre esos cursos se rigen por el artículo 9. Segunda Lengua Extranjera se ofrece en los cuatro cursos y es optativa para el alumnado. Los números de criterios son los publicados. Las abreviaturas de materias y los identificadores de saber son referencias internas del proyecto. Las listas de vínculos a descriptores y saberes se dejan vacías cuando la norma carece de conexiones individuales.
 
 Matemáticas de cuarto se representa con las opciones A y B en el mismo archivo. Desde 2026/2027 los centros ofrecen ambas y el alumnado cursa una. Comparten competencias y criterios. En B hay dos saberes completos adicionales y se amplía con geometría analítica otro saber que comparten ambas opciones. [Anexo 3, pp. 418–419](normativa/educacion-basica/2022-09-27-decreto-175-2022-curriculo-educacion-basica.pdf#page=418). [Orientaciones del Departament, pp. 10–11](normativa/eso/2026-04-15-orientaciones-cuarto-eso.pdf#page=10). [Matemàtiques en JSON](../../data/es-ct/eso/materias/matematiques.json).
+
+Los saberes exclusivos de B son `MAT.4.B.1.2` y `MAT.4.C.2.3`. El saber `MAT.4.C.3.1` mantiene su ID en A y B, con un texto propio en cada variante. Para conservar ambas redacciones al indexar los datos, utiliza el ID del documento, el curso, `variante.codigo` y el `id` del saber.
 
 ## Diversificación
 

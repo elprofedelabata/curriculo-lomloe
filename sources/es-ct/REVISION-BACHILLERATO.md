@@ -4,7 +4,7 @@ Extracción cotejada y revisada el 13 de diciembre de 2026. Se incluyen 62 docum
 
 | Aplicación | JSON | Desarrollos | Competencias | Criterios | Saberes |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 2026/2027 | 62 | 76 | 377 | 1.167 | 1.907 |
+| 2026/2027 | 62 | 76 | 377 | 1.168 | 1.907 |
 | Sustituciones de segundo desde 2027/2028 | 7 | 7 | 39 | 112 | 245 |
 
 El recuento refleja los desarrollos por curso. Castellano y catalán comparten capítulo. Segunda Lengua Extranjera y Estada a l’Empresa tienen un desarrollo común que se representa en ambos cursos.
@@ -19,3 +19,7 @@ El recuento refleja los desarrollos por curso. Castellano y catalán comparten c
 ## Cotejo
 
 `python scripts/extract-es-ct-bachillerato.py --write` reconstruye los JSON a partir de las fuentes archivadas. `python scripts/audit-es-ct-bachillerato.py` contrasta enunciados, descripciones, criterios y saberes con Poppler y comprueba la cobertura de las 638 páginas de los anexos curriculares. Se conservaron las columnas por curso y las jerarquías de saberes, incluidos los tres niveles de Matemáticas. Las siglas de materias y los identificadores de saber son referencias internas.
+
+La auditoría final recuperó el criterio 1.1 de Moviments Culturals i Artístics restaurando su mapa de caracteres durante la extracción. El PDF archivado conserva su huella original. El cotejo comprueba también si quedan secuencias de caracteres sin descodificar en el cuerpo curricular. [Decreto 171/2022, p. 454](normativa/bachillerato/2022-09-20-decreto-171-2022-curriculo-bachillerato.pdf#page=454). [XTEC, p. 4](https://xtec.gencat.cat/web/.content/curriculum/batxillerat/curriculum-171-2022/materies-de-modalitat/modalitat-general/Moviments-Culturals-i-Artistics.pdf#page=4).
+
+Ampliació de Física conserva los saberes `AFIS.1.D.6` y `AFIS.1.D.9`, que la norma publica con la misma redacción después del estudio de la conservación de la energía mecánica y del de la energía en termodinámica, respectivamente. [Decreto 103/2026, p. 121](normativa/bachillerato/2026-07-07-decreto-103-2026-modificacion-bachillerato.pdf#page=121).

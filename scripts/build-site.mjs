@@ -80,7 +80,9 @@ for (const territoryCode of territoryDirectories) {
       const document = JSON.parse(await readFile(resolve(directory, file), "utf8"));
       const slug = basename(file, ".json");
       const jsonPath = `data/${territoryCode}/${stage}/materias/${file}`;
-      const matterIncidents = incidents.filter((incident) => incident.jsonPath === jsonPath);
+      const matterIncidents = incidents.filter((incident) =>
+        (incident.jsonPaths ?? [incident.jsonPath]).includes(jsonPath),
+      );
       const criteriaCount = document.desarrollos.reduce(
         (total, development) => total + (development.criteriosEvaluacion?.length || 0),
         0,
@@ -271,21 +273,36 @@ function collectKnowledge(development) {
 }
 
 function parseIncidents(markdown) {
-  const pattern = /^\| \[(?<review>[^\]]*)\] \| (?<id>[A-Z]+(?:-[A-Z]+)*-\d{3}) \| \[(?<matter>[^\]]+)\]\((?<path>[^)]+)\) \| (?<issue>.*?) \| (?<decision>.*?) \|$/;
+  const pattern = /^\| \[(?<review>[^\]]*)\] \| (?<id>[A-Z]+(?:-[A-Z]+)*-\d{3}) \| (?<matters>.*?) \| (?<issue>.*?) \| (?<decision>.*?) \|$/;
+  const linkPattern = /\[(?<label>[^\]]+)\]\((?<path>[^)]+)\)/g;
+  const matterPathPattern = /^data\/(?<territory>es-[a-z]{2})\/(?<stage>infantil|primaria|eso|bachillerato|cfgb)\/materias\/(?<slug>[^/]+)\.json$/;
   return markdown.split(/\r?\n/).flatMap((line) => {
     const match = line.match(pattern);
     if (!match) return [];
-    const jsonPath = match.groups.path.replaceAll("\\", "/").replace(/^(\.\.\/)+/, "");
-    const pathMatch = jsonPath.match(/^data\/(?<territory>es-[a-z]{2})\/(?<stage>infantil|primaria|eso|bachillerato|cfgb)\/materias\/(?<slug>[^/]+)\.json$/);
-    if (!pathMatch) throw new Error(`Ruta de incidencia no reconocida: ${jsonPath}`);
+    const links = [...match.groups.matters.matchAll(linkPattern)];
+    if (!links.length || links.map((link) => link[0]).join(", ") !== match.groups.matters) {
+      throw new Error(`Materias de incidencia no reconocidas: ${match.groups.id}`);
+    }
+    const jsonPaths = links.map(({ groups }) => groups.path.replaceAll("\\", "/").replace(/^(\.\.\/)+/, ""));
+    const [jsonPath] = jsonPaths;
+    const [primary, ...otherMatters] = jsonPaths.map((path) => {
+      const parsed = path.match(matterPathPattern);
+      if (!parsed) throw new Error(`Ruta de incidencia no reconocida: ${path}`);
+      return parsed.groups;
+    });
+    if (new Set(jsonPaths).size !== jsonPaths.length ||
+        otherMatters.some(({ territory, stage }) => territory !== primary.territory || stage !== primary.stage)) {
+      throw new Error(`Rutas de incidencia incoherentes: ${match.groups.id}`);
+    }
     return [{
       id: match.groups.id,
       revisada: match.groups.review.trim().toUpperCase() === "X",
-      materia: match.groups.matter,
-      materiaSlug: pathMatch.groups.slug,
-      territorio: pathMatch.groups.territory,
-      etapa: pathMatch.groups.stage,
+      materia: links[0].groups.label,
+      materiaSlug: primary.slug,
+      territorio: primary.territory,
+      etapa: primary.stage,
       jsonPath,
+      ...(otherMatters.length ? { jsonPaths } : {}),
       incidencia: match.groups.issue,
       decision: match.groups.decision,
     }];

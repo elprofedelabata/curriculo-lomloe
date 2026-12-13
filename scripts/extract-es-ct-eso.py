@@ -417,12 +417,28 @@ def extract():
             if code == 'MAT':
                 sources.append(source_entry(docs[MATH_GUIDE], 'Matemàtiques A i Matemàtiques B', 10, 11))
                 notes.append(f'Desde 2026/2027 cuarto ofrece Matemáticas A y B. Comparten competencias y criterios. De los tres saberes señalados con asterisco, dos son exclusivos de B y el tercero se amplía con geometría analítica. Instrucciones: {DOIGC}')
-            if code in ('AIL', 'LCL', 'LCAT'):
+                notes.append('MAT.4.C.3.1 conserva su identificador en ambas opciones. Su texto depende del código de variante del desarrollo.')
+            if code in ('AIL', 'LCL', 'LCAT', 'LE', 'SLE'):
+                intro = [text.replace('reptes de segle XXI', 'reptes del segle XXI') for text in intro]
                 ces = deepcopy(ces)
+                for competency in ces:
+                    if 'descripcion' in competency:
+                        competency['descripcion']['ca'] = [
+                            text.replace('reptes de segle XXI', 'reptes del segle XXI')
+                            for text in competency['descripcion']['ca']
+                        ]
+            if code in ('AIL', 'LCL', 'LCAT'):
                 ces[0]['descripcion']['ca'] = [
                     text.replace('perjudicis lingüístics', 'prejudicis lingüístics')
                     for text in ces[0]['descripcion']['ca']
                 ]
+            if code == 'EB':
+                ces[0]['descripcion']['ca'] = [
+                    text.replace('Fruit de de les actuacions', 'Fruit de les actuacions')
+                    for text in ces[0]['descripcion']['ca']
+                ]
+            if code == 'FOPP':
+                intro = [text.replace('destreses valors', 'destreses, valors') for text in intro]
             developments = []
             for course in courses:
                 index = next(i for i, group in enumerate(chapter.groups) if course in group)

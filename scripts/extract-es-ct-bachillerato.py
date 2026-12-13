@@ -130,6 +130,25 @@ CRITERIA_HEADING = re.compile(r"^Criteris (?:d[’'])?avaluació[.:]?$")
 MARKER = re.compile(r'^[-–—•●\uf0b7]\s*')
 LEVEL = {'1r curs', '2n curs', 'Primer curs', 'Segon curs'}
 MATH_HEADINGS = {'Anàlisi', 'Geometria', 'Probabilitat i estadística', 'Sabers socioemocionals'}
+UNREADABLE = re.compile(r'[\x00-\x1f\ufffd]{2,}')
+
+
+def decode_base(pdf):
+    """Repone el mapa de glifos del criterio 1.1 en la p. 454 del PDF oficial."""
+    # Correspondencia cotejada con los glifos de la página y el PDF de XTEC.
+    glyphs = {
+        1: ' ', 2: 'E', 3: 'a', 4: 'b', 5: 'c', 6: 'd', 7: 'e', 8: 'f', 9: 'g',
+        10: 'h', 11: 'i', 14: 'í', 15: 'j', 16: 'l', 17: 'm', 18: 'n', 19: 'o',
+        21: 'ò', 22: 'p', 23: 'q', 24: 'r', 25: 's', 26: 't', 27: 'u', 28: 'x',
+        29: ',', 30: '.', 31: '-', 33: '1',
+    }
+    xref = 2782
+    cmap = pdf.xref_stream(xref).decode('ascii')
+    for glyph, char in glyphs.items():
+        invalid = f'<{glyph:04X}> <FFFD>'
+        assert invalid in cmap, (xref, glyph)
+        cmap = cmap.replace(invalid, f'<{glyph:04X}> <{ord(char):04X}>')
+    pdf.update_stream(xref, cmap.encode('ascii'))
 
 
 def clean(text):
@@ -148,7 +167,12 @@ def read_lines(pdf, first, last, guidance=False):
                 x, y = line['bbox'][:2]
                 if x < (75 if guidance else 97) or not (70 if guidance else 112) < y < (770 if guidance else 738):
                     continue
-                spans = [s for s in line['spans'] if 'Arial' in s['font'] or 'Symbol' in s['font']]
+                # El anexo usa Calibri también para blancos y marcas fuera del texto curricular.
+                for span in line['spans']:
+                    if span['bbox'][2] - span['bbox'][0] > 15 and UNREADABLE.search(span['text']):
+                        raise ValueError(f'Texto sin descodificar en la página {number}, y={y:.2f}')
+                spans = [s for s in line['spans'] if 'Arial' in s['font'] or 'Symbol' in s['font']
+                         or (number == 454 and 150 < y < 180 and s['font'] == 'Calibri')]
                 if not spans:
                     continue
                 text = clean(''.join(s['text'].replace('•', '●') if 'Symbol' in s['font'] and not guidance
@@ -491,7 +515,10 @@ def extract():
     docs = []
     for key, specs, first, last in ((BASE, BASE_CHAPTERS, 39, 547), (MOD, MOD_CHAPTERS, 10, 138)):
         with fitz.open(files[key]) as pdf:
-            for chapter, body in chapters(read_lines(pdf, first, last), specs):
+            if key == BASE:
+                decode_base(pdf)
+            lines = read_lines(pdf, first, last)
+            for chapter, body in chapters(lines, specs):
                 parsed = parse(chapter, body, key)
                 docs.extend(make_documents(chapter, body, parsed, sources, key, update))
                 if chapter.code == 'LCL':

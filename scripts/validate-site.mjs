@@ -34,12 +34,15 @@ const cataloniaEso = catalog.materias.filter((item) => item.territorio === "es-c
 check(cataloniaEso.length === 27 && cataloniaEso.every((item) => item.revision.estado === "revisado" && item.revision.fuenteComprobada), "Los 27 currículos de ESO de Cataluña deben figurar cotejados y revisados.");
 check(Object.entries({ competencias: 173, criterios: 1503, saberes: 2467, desarrollos: 72 }).every(([key, total]) => cataloniaEso.reduce((sum, item) => sum + item.estadisticas[key], 0) === total), "Los recuentos de ESO de Cataluña deben coincidir con el cotejo.");
 const cataloniaEsoIncidents = catalog.incidencias.filter((item) => item.id.startsWith("CT-ESO-"));
-check(cataloniaEsoIncidents.length === 9 && cataloniaEsoIncidents.every((item) => item.revisada), "Las nueve decisiones de ESO de Cataluña deben figurar confirmadas.");
+check(cataloniaEsoIncidents.length === 12 && cataloniaEsoIncidents.every((item) => item.revisada), "Las doce decisiones de ESO de Cataluña deben figurar confirmadas.");
 const cataloniaScopes = catalog.ambitosPorRemision.filter((item) => item.territorio === "es-ct" && item.etapa === "eso");
 check(cataloniaScopes.length === 3 && cataloniaScopes.filter((item) => item.estado === "remision-a-materias").length === 2 && cataloniaScopes.some((item) => item.estado === "concrecion-centro" && item.descripcion && item.materiasBaseRefs.length === 0), "Diversificación de Cataluña debe incluir dos remisiones a materias y una concreción de centro.");
 const cataloniaBach = catalog.materias.filter((item) => item.territorio === "es-ct" && item.etapa === "bachillerato");
 check(cataloniaBach.length === 62 && cataloniaBach.every((item) => item.revision.estado === "revisado" && item.revision.fuenteComprobada && item.vigencia.estado === "vigente"), "El catálogo de Bachillerato de Cataluña debe incluir los 62 documentos aplicables en 2026/2027.");
-check(Object.entries({ competencias: 377, criterios: 1167, saberes: 1907, desarrollos: 76 }).every(([key, total]) => cataloniaBach.reduce((sum, item) => sum + item.estadisticas[key], 0) === total), "Los recuentos de Bachillerato de Cataluña deben coincidir con el cotejo.");
+check(Object.entries({ competencias: 377, criterios: 1168, saberes: 1907, desarrollos: 76 }).every(([key, total]) => cataloniaBach.reduce((sum, item) => sum + item.estadisticas[key], 0) === total), "Los recuentos de Bachillerato de Cataluña deben coincidir con el cotejo.");
+const culturalMovements = JSON.parse(await readFile(resolve(dist, "data/es-ct/bachillerato/materias/moviments-culturals-i-artistics.json"), "utf8"));
+const restoredCriterion = culturalMovements.desarrollos.find((item) => item.curso === 2)?.criteriosEvaluacion.find((item) => item.codigoOficial === "1.1");
+check(restoredCriterion?.competenciaEspecificaRef === "ce-1" && restoredCriterion.procedencia.paginas.includes(454), "Moviments Culturals i Artístics debe incluir el criterio 1.1 con su procedencia.");
 check(cataloniaBach.filter((item) => !item.estadisticas.criterios && !item.estadisticas.saberes).length === 9, "Las nueve optativas anuales con concreción docente deben conservar las competencias publicadas.");
 const cataloniaBachIncidents = catalog.incidencias.filter((item) => item.id.startsWith("CT-BACH-"));
 check(cataloniaBachIncidents.length === 9 && cataloniaBachIncidents.every((item) => item.revisada), "Las decisiones de Bachillerato de Cataluña deben figurar revisadas.");
@@ -353,7 +356,7 @@ check(catalog.optativasAbiertas.every((item) => !catalog.materias.some((matter) 
 check(catalog.etapas.find((item) => item.territorio === "es-as" && item.codigo === "bachillerato")?.optativasAbiertas === 3, "La etapa de Bachillerato de Asturias no refleja sus tres optativas abiertas.");
 const asturiasProgress = catalog.progreso.find((item) => item.territorio === "es-as");
 check(asturiasProgress?.etapas.bachillerato.estado === "completo" && asturiasProgress.etapas.bachillerato.etiqueta === "48/48", "Los 48 currículos estructurables de Bachillerato de Asturias deben figurar como completos.");
-check(catalog.incidencias.length === 730 && catalog.incidencias.every((item) => item.revisada), "Las 730 incidencias del catálogo deben figurar revisadas.");
+check(catalog.incidencias.length === 733 && catalog.incidencias.every((item) => item.revisada), "Las 733 incidencias del catálogo deben figurar revisadas.");
 check(catalog.incidencias.every((item) => typeof item.revisada === "boolean"), "Hay incidencias sin estado de revisión válido.");
 check(new Set(catalog.materias.map((item) => item.id)).size === catalog.materias.length, "Hay ID de materia duplicados.");
 check(new Set(catalog.incidencias.map((item) => item.id)).size === catalog.incidencias.length, "Hay ID de incidencia duplicados.");
@@ -492,6 +495,18 @@ for (const matter of catalog.materias) {
     );
   }
 }
+
+const mattersByPath = new Map(catalog.materias.map((matter) => [matter.jsonPath, matter]));
+for (const incident of catalog.incidencias.filter((item) => item.jsonPaths)) {
+  for (const path of incident.jsonPaths) {
+    check(mattersByPath.get(path)?.incidencias.includes(incident.id),
+      `La incidencia compartida ${incident.id} debe figurar en ${path}.`);
+  }
+}
+check(mattersByPath.get("data/es-ct/primaria/materias/aranes-i-literatura.json")?.incidencias.includes("CT-PRIM-001") &&
+  mattersByPath.get("data/es-ct/eso/materias/segona-llengua-estrangera.json")?.incidencias.includes("CT-ESO-010") &&
+  mattersByPath.get("data/es-ct/bachillerato/materias/literatura-catalana.json")?.incidencias.includes("CT-BACH-002"),
+  "Las incidencias compartidas de Cataluña deben aparecer en las materias adicionales.");
 
 for (const option of catalog.optativasAbiertas) {
   await exists(option.fichaPath);

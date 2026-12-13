@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 import runpy
 import subprocess
+import tempfile
 import unicodedata
 import xml.etree.ElementTree as ET
 
@@ -47,6 +48,8 @@ def source_pages(path, first, last, guidance=False):
                 if not words:
                     continue
                 text = ' '.join(word.text for word in words)
+                width = float(words[-1].attrib['xMax']) - float(words[0].attrib['xMin'])
+                assert width <= 15 or not EXTRACTOR['UNREADABLE'].search(text), (path, number, y, text)
                 if compact(text) and not re.fullmatch(r'\d+(?:/\d+)?', text):
                     found.append((y, float(words[0].attrib['xMin']), text))
         groups = []
@@ -139,12 +142,17 @@ def main():
     assert sorted(stored, key=lambda d: d['id']) == sorted(generated, key=lambda d: d['id'])
     for source, first, last, specs in ((m['BASE'], 39, 547, m['BASE_CHAPTERS']),
                                        (m['MOD'], 10, 138, m['MOD_CHAPTERS'])):
-        pages = source_pages(sources[source], first, last)
-        with fitz.open(sources[source]) as pdf:
+        with fitz.open(sources[source]) as pdf, tempfile.TemporaryDirectory() as work:
+            path = sources[source]
+            if source == m['BASE']:
+                m['decode_base'](pdf)
+                path = Path(work) / 'decreto-con-mapa-corregido.pdf'
+                pdf.save(path)
+            pages = source_pages(path, first, last)
             lines = m['read_lines'](pdf, first, last)
-            audit_pages(lines, pages, source)
-            for ch, body in m['chapters'](lines, specs):
-                print(ch.code, audit(ch, body, source, pages))
+        audit_pages(lines, pages, source)
+        for ch, body in m['chapters'](lines, specs):
+            print(ch.code, audit(ch, body, source, pages))
     source = m['ESTADA']
     with fitz.open(sources[source]) as pdf:
         lines = m['read_lines'](pdf, 1, 5, guidance=True)[1:]
